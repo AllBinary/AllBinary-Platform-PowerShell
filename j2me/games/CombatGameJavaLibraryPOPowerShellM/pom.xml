@@ -1,0 +1,142 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>CombatGameJavaLibraryPOMPowerShell</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>CombatGameJavaLibraryPOMPowerShell</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+
+        <!--
+
+        -->
+
+        <module>../../games/TickableJavaLibraryPowerShellM</module>
+
+        <module>../../games/CommonHeadsUpDisplayLibraryPowerShellM</module>
+
+        <module>../../../physics/MovementJavaLibraryPowerShellM</module>
+        <!--        -->
+        <module>../../games/PartsJavaLibraryPowerShellM</module>
+        <module>../../games/PickupGameJavaLibraryPowerShellM</module>
+
+        <module>../../../allbinary_src/licensing/HardCodedLicenseInitInfoJavaLibraryPowerShellM</module>
+        <module>../../../allbinary_src/licensing/FileLicenseInitInfoJavaLibraryPowerShellM</module>
+        <module>../../../allbinary_src/licensing/ClientInfoLicensingJavaLibraryPowerShellM</module>
+
+        <module>../../games/licensing/PartnerJ2MEJavaLibraryPowerShellM</module>
+        <!--<module>../../games/licensing/PartnerHTMLJavaLibraryPowerShellM</module>-->
+        <!--<module>../../games/licensing/PartnerAndroidJavaLibraryPowerShellM</module>-->
+        <module>../../games/licensing/NoGameLicensingJavaLibraryPowerShellM</module>
+        <module>../../games/licensing/GameLicensingOnlyDemoJavaLibraryPowerShellM</module>
+        <!--<module>../../games/licensing/GameLicensingOnlyNormalJavaLibraryPowerShellM</module>-->
+        <module>../../games/licensing/GameLicensingBaseJavaLibraryPowerShellM</module>
+
+        <!--
+        <module>../../games/GameScoresBaseLibraryPowerShellM</module>
+        <module>../../games/GameScoresBaseHTMLLibraryPowerShellM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryPowerShellM</module>
+        -->
+        <module>../../games/GameScoresLocalJavaLibraryPowerShellM</module>
+        <!--<module>../../games/GameScoresRemoteAndLocalJavaLibraryPowerShellM</module>-->
+
+        <module>../../../store/ThirdPartyStoreJavaLibraryPowerShellM</module>
+        <module>../../../store/NoThirdPartyStoreJavaLibraryPowerShellM</module>
+
+        <module>../../media/graphics/layer/CollisionLayerJavaLibraryPowerShellM</module>
+        <module>../../games/CollisionLibraryPowerShellM</module>
+
+        <module>../../games/multiplayer/AllBinaryGameClientBaseNullJavaLibraryPowerShellM</module>
+
+        <module>../../games/PickupLayerJavaLibraryPowerShellM</module>
+
+        <module>../../games/DamageGameJavaLibraryPowerShellM</module>
+        <module>../../games/DropJavaLibraryPowerShellM</module>
+        <module>../../games/WeaponLayerJavaLibraryPowerShellM</module>
+
+        <module>../../games/CombatGameJavaLibraryPowerShellM</module>
+        <module>../../games/LifeJavaLibraryPowerShellM</module>
+
+        <module>../../games/CommonHeadsUpDisplayCombatGameLibraryPowerShellM</module>
+        <module>../../games/LifeOrDeathDataJavaLibraryPowerShellM</module>
+
+        <module>../../games/BasicWeaponPartsJavaLibraryPowerShellM</module>
+        <module>../../games/weapon/WeaponPropertiesJavaLibraryPowerShellM</module>
+
+        <module>../../games/weapon/WeaponMineJavaLibraryPowerShellM</module>
+
+        <!--
+        <module>../../media/graphics/effects/fireworks/FireworksJavaLibraryPowerShellM</module>
+        -->
+
+        <module>../../media/graphics/geography/map/TerrainEventJavaLibraryPowerShellM</module>
+
+<!--
+        <module>../../media/graphics/geography/map/BasicPlatformGeographicMapJavaLibraryPowerShellM</module>
+        -->
+
+        <!--
+        <module>../../media/graphics/geography/map/RaceTrackPowerShellP</module>
+        -->
+
+        <!--
+        XmlRpcJavaLibrary
+        RemoteXmlRpcJavaLibrary
+
+        Since POMs are built before the other libs is it best to handle this differently
+        ../../
+        <module>../../../../workpowershell/j2me/games/strategy/rts/RTSGameJavaLibraryPowerShellP</module>
+        -->
+
+        <module>../../media/graphics/OtherGraphicsMediaLibraryPowerShellP</module>
+
+        <module>../../input/NoTouchButtonResourceAnimationJavaLibraryPowerShellM</module>
+        <module>../../input/TouchButtonResourceAnimationJavaLibraryPowerShellM</module>
+        <module>../../input/TouchButtonResourceOpenGLESAnimationJavaLibraryPowerShellM</module>
+
+        <module>../../input/TrackingEventJavaLibraryPowerShellM</module>
+        <module>../../../game/behavior/BehaviorLibraryPowerShellP</module>
+
+        <module>../../media/sound/OtherSoundMediaLibraryPowerShellP</module>
+
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationJavaLibraryPowerShellM</module>
+        <module>../../../allbinary_src/licensing/ApplicationConfigurationNoFSJavaLibraryPowerShellM</module>
+        <!--<module>../../input/AllBinaryMagneticFieldSensorJavaLibraryPowerShellM</module>-->
+        <!--<module>../../android/VirtualKeyboardJavaLibraryPowerShellM</module>-->
+
+    </modules>
+
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
+

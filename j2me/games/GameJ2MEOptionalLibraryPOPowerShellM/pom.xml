@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMPowerShell</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMPowerShell</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryPowerShellM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryPowerShellM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryPowerShellM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryPowerShellM</module>
+                <module>../../games/GameScoresLocalLibraryPowerShellM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryPowerShellM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryPowerShellM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryPowerShellM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryPowerShellM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryPowerShellM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryPowerShellM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryPowerShellM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryPowerShellM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryPowerShellM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workpowershell/j2me/media/graphics/FormJMEJavaLibraryPowerShellM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workpowershell/j2me/media/graphics/FormJSEJavaLibraryPowerShellM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryPowerShellM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryPowerShellM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryPowerShellM</module>-->
+
+        <!--
+                <module>../../../../workpowershell/j2me/ScreenCaptureAndroidJavaLibraryPowerShellM</module>
+        -->
+    </modules>
+
+</project>
+

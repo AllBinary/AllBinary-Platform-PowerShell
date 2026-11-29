@@ -1,0 +1,192 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.allbinary</groupId>
+  <artifactId>GameJ2MELibraryPOMPowerShell</artifactId>
+  <packaging>pom</packaging>
+  <!-- AllBinary Platform Version Start -->
+  <version>1.0.0-SNAPSHOT</version>
+  <!-- AllBinary Platform Version End -->
+
+  <name>GameJ2MELibraryPOMPowerShell</name>
+  <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+
+        <!--
+        NoGyroSensorLibrary
+
+        -->
+        <!--<module>../../android/AndroidUtilJavaLibraryPowerShellM</module>-->
+
+        <module>../../../allbinary_src/security/SimpleCryptLibraryPowerShellM</module>
+        <!--
+        <module>../../../../working_thirdpartypowershell/security/BouncyCastleDESJavaLibraryPowerShellM</module>
+        <module>../../../../working_thirdpartypowershell/communication/XmlRpc/XmlRpcJavaLibraryPowerShellM</module>
+        -->
+        <module>../../../allbinary_src/TokenizerJavaLibraryPowerShellM</module>
+        <module>../../../allbinary_src/security/BasicSecurityJavaLibraryPowerShellM</module>
+        <!--<module>../../../replace_these_stub_projects/security/YourCryptFileJavaLibraryPowerShellM</module>-->
+        <module>../../../replace_these_stub_projects/security/YourSecurityJavaLibraryPowerShellM</module>
+        <module>../../../replace_these_stub_projects/communication/YourXmlRpcJavaLibraryPowerShellM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEOnlyJavaLibraryPowerShellM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MECompatibilityJavaLibraryPowerShellM</module>
+        <module>../../../replace_these_stub_projects/allbinary_src/J2MEJsInteropCompatibilityJavaLibraryPowerShellM</module>
+
+        <module>../../DebugJavaLibraryPowerShellM</module>             
+        <module>../../ResourceLibraryPowerShellM</module>
+        <module>../../ResourceJ2MEJavaLibraryPowerShellM</module>
+        <!--<module>../../AndroidResourceLibraryPowerShellM</module>-->
+        <!--<module>../../../allbinary_src/hardware/AndroidSystemJavaLibraryPowerShellM</module>-->
+
+        <module>../../../game/behavior/ArtificialIntelligenceLibraryPowerShellM</module>
+
+        <module>../../media/graphics/PlatformNullImageJavaLibraryPowerShellM</module>
+        <module>../../media/graphics/ImageCacheBaseJ2MEJavaLibraryPowerShellM</module>
+        <module>../../media/graphics/ImageCacheJ2MEJavaLibraryPowerShellM</module>
+        <module>../../../graphics/opengl/OpenGLJ2MENoneJavaLibraryPowerShellM</module>
+        <module>../../../graphics/opengl/OpenGLNoneJavaLibraryPowerShellM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOtherJavaLibraryPowerShellM</module>
+        <module>../../../graphics/opengl/OpenGLNoneOther2JavaLibraryPowerShellM</module>
+        <module>../../../graphics/opengl/OpenGLESBaseJ2MEJavaLibraryPowerShellM</module>
+
+        <module>../../media/graphics/animation/AnimationLibraryPowerShellM</module>
+        <module>../../media/graphics/animation/RotationAnimationJavaLibraryPowerShellM</module>
+
+        <module>../../games/GameInputLibraryPowerShellM</module>
+
+        <module>../../games/GameScoresBaseJavaLibraryPowerShellM</module>
+        <module>../../games/GameScoresBaseJ2MELibraryPowerShellM</module>
+
+        <module>../../statistics/ApplicationStatisticsHTMLLibraryPowerShellM</module>
+        <!--
+        <module>../../games/GameConfigurationHTMLJavaLibraryPowerShellM</module>
+        -->
+        <module>../../games/GameConfigurationJ2MEJavaLibraryPowerShellM</module>   
+        <module>../../games/GameConfigurationJavaLibraryPowerShellM</module>
+
+        <module>../../games/GameIntermissionLibraryPowerShellM</module>
+
+        <module>../../GroupLibraryPowerShellM</module>
+
+        <module>../../input/NoSensorJavaLibraryPowerShellM</module>
+
+        <module>../../input/AllBinarySensorJavaLibraryPowerShellM</module>
+
+        <module>../../input/platform/me/GameInputMEJavaLibraryPowerShellM</module>
+        <module>../../input/platform/me/GameInputMEKeyOnlyJavaLibraryPowerShellM</module>
+        <module>../../input/platform/me/GameInputMEMotionJavaLibraryPowerShellM</module>
+        <module>../../input/platform/pc/GameInputPCBaseJavaLibraryPowerShellM</module>
+        <module>../../input/platform/pc/GameInputPCJavaLibraryPowerShellM</module>
+        <module>../../input/platform/pc/GameInputPCKeyOnlyJavaLibraryPowerShellM</module>
+        <module>../../input/platform/pc/GameInputPCMotionJavaLibraryPowerShellM</module>
+        <module>../../input/platform/pc/GameInputSwtJavaLibraryPowerShellM</module>
+
+        <module>../../input/AllBinaryGyroSensorJavaLibraryPowerShellM</module>
+        <module>../../input/MotionGestureJavaLibraryPowerShellM</module>
+        
+        <module>../../input/MotionGestureBaseJavaLibraryPowerShellM</module>
+
+        <module>../../games/GameInputPersistanceLibraryPowerShellM</module>
+        <module>../../games/GameInputNoPersistanceLibraryPowerShellM</module>
+        
+        <module>../../lib/VectorThreeDimensionalLibraryPowerShellM</module>
+        <module>../../input/AllBinaryAccelerometerSensorJavaLibraryPowerShellM</module>
+        <module>../../input/NoGyroSensorJavaLibraryPowerShellM</module>
+        <module>../../input/JSEGyroSensorJavaLibraryPowerShellM</module>
+        <!--
+        <module>../../input/android/</module>
+        <module>../../input/platform/android/GameInputAndroidBaseJavaLibraryPowerShellM</module>
+        -->
+
+        <module>../../media/sound/BasicPlayerJavaLibraryPowerShellM</module>
+        <module>../../media/sound/BasicPlayerMIDP2JavaLibraryPowerShellM</module>
+        <module>../../media/sound/NoPlayerJavaLibraryPowerShellM</module>
+        <module>../../media/sound/SoundJ2MELibraryPowerShellM</module>
+
+        <module>../../media/motion/AllBinaryVibrationJavaLibraryPowerShellM</module>
+        <module>../../media/motion/NoVibrateJavaLibraryPowerShellM</module>
+        <!--<module>../../media/motion/VibrateAndroidJavaLibraryPowerShellM</module>-->
+
+        <module>../../media/graphics/NullCustomUIJavaLibraryPowerShellM</module>
+        <module>../../media/graphics/NullCustomUIBaseJavaLibraryPowerShellM</module>
+
+        <module>../../media/graphics/FormValidationJavaLibraryPowerShellM</module>
+        
+        <module>../../media/graphics/FormJavaLibraryPowerShellM</module>
+        <module>../../media/graphics/FormBaseJavaLibraryPowerShellM</module>
+        <!--
+        <module>../../media/graphics/FormJMEJavaLibraryPowerShellM</module>
+        -->
+        <module>../../../j2me/media/graphics/FormJMEJavaLibraryPowerShellM</module>
+
+        <module>../../media/graphics/animation/AnimationResourceJavaLibraryPowerShellM</module>
+        <module>../../media/graphics/animation/TransitionAnimationJavaLibraryPowerShellM</module>
+        <module>../../media/graphics/animation/NoTransitionAnimationJavaLibraryPowerShellM</module>
+        <!--
+        AndroidTransitionAnimationJavaLibraryM
+        -->
+        <module>../../media/graphics/animation/GameAnimationJavaLibraryPowerShellM</module>
+        <module>../../games/GameResourceJavaLibraryPowerShellM</module>
+        <module>../../games/GameSoundsJavaLibraryPowerShellM</module>
+
+        <module>../../input/TouchInputLibraryPowerShellP</module>
+
+        <module>../../media/MediaDataPowerShellM</module>
+        <module>../../media/sound/NotDeviceSpecificNoMediaMIDP1LibraryPowerShellM</module>
+
+        <module>../../../allbinary_src/content/ContentNoneJavaLibraryPowerShellM</module>
+        <!--<module>../../../allbinary_src/content/ContentAndroidJavaLibraryPowerShellM</module>-->
+
+        <module>../../games/GameConfigurationFormJavaLibraryPowerShellM</module>
+
+        <module>../../FullScreenNoneJavaLibraryPowerShellM</module>
+        <!--
+        <module>../../FullScreenJavaLibraryPowerShellM</module>
+        -->
+
+        <module>../../../physics/VelocityLibraryPowerShellM</module>
+
+        <module>../../games/weapon/SoundsBasicWeaponsJavaLibraryPowerShellM</module>
+
+        <module>../../lib/TrigJ2MELibraryPowerShellM</module>
+
+        <module>../../media/graphics/geography/map/LayerPlacementLibraryPowerShellM</module>
+        <module>../../media/graphics/layer/AllBinaryLayerJavaLibraryPowerShellM</module>
+
+        <module>../../ScreenCaptureNoneJavaLibraryPowerShellM</module>
+        
+        <module>../licensing/GameLicensingNullJavaLibraryPowerShellM</module>
+        
+        <module>../../business/advertisement/AllBinaryAdvertisementClientJavaLibraryPowerShellM</module>
+        <module>../../business/advertisement/AdvertisementClientNoneJavaLibraryPowerShellM</module>
+
+        <module>../GameNotificationJavaLibraryPowerShellM</module>
+
+        <module>../../../graphics/opengl/NoSWTJavaLibraryPowerShellM</module>
+        <module>../../../graphics/opengl/SWTWithoutJOGLJavaLibraryPowerShellM</module>
+        <module>../SWTJavaLibraryPowerShellM</module>
+        <module>../GameJ2MELibraryPowerShellM</module>
+        
+        <!--
+        <module>../GameJ2MEOptionalLibraryPOPowerShellM</module>
+        -->
+    
+    </modules>
+
+</project>
+

@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPPowerShell</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPPowerShell</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryPowerShellP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryPowerShellM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryPowerShellM</module>        
+
+        <module>../data/DataTableInterfacesPowerShellM</module>
+        
+        <module>../QueueJavaLibraryPowerShellM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryPowerShellM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryPowerShellM</module>
+
+        <module>../JavaUtilLibraryPowerShellM</module>
+        <module>../NullInitInfoJavaLibraryPowerShellM</module>        
+        <module>../InitInfoJavaLibraryPowerShellM</module>
+        <module>../PreLoaderHttpJavaLibraryPowerShellM</module>
+        
+        <module>../TagsBaseJavaLibraryPowerShellM</module>
+        <module>../CustomLoaderJavaLibraryPowerShellM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryPowerShellM</module>
+        <module>../logic/data/file/FileJavaLibraryPowerShellM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryPowerShellM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryPowerShellM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryPowerShellM</module>
+
+        <module>../VisualStyleJavaLibraryPowerShellM</module>
+
+        <module>../ConfigurationJavaLibraryPowerShellM</module>
+
+        <module>../VisualTransformBaseJavaLibraryPowerShellM</module>
+
+        <module>../CategoryBaseJavaLibraryPowerShellM</module>
+        <module>../CategoryJavaLibraryPowerShellM</module>
+
+        <module>../UserJavaLibraryPowerShellM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryPowerShellM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryPowerShellM</module>
+        <module>../PaymentGatewayJavaLibraryPowerShellM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryPowerShellM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryPowerShellM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryPowerShellM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryPowerShellM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryPowerShellM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryPowerShellM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryPowerShellM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryPowerShellM</module>
+        <module>../data/EntityVisualTransformJavaLibraryPowerShellM</module>
+        <module>../data/EntityUserJavaLibraryPowerShellM</module>
+        <module>../data/EntityWorkflowJavaLibraryPowerShellM</module>
+
+        <module>../SMTPConfigurationJavaLibraryPowerShellM</module>
+        <module>../SMTPBaseJavaLibraryPowerShellM</module>
+
+        <module>../VisualTransformJavaLibraryPowerShellM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryPowerShellM</module>
+        <module>../GatewayJavaLibraryPowerShellM</module>
+        
+        <module>../WorkflowBaseJavaLibraryPowerShellM</module>
+        <module>../WorkflowJavaLibraryPowerShellM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryPowerShellM</module>
+        <module>../BlisketPreVOJavaLibraryPowerShellM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryPowerShellM</module>
+
+        <module>../UserCommerceJavaLibraryPowerShellM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryPowerShellM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryPowerShellM</module>
+        <module>../BlisketBaseJavaLibraryPowerShellM</module>
+
+        <module>../logging/LoggingGAEAllPowerShellM</module>
+        <module>../BlisketJavaLibraryPowerShellM</module>
+        
+    </modules>
+
+</project>
+
