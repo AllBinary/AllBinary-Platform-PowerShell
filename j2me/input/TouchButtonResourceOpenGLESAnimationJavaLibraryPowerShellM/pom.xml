@@ -152,6 +152,60 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
+        <!-- PowerShell: ABCustomGaugeItem of NullCustomUIPreJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NullCustomUIPreJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: GDResources of GameResourceNoneJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary.game</groupId>
+            <artifactId>GameResourceNoneJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: Memory of ApplicationStatisticsJ2MELibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ApplicationStatisticsJ2MELibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: OpenGLESImageExclusionUtil of OpenGLESNullImageJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLESNullImageJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: ResourceUtil of PCResourceLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>PCResourceLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: TouchJ2ME of TouchJ2MENoneJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchJ2MENoneJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

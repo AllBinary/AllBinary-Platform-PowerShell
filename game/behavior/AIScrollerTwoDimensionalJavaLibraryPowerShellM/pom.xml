@@ -184,6 +184,231 @@
             <!-- AllBinary Platform Version End -->
             <optional>true</optional>
         </dependency>
+        <!-- PowerShell: KeyValuePersistance of GameConfigurationJ2MEJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameConfigurationJ2MEJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: ABCustomForm of NullCustomUIJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NullCustomUIJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: AllBinaryMediaManager of NotDeviceSpecificNoMediaMIDP1LibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NotDeviceSpecificNoMediaMIDP1LibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: BasicMotionGesturesHandler of MotionGestureBaseJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>MotionGestureBaseJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: CommandForm of FormJMEJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>FormJMEJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: DebugFactory of DebugJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>DebugJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: EndGameInfo of GameLicensingOnlyDemoJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameLicensingOnlyDemoJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: GameAdStateFactory of AdvertisementClientNoneJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>AdvertisementClientNoneJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: GameStatisticsFactory of ApplicationStatisticsJ2MELibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ApplicationStatisticsJ2MELibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: HighScore of GameScoresBaseJ2MELibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameScoresBaseJ2MELibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: NoButtonsTouchInputFactory of TouchButtonBaseJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchButtonBaseJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: NullThread of ThreadJ2MELibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ThreadJ2MELibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: OpenGLImageSpecificFactory of OpenGLESBaseJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>OpenGLESBaseJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: ProgressCanvasFactory of ProgressJ2MEJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ProgressJ2MEJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: ScreenCaptureFactory of ScreenCaptureNoneJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ScreenCaptureNoneJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: SingleSensorGameUpdateProcessor of NoSensorJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSensorJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: TouchButtonsPaintableFactory of NoTouchButtonJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoTouchButtonJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: TouchJ2ME of TouchJ2MENoneJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchJ2MENoneJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: PlatformInputMappingFactory of GameInputPCMotionJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputPCMotionJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: PlatformKeyFactory of GameInputPCJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputPCJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: FullScreenUtil of FullScreenNoneJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>FullScreenNoneJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: PersistentInputMapping of GameInputPersistanceLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>GameInputPersistanceLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: ImageCacheFactory of ImageCacheJ2MEJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ImageCacheJ2MEJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: GDResources of GameResourceNoneJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary.game</groupId>
+            <artifactId>GameResourceNoneJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: ResourceUtil of PCResourceLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>PCResourceLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->
