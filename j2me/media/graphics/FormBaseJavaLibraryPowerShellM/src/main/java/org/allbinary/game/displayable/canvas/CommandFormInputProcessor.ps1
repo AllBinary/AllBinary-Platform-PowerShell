@@ -84,13 +84,13 @@ class CommandFormInputProcessor : BasicMenuInputProcessor {
                 return [JR]::i32(-1)
             }
         } catch {
-            $jcaughtN83324 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN83324, [Exception])) {
-                $e = $jcaughtN83324
+            $jcaughtN74737 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN74737, [Exception])) {
+                $e = $jcaughtN74737
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.gameInputStrings.PROCESS_INPUT, $e)
             return [JR]::i32(-1)
             } else {
-                throw $jcaughtN83324
+                throw $jcaughtN74737
             }
         }
         return $null

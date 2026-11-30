@@ -19,13 +19,13 @@ class CompleteMotionGestureInputEvent : AllBinaryEventObject {
         try {
             $this.setMotionGestureInput_1($motionGestureInput_l)
         } catch {
-            $jcaughtN67965 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN67965, [Exception])) {
-                $e = $jcaughtN67965
+            $jcaughtN66796 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN66796, [Exception])) {
+                $e = $jcaughtN66796
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, 'InputToGameKeyEventAction', $e)
             } else {
-                throw $jcaughtN67965
+                throw $jcaughtN66796
             }
         }
         return $this

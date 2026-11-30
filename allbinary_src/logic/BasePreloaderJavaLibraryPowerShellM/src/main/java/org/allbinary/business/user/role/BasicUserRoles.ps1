@@ -28,7 +28,7 @@ class BasicUserRoles : JObject {
         $index = 0
         for (; ($index -lt $size); $index++) {
             $userRole = $roleVector_l.get_1($index)
-            if (($role.compareTo_1($userRole.toString_0()) -eq 0)) {
+            if (([JR]::eq($role.compareTo_1($userRole.toString_0()), 0))) {
                 return $userRole
             }
         }

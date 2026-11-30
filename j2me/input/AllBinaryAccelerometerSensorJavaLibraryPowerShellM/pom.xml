@@ -92,6 +92,33 @@
             <!-- AllBinary Platform Version End -->
 
         </dependency>
+        <!-- PowerShell: NoCompleteMotionGestureInputEventListener of MotionGestureBaseJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>MotionGestureBaseJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: LogFormatUtil of LogJ2MEJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2MEJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: TsUtil of J2MEOnlyJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>J2MEOnlyJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

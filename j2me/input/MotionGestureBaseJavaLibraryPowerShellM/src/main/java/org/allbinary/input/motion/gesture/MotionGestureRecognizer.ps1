@@ -33,13 +33,13 @@ class MotionGestureRecognizer : JObject {
             $movedMotionGesturesHandler_l = [MovedMotionGesturesHandler]::getInstance_0()
             $scrolledMotionGesturesHandler_l = [ScrolledMotionGesturesHandler]::getInstance_0()
         } catch {
-            $jcaughtN70081 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN70081, [Exception])) {
-                $e = $jcaughtN70081
+            $jcaughtN68663 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68663, [Exception])) {
+                $e = $jcaughtN68663
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.CONSTRUCTOR, $e)
             } else {
-                throw $jcaughtN70081
+                throw $jcaughtN68663
             }
         }
         $this.motionGesturesHandler = $motionGesturesHandler_l
@@ -74,7 +74,7 @@ class MotionGestureRecognizer : JObject {
         $this.line.setP1_1($this.previous)
         $this.line.setP2_1($current)
         $minimumMotionGesture = [MotionGestureConfigurationFactory]::getInstance_0().getMinimumMotionGesture_0()
-        if ((($this.j2seMath.abs_1([JR]::f32($this.line.getDeltaX_0())) -lt $minimumMotionGesture) -and ($this.j2seMath.abs_1([JR]::f32($this.line.getDeltaY_0())) -lt $minimumMotionGesture))) {
+        if ((($this.j2seMath.abs_1([JR]::f32($this.line.getDeltaX_0())) -lt [JR]::f32($minimumMotionGesture)) -and ($this.j2seMath.abs_1([JR]::f32($this.line.getDeltaY_0())) -lt [JR]::f32($minimumMotionGesture)))) {
             $this.intermediate = $current
             return
         }

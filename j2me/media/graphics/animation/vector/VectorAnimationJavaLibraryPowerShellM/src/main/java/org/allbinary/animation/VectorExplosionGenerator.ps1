@@ -65,12 +65,12 @@ class VectorExplosionGenerator : JObject {
             }
             return $pointsBasicArrayList
         } catch {
-            $jcaughtN68189 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68189, [Exception])) {
-                $e = $jcaughtN68189
+            $jcaughtN67752 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67752, [Exception])) {
+                $e = $jcaughtN67752
             throw [JR]::throwable($e)
             } else {
-                throw $jcaughtN68189
+                throw $jcaughtN67752
             }
         }
         return $null

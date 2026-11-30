@@ -57,12 +57,12 @@ class PlayerComposite : JObject {
         try {
             $this.player.prefetch_0()
         } catch {
-            $jcaughtN80612 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN80612, [Exception])) {
-                $e = $jcaughtN80612
+            $jcaughtN67865 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67865, [Exception])) {
+                $e = $jcaughtN67865
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'prefetch', $e)
             } else {
-                throw $jcaughtN80612
+                throw $jcaughtN67865
             }
         }
     }
@@ -70,12 +70,12 @@ class PlayerComposite : JObject {
         try {
             $this.player.realize_0()
         } catch {
-            $jcaughtN80762 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN80762, [Exception])) {
-                $e = $jcaughtN80762
+            $jcaughtN68015 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68015, [Exception])) {
+                $e = $jcaughtN68015
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'realize', $e)
             } else {
-                throw $jcaughtN80762
+                throw $jcaughtN68015
             }
         }
     }
@@ -90,13 +90,13 @@ class PlayerComposite : JObject {
         try {
             return $this.player.setMediaTime_1($now)
         } catch {
-            $jcaughtN81036 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN81036, [Exception])) {
-                $e = $jcaughtN81036
+            $jcaughtN68289 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68289, [Exception])) {
+                $e = $jcaughtN68289
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'setMediaTime', $e)
             return [long]([JR]::i32(-1))
             } else {
-                throw $jcaughtN81036
+                throw $jcaughtN68289
             }
         }
         return $null
@@ -107,12 +107,12 @@ class PlayerComposite : JObject {
                 $this.player.start_0()
             }
         } catch {
-            $jcaughtN81281 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN81281, [Exception])) {
-                $e = $jcaughtN81281
+            $jcaughtN68534 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68534, [Exception])) {
+                $e = $jcaughtN68534
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.START_METHOD_NAME, $e)
             } else {
-                throw $jcaughtN81281
+                throw $jcaughtN68534
             }
         }
     }
@@ -120,12 +120,12 @@ class PlayerComposite : JObject {
         try {
             $this.player.stop_0()
         } catch {
-            $jcaughtN81502 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN81502, [Exception])) {
-                $e = $jcaughtN81502
+            $jcaughtN68755 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68755, [Exception])) {
+                $e = $jcaughtN68755
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'stop', $e)
             } else {
-                throw $jcaughtN81502
+                throw $jcaughtN68755
             }
         }
     }

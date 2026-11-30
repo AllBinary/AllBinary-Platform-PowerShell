@@ -64,12 +64,12 @@ class VectorBaseRotationAnimation : RotationAnimation {
                 }
             }
         } catch {
-            $jcaughtN69606 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69606, [Exception])) {
-                $e = $jcaughtN69606
+            $jcaughtN68756 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68756, [Exception])) {
+                $e = $jcaughtN68756
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'paintVectors', $e)
             } else {
-                throw $jcaughtN69606
+                throw $jcaughtN68756
             }
         }
     }

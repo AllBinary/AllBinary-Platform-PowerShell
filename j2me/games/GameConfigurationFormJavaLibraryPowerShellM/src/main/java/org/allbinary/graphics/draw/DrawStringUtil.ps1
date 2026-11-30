@@ -29,12 +29,12 @@ class DrawStringUtil : JObject {
         try {
             $graphics.drawSubstring_6($string, $offset, $length, [JR]::i32($x - $width), $y, $this.anchor)
         } catch {
-            $jcaughtN68667 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68667, [Exception])) {
-                $e = $jcaughtN68667
+            $jcaughtN67102 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67102, [Exception])) {
+                $e = $jcaughtN67102
             [PreLogUtil]::put_3([StringMaker]::new().jinit_StringMaker_0().append_1('Exception: stringLength: ').appendint_1($string.length_0()).append_1(' offset: ').appendint_1($offset).append_1(' currentLength: ').appendint_1($length).toString_0(), $this, 'drawCenterString')
             } else {
-                throw $jcaughtN68667
+                throw $jcaughtN67102
             }
         }
     }
@@ -58,7 +58,7 @@ class DrawStringUtil : JObject {
                         $currentLength = [JR]::i32($size - $offset)
                     }
                     if (([JR]::i32($offset + $currentLength) -ne $size)) {
-                        while ((($currentLength -gt 0) -and ($stringArray[$index].charAt_1([JR]::i32($offset + $currentLength)) -ne 32))) {
+                        while ((($currentLength -gt 0) -and (-not [JR]::eq($stringArray[$index].charAt_1([JR]::i32($offset + $currentLength)), 32)))) {
                             $currentLength--
                         }
                         if (($currentLength -le 4)) {

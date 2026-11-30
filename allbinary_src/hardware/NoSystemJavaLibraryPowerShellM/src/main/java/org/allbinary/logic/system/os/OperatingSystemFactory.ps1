@@ -30,12 +30,12 @@ class OperatingSystemFactory : JObject {
             [JSystem]::out.println_1($osString)
             $this.logUtil.putF_3($osString, $this, $commonStrings.GET_INSTANCE)
         } catch {
-            $jcaughtN68083 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68083, [Exception])) {
-                $e = $jcaughtN68083
+            $jcaughtN66761 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN66761, [Exception])) {
+                $e = $jcaughtN66761
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.GET_INSTANCE, $e)
             } else {
-                throw $jcaughtN68083
+                throw $jcaughtN66761
             }
         }
         return $this.genericOperatingSystem

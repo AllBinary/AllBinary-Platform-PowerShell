@@ -39,12 +39,12 @@ class TimeUtil : JObject {
         $calendar_l.set_6($year, $month, $day, $hour, $minute, $second)
     }
     [void] setExpirationCalendar_7($calendar_l, $yearsString, $monthsString, $daysString, $hoursString, $minutesString, $secondsString) {
-        $year = [JR]::i32($calendar_l.get_1([Calendar]::YEAR) + $yearsString.intValue_0())
-        $month = [JR]::i32($calendar_l.get_1([Calendar]::MONTH) + $monthsString.intValue_0())
-        $day = [JR]::i32($calendar_l.get_1([Calendar]::DAY_OF_MONTH) + $daysString.intValue_0())
-        $hour = [JR]::i32($calendar_l.get_1([Calendar]::HOUR) + $hoursString.intValue_0())
-        $minute = [JR]::i32($calendar_l.get_1([Calendar]::MINUTE) + $minutesString.intValue_0())
-        $second = [JR]::i32($calendar_l.get_1([Calendar]::SECOND) + $secondsString.intValue_0())
+        $year = ($calendar_l.get_1([Calendar]::YEAR) + $yearsString.intValue_0())
+        $month = ($calendar_l.get_1([Calendar]::MONTH) + $monthsString.intValue_0())
+        $day = ($calendar_l.get_1([Calendar]::DAY_OF_MONTH) + $daysString.intValue_0())
+        $hour = ($calendar_l.get_1([Calendar]::HOUR) + $hoursString.intValue_0())
+        $minute = ($calendar_l.get_1([Calendar]::MINUTE) + $minutesString.intValue_0())
+        $second = ($calendar_l.get_1([Calendar]::SECOND) + $secondsString.intValue_0())
         $calendar_l.set_6($year, $month, $day, $hour, $minute, $second)
     }
     [object] getTotalTime_6($yearString, $monthString, $dayString, $hourString, $minuteString, $secondString) {

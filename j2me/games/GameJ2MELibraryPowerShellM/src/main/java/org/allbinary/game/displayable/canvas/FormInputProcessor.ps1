@@ -33,12 +33,12 @@ class FormInputProcessor : InputProcessor {
             $gameKeyEvent = $this.gameKeyEventFactory.getInstanceForInput_2($this.allBinaryGameCanvas, $input_)
             $this.downKeyEventHandler.fireEventForGameKeyEvent_1($gameKeyEvent)
         } catch {
-            $jcaughtN83891 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN83891, [Exception])) {
-                $e = $jcaughtN83891
+            $jcaughtN76309 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN76309, [Exception])) {
+                $e = $jcaughtN76309
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.gameInputStrings.ADD_KEY_EVENT, $e)
             } else {
-                throw $jcaughtN83891
+                throw $jcaughtN76309
             }
         }
     }
@@ -54,12 +54,12 @@ class FormInputProcessor : InputProcessor {
                 $this.upGameKeyEventHandler.getInstanceForDevice_1($deviceId).fireEvent_1($gameKeyEvent)
             }
         } catch {
-            $jcaughtN84458 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN84458, [Exception])) {
-                $e = $jcaughtN84458
+            $jcaughtN76876 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN76876, [Exception])) {
+                $e = $jcaughtN76876
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.gameInputStrings.ADD_KEY_EVENT, $e)
             } else {
-                throw $jcaughtN84458
+                throw $jcaughtN76876
             }
         }
     }

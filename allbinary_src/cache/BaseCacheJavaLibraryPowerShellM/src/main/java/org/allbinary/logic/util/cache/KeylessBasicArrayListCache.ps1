@@ -22,13 +22,13 @@ class KeylessBasicArrayListCache : IndexedBasicArrayListCache {
             $list_l = $this.getAt_1(($this.index++))
             return $list_l
         } catch {
-            $jcaughtN68061 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68061, [Exception])) {
-                $e = $jcaughtN68061
+            $jcaughtN66997 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN66997, [Exception])) {
+                $e = $jcaughtN66997
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.GET, $e)
             return $this.basicArrayListUtil.getImmutableInstance_0()
             } else {
-                throw $jcaughtN68061
+                throw $jcaughtN66997
             }
         }
         return $null

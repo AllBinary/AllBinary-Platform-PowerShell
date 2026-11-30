@@ -40,12 +40,12 @@ class StreamUtil : JObject {
             $this.get_3($inputStream, $outputStream, $byteArray)
             return $outputStream.toByteArray_0()
         } catch {
-            $jcaughtN69233 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69233, [Exception])) {
-                $e = $jcaughtN69233
+            $jcaughtN66769 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN66769, [Exception])) {
+                $e = $jcaughtN66769
             throw [JR]::throwable($e)
             } else {
-                throw $jcaughtN69233
+                throw $jcaughtN66769
             }
         } finally {
             $this.close_1($outputStream)
@@ -59,14 +59,14 @@ class StreamUtil : JObject {
             }
             return $true
         } catch {
-            $jcaughtN69504 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69504, [Exception])) {
-                $e = $jcaughtN69504
+            $jcaughtN67040 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67040, [Exception])) {
+                $e = $jcaughtN67040
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.CLOSE, $e)
             return $false
             } else {
-                throw $jcaughtN69504
+                throw $jcaughtN67040
             }
         }
         return $null

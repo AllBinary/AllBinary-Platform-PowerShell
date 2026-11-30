@@ -31,7 +31,7 @@ class ImageTypeUtil : JObject {
         $index = [JR]::i32($this.list.size_0() - 1)
         for (; ($index -ge 0); $index--) {
             $name = $this.list.get_1($index)
-            if (($mediaFileType.compareTo_1($name) -eq 0)) {
+            if (([JR]::eq($mediaFileType.compareTo_1($name), 0))) {
                 return $true
             }
         }

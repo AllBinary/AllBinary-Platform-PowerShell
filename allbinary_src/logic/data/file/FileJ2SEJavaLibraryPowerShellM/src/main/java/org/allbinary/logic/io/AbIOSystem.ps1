@@ -27,7 +27,7 @@ class AbIOSystem : JObject {
         return $null
     }
     [object] isType_1($type_l) {
-        if (($this.type.compareTo_1($type_l) -eq 0)) {
+        if (([JR]::eq($this.type.compareTo_1($type_l), 0))) {
             return $true
         } else {
             return $false

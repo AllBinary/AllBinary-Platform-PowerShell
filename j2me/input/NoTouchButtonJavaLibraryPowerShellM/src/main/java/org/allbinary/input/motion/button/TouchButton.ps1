@@ -45,12 +45,12 @@ class TouchButton : Paintable {
             $this.animationX = $point.getX_0()
             $this.animationY = $point.getY_0()
         } catch {
-            $jcaughtN70691 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN70691, [Exception])) {
-                $e = $jcaughtN70691
+            $jcaughtN69206 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN69206, [Exception])) {
+                $e = $jcaughtN69206
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'updateRectangle', $e)
             } else {
-                throw $jcaughtN70691
+                throw $jcaughtN69206
             }
         }
     }

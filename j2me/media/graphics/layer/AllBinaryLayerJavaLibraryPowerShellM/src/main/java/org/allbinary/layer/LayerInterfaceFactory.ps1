@@ -33,7 +33,7 @@ class LayerInterfaceFactory : JObject {
         $commonStrings = [CommonStrings]::getInstance_0()
         $this.logUtil.putF_3([StringMaker]::new().jinit_StringMaker_0().append_1($this.HASHTABLE_LABEL).append_1([StringUtil]::getInstance_0().toString_1($hashtable)).toString_0(), $this, $commonStrings.GET_INSTANCE)
         $typeInteger = $hashtable.get_1([Layer]::ID)
-        $layerInterfaceFactoryInterface = $this.list.objectArray[[JR]::i32($typeInteger.intValue_0() - 1)]
+        $layerInterfaceFactoryInterface = $this.list.objectArray[($typeInteger.intValue_0() - 1)]
         return $layerInterfaceFactoryInterface.getNextInstance_4($hashtable, $x, $y, $z)
         return $null
     }

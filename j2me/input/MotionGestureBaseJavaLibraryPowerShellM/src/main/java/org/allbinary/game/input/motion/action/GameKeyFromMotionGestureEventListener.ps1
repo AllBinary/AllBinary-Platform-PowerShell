@@ -32,13 +32,13 @@ class GameKeyFromMotionGestureEventListener : CompleteMotionGestureInputEventLis
                 }
             }
         } catch {
-            $jcaughtN69228 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69228, [Exception])) {
-                $e = $jcaughtN69228
+            $jcaughtN68054 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68054, [Exception])) {
+                $e = $jcaughtN68054
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, 'onCompleteMotionGestureInputEvent', $e)
             } else {
-                throw $jcaughtN69228
+                throw $jcaughtN68054
             }
         }
     }

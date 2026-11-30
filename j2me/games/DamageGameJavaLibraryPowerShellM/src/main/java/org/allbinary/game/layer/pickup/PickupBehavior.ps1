@@ -36,13 +36,13 @@ class PickupBehavior : JObject {
                 $pickupProcessorInterface.process_1($this.ownerLayerInterface)
             }
         } catch {
-            $jcaughtN72892 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN72892, [Exception])) {
-                $e = $jcaughtN72892
+            $jcaughtN70405 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN70405, [Exception])) {
+                $e = $jcaughtN70405
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, 'doPickup', $e)
             } else {
-                throw $jcaughtN72892
+                throw $jcaughtN70405
             }
         }
     }
@@ -63,13 +63,13 @@ class PickupBehavior : JObject {
             }
             $pickupLayerInterface.setPickedUp_0()
         } catch {
-            $jcaughtN73242 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN73242, [Exception])) {
-                $e = $jcaughtN73242
+            $jcaughtN70755 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN70755, [Exception])) {
+                $e = $jcaughtN70755
             $commonStrings = [CommonStrings]::getInstance_0()
             [PreLogUtil]::putOE_4($commonStrings.EXCEPTION, $this, 'doPickup', $e)
             } else {
-                throw $jcaughtN73242
+                throw $jcaughtN70755
             }
         }
     }

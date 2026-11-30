@@ -33,12 +33,12 @@ class CreateGameRunnable : JObject {
             [DemoGameMidletEventHandler]::getInstance_0().fireEvent_1($this.startGameMidletEvent)
             $this.logUtil.putF_3($this.commonStrings.END_RUNNABLE, $this, $this.commonStrings.RUN)
         } catch {
-            $jcaughtN84067 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN84067, [Exception])) {
-                $e = $jcaughtN84067
+            $jcaughtN73783 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN73783, [Exception])) {
+                $e = $jcaughtN73783
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.RUN, $e)
             } else {
-                throw $jcaughtN84067
+                throw $jcaughtN73783
             }
         }
     }

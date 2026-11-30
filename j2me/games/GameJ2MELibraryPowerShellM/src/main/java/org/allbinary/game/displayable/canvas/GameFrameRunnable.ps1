@@ -28,13 +28,13 @@ class GameFrameRunnable : GameRunnable {
                 $allBinaryGameCanvas_l.notifyDonePainting_0()
             }
         } catch {
-            $jcaughtN81701 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN81701, [Exception])) {
-                $e = $jcaughtN81701
+            $jcaughtN74447 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN74447, [Exception])) {
+                $e = $jcaughtN74447
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.RUN, $e)
             } else {
-                throw $jcaughtN81701
+                throw $jcaughtN74447
             }
         }
     }

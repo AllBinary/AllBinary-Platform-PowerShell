@@ -59,13 +59,13 @@ class SimpleFileUtil : JObject {
             $byteArray = $this.streamUtil.getByteArray_3($inputStream, $outputStream2, $byteArray1)
             $this.streamUtil.close_1($inputStream)
         } catch {
-            $jcaughtN70668 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN70668, [Exception])) {
-                $e = $jcaughtN70668
+            $jcaughtN68014 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68014, [Exception])) {
+                $e = $jcaughtN68014
             $this.streamUtil.close_1($inputStream)
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.ADD, $e)
             } else {
-                throw $jcaughtN70668
+                throw $jcaughtN68014
             }
         }
         if (([JR]::isNull($byteArray))) {

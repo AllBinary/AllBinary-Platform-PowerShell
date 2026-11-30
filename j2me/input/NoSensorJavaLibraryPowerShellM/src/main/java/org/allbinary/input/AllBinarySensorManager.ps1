@@ -34,12 +34,12 @@ class AllBinarySensorManager : JObject {
             [GyroSensorFactory]::init_0()
             [AccelerometerSensorFactory]::init_0()
         } catch {
-            $jcaughtN68871 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68871, [Exception])) {
-                $e = $jcaughtN68871
+            $jcaughtN67241 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67241, [Exception])) {
+                $e = $jcaughtN67241
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.CONSTRUCTOR, $e)
             } else {
-                throw $jcaughtN68871
+                throw $jcaughtN67241
             }
         }
         return $this

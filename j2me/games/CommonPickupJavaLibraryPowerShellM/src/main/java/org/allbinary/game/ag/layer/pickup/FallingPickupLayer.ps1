@@ -7,8 +7,8 @@ class FallingPickupLayer : PickupLayer {
 
     [void] initFields_FallingPickupLayer() {
     }
-    [object] jinit_FallingPickupLayer_1($remoteInfo_l) {
-        $this.jinit_PickupLayer_7([FallingPickupLayer]::NAME, $remoteInfo_l, 0, [CountedPickedUpLayerInterfaceFactory]::NULL_COUNTED_PICKUP_LAYER_FACTORY, [NullAnimationFactory]::getFactoryInstance_0().getInstance_1(0), [Rectangle]::new().jinit_Rectangle_3([PointFactory]::getInstance_0().ZERO_ZERO, 0, 0), [ViewPosition]::getInstanceD_0())
+    [object] jinit_FallingPickupLayer_1($remoteInfo) {
+        $this.jinit_PickupLayer_7([FallingPickupLayer]::NAME, $remoteInfo, 0, [CountedPickedUpLayerInterfaceFactory]::NULL_COUNTED_PICKUP_LAYER_FACTORY, [NullAnimationFactory]::getFactoryInstance_0().getInstance_1(0), [Rectangle]::new().jinit_Rectangle_3([PointFactory]::getInstance_0().ZERO_ZERO, 0, 0), [ViewPosition]::getInstanceD_0())
         $this.initFields_FallingPickupLayer()
         return $this
     }

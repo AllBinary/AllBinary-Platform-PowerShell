@@ -36,14 +36,14 @@ class KeySpecFactory : JObject {
                 throw [JR]::throwable([RuntimeException]::new().jinit_RuntimeException_0())
             }
         } catch {
-            $jcaughtN66861 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN66861, [Exception])) {
-                $e = $jcaughtN66861
+            $jcaughtN66501 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN66501, [Exception])) {
+                $e = $jcaughtN66501
             $commonStrings = [CommonStrings]::getInstance_0()
             [PreLogUtil]::putOE_4($commonStrings.EXCEPTION, $this, $commonStrings.GET_INSTANCE, $e)
             throw [JR]::throwable([RuntimeException]::new().jinit_RuntimeException_0())
             } else {
-                throw $jcaughtN66861
+                throw $jcaughtN66501
             }
         }
         return $null

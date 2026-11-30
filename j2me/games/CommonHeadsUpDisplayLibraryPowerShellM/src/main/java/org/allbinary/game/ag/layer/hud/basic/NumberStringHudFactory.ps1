@@ -29,15 +29,15 @@ class NumberStringHudFactory : JObject {
         try {
             return [NumberStringHud]::new().jinit_NumberStringHud_6([StringUtil]::getInstance_0().EMPTY_STRING, 9, [BasicHudFactory]::getInstance_0().ABSOLUTE, 1, 0, [BasicColorFactory]::getInstance_0().NULL_COLOR)
         } catch {
-            $jcaughtN69432 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69432, [Exception])) {
-                $e = $jcaughtN69432
+            $jcaughtN68178 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68178, [Exception])) {
+                $e = $jcaughtN68178
             $logUtil = [LogUtil]::getInstance_0()
             $commonStrings = [CommonStrings]::getInstance_0()
             $logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.CONSTRUCTOR, $e)
             throw [JR]::throwable([RuntimeException]::new().jinit_RuntimeException_0())
             } else {
-                throw $jcaughtN69432
+                throw $jcaughtN68178
             }
         }
         return $null

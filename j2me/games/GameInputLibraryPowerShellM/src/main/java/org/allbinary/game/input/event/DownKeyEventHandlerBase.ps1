@@ -38,12 +38,12 @@ class DownKeyEventHandlerBase : BasicEventHandler {
                 $playerGameInput = $this.list.objectArray[$index]
                 $playerGameInput.onDownKey_1($eventObject)
             } catch {
-                $jcaughtN68402 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN68402, [Exception])) {
-                    $e = $jcaughtN68402
+                $jcaughtN67826 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN67826, [Exception])) {
+                    $e = $jcaughtN67826
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN68402
+                    throw $jcaughtN67826
                 }
             }
         }
@@ -54,12 +54,12 @@ class DownKeyEventHandlerBase : BasicEventHandler {
                 $eventListenerInterface = $this.eventListenerInterfaceList.get_1($index)
                 $this.processI_2($eventObject, $eventListenerInterface)
             } catch {
-                $jcaughtN68761 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN68761, [Exception])) {
-                    $e = $jcaughtN68761
+                $jcaughtN68185 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN68185, [Exception])) {
+                    $e = $jcaughtN68185
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN68761
+                    throw $jcaughtN68185
                 }
             }
             $index++
@@ -73,12 +73,12 @@ class DownKeyEventHandlerBase : BasicEventHandler {
                 $playerGameInput = $this.list.objectArray[$index]
                 $playerGameInput.onDownKeyEvent_1($eventObject)
             } catch {
-                $jcaughtN69152 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN69152, [Exception])) {
-                    $e = $jcaughtN69152
+                $jcaughtN68576 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN68576, [Exception])) {
+                    $e = $jcaughtN68576
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN69152
+                    throw $jcaughtN68576
                 }
             }
         }
@@ -89,12 +89,12 @@ class DownKeyEventHandlerBase : BasicEventHandler {
                 $eventListenerInterface = $this.eventListenerInterfaceList.get_1($index)
                 $this.processEvent_2($eventObject, $eventListenerInterface)
             } catch {
-                $jcaughtN69496 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN69496, [Exception])) {
-                    $e = $jcaughtN69496
+                $jcaughtN68920 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN68920, [Exception])) {
+                    $e = $jcaughtN68920
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN69496
+                    throw $jcaughtN68920
                 }
             }
             $index++
@@ -121,12 +121,12 @@ class DownKeyEventHandlerBase : BasicEventHandler {
                 $stringBuffer.append_1([DownKeyEventHandlerBase]::LISTENER_LABEL)
                 $stringBuffer.append_1($eventListenerInterface.toString_0())
             } catch {
-                $jcaughtN70450 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN70450, [Exception])) {
-                    $e = $jcaughtN70450
+                $jcaughtN69874 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN69874, [Exception])) {
+                    $e = $jcaughtN69874
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.TOSTRING, $e)
                 } else {
-                    throw $jcaughtN70450
+                    throw $jcaughtN69874
                 }
             }
         }

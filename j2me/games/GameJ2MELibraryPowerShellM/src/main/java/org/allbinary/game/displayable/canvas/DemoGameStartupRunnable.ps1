@@ -23,14 +23,14 @@ class DemoGameStartupRunnable : ABRunnable {
             $this.demoCanvas.start_0()
             $this.setRunning_1($false)
         } catch {
-            $jcaughtN81941 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN81941, [Exception])) {
-                $e = $jcaughtN81941
+            $jcaughtN74759 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN74759, [Exception])) {
+                $e = $jcaughtN74759
             $this.setRunning_1($false)
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.RUN, $e)
             } else {
-                throw $jcaughtN81941
+                throw $jcaughtN74759
             }
         }
     }

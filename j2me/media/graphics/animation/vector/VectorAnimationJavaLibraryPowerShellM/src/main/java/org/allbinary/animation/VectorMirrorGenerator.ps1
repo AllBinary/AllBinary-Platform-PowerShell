@@ -49,14 +49,14 @@ class VectorMirrorGenerator : JObject {
             $newPoints = $this.vectorAnimationUtil.toAnimationArrayFromListOfPointList_1($pointsBasicArrayList)
             return $newPoints
         } catch {
-            $jcaughtN68466 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68466, [Exception])) {
-                $e = $jcaughtN68466
+            $jcaughtN67166 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67166, [Exception])) {
+                $e = $jcaughtN67166
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.GET_INSTANCE, $e)
             return [NullUtil]::getInstance_0().NULL_INT_ARRAY_ARRAY_ARRAY
             } else {
-                throw $jcaughtN68466
+                throw $jcaughtN67166
             }
         }
         return $null

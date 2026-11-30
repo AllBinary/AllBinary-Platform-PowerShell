@@ -27,12 +27,12 @@ class LicenseServerInitFileUtil : JObject {
                 $this.write_0()
             }
         } catch {
-            $jcaughtN71245 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN71245, [Exception])) {
-                $e = $jcaughtN71245
+            $jcaughtN67371 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67371, [Exception])) {
+                $e = $jcaughtN67371
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.INIT, $e)
             } else {
-                throw $jcaughtN71245
+                throw $jcaughtN67371
             }
         }
     }
@@ -58,12 +58,12 @@ class LicenseServerInitFileUtil : JObject {
             $this.logUtil.putF_3(('Wrote Bytes: ' + [JR]::str($index)), $this, $this.commonStrings.INIT)
             $fileOutputStream.flush_0()
         } catch {
-            $jcaughtN71670 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN71670, [Exception])) {
-                $e = $jcaughtN71670
+            $jcaughtN67796 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67796, [Exception])) {
+                $e = $jcaughtN67796
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.INIT, $e)
             } else {
-                throw $jcaughtN71670
+                throw $jcaughtN67796
             }
         } finally {
             [StreamUtil]::getInstance_0().close_1($fileOutputStream)

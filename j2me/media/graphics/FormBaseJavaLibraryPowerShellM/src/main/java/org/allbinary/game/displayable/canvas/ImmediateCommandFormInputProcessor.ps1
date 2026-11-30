@@ -22,12 +22,12 @@ class ImmediateCommandFormInputProcessor : CommandFormInputProcessor {
                 $this.gameCommandCanvas.repaintBehavior.onChangeRepaint_1($this.getCanvas_0())
             }
         } catch {
-            $jcaughtN80465 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN80465, [Exception])) {
-                $e = $jcaughtN80465
+            $jcaughtN71705 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN71705, [Exception])) {
+                $e = $jcaughtN71705
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.gameInputStrings.ON_PRESS_GAME_KEY, $e)
             } else {
-                throw $jcaughtN80465
+                throw $jcaughtN71705
             }
         }
     }
@@ -39,12 +39,12 @@ class ImmediateCommandFormInputProcessor : CommandFormInputProcessor {
                 $this.gameCommandCanvas.repaintBehavior.onChangeRepaint_1($this.getCanvas_0())
             }
         } catch {
-            $jcaughtN80762 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN80762, [Exception])) {
-                $e = $jcaughtN80762
+            $jcaughtN72002 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN72002, [Exception])) {
+                $e = $jcaughtN72002
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.gameInputStrings.ON_DOWN_GAME_KEY, $e)
             } else {
-                throw $jcaughtN80762
+                throw $jcaughtN72002
             }
         }
     }
@@ -56,12 +56,12 @@ class ImmediateCommandFormInputProcessor : CommandFormInputProcessor {
                 $this.gameCommandCanvas.repaintBehavior.onChangeRepaint_1($this.getCanvas_0())
             }
         } catch {
-            $jcaughtN81059 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN81059, [Exception])) {
-                $e = $jcaughtN81059
+            $jcaughtN72299 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN72299, [Exception])) {
+                $e = $jcaughtN72299
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.gameInputStrings.ON_UP_GAME_KEY, $e)
             } else {
-                throw $jcaughtN81059
+                throw $jcaughtN72299
             }
         }
     }
@@ -73,12 +73,12 @@ class ImmediateCommandFormInputProcessor : CommandFormInputProcessor {
                 $this.gameCommandCanvas.repaintBehavior.onChangeRepaint_1($this.getCanvas_0())
             }
         } catch {
-            $jcaughtN81356 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN81356, [Exception])) {
-                $e = $jcaughtN81356
+            $jcaughtN72596 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN72596, [Exception])) {
+                $e = $jcaughtN72596
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'onMotionGestureEvent', $e)
             } else {
-                throw $jcaughtN81356
+                throw $jcaughtN72596
             }
         }
     }

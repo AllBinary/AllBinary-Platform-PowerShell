@@ -26,13 +26,13 @@ class TouchButtonInput : Input {
             $gameKey = $inputToGameKeyMapping.getInstance_1($this.getId_0())
             $this.gameKeyEvent = $this.gameKeyEventFactory.getInstanceForInput_2($this, $gameKey)
         } catch {
-            $jcaughtN69206 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69206, [Exception])) {
-                $e = $jcaughtN69206
+            $jcaughtN67660 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67660, [Exception])) {
+                $e = $jcaughtN67660
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.UPDATE, $e)
             } else {
-                throw $jcaughtN69206
+                throw $jcaughtN67660
             }
         }
     }

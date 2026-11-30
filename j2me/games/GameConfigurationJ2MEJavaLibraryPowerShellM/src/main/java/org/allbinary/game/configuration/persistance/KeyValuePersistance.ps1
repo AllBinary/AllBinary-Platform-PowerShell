@@ -49,12 +49,12 @@ class KeyValuePersistance : BasicPersitance {
                 }
             }
         } catch {
-            $jcaughtN71857 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN71857, [Exception])) {
-                $e = $jcaughtN71857
+            $jcaughtN68242 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68242, [Exception])) {
+                $e = $jcaughtN68242
             throw [JR]::throwable($e)
             } else {
-                throw $jcaughtN71857
+                throw $jcaughtN68242
             }
         } finally {
             if ((-not [JR]::isNull($recordStore))) {
@@ -87,12 +87,12 @@ class KeyValuePersistance : BasicPersitance {
             $savedGameBytes = $tsUtil_l.getByteArray_1($byteArrayOutputStream.toString_0())
             $recordStore.addRecord_3($savedGameBytes, 0, $savedGameBytes.Length)
         } catch {
-            $jcaughtN73302 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN73302, [Exception])) {
-                $e = $jcaughtN73302
+            $jcaughtN69687 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN69687, [Exception])) {
+                $e = $jcaughtN69687
             throw [JR]::throwable($e)
             } else {
-                throw $jcaughtN73302
+                throw $jcaughtN69687
             }
         } finally {
             if ((-not [JR]::isNull($recordStore))) {

@@ -23,12 +23,12 @@ class PlayerQueue : JObject {
                 $this.list.add_1($sound)
             }
         } catch {
-            $jcaughtN67767 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN67767, [Exception])) {
-                $e = $jcaughtN67767
+            $jcaughtN67096 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67096, [Exception])) {
+                $e = $jcaughtN67096
             [PreLogUtil]::put_3($this.commonStrings.EXCEPTION, $this, $this.commonStrings.ADD)
             } else {
-                throw $jcaughtN67767
+                throw $jcaughtN67096
             }
         }
     }
@@ -48,9 +48,9 @@ class PlayerQueue : JObject {
             }
             return $played
         } catch {
-            $jcaughtN68045 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68045, [Exception])) {
-                $e = $jcaughtN68045
+            $jcaughtN67374 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67374, [Exception])) {
+                $e = $jcaughtN67374
             $resource = [StringUtil]::getInstance_0().EMPTY_STRING
             if ((-not [JR]::isNull($sound))) {
                 $resource = $sound.getResource_0()
@@ -58,7 +58,7 @@ class PlayerQueue : JObject {
             [PreLogUtil]::put_3([StringMaker]::new().jinit_StringMaker_0().append_1($this.commonStrings.EXCEPTION_LABEL).append_1($resource).toString_0(), $this, $this.commonStrings.PROCESS)
             return $false
             } else {
-                throw $jcaughtN68045
+                throw $jcaughtN67374
             }
         }
         return $null

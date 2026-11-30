@@ -7,7 +7,7 @@ class ABCustomImageItem : ABCustomItem {
     [void] initFields_ABCustomImageItem() {
         $this.yOffset = 0
     }
-    [object] jinit_ABCustomImageItem_6($label, $image_l, $layout_l, $altText, $basicColor, $yOffset_l) {
+    [object] jinit_ABCustomImageItem_6($label, $image, $layout, $altText, $basicColor, $yOffset_l) {
         $this.jinit_ABCustomItem_3($label, $basicColor, $basicColor)
         $this.initFields_ABCustomImageItem()
         return $this

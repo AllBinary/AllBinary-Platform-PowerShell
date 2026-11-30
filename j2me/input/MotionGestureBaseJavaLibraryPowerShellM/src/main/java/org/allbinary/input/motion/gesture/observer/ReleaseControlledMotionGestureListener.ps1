@@ -67,12 +67,12 @@ class ReleaseControlledMotionGestureListener : JObject {
             $this.signed.onMotionGestureCompleted_1($this.motionGestureCollection)
             $this.motionGestureCollection.clear_0()
         } catch {
-            $jcaughtN69989 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69989, [Exception])) {
-                $e = $jcaughtN69989
+            $jcaughtN68920 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68920, [Exception])) {
+                $e = $jcaughtN68920
             $this.logUtil.put_4([StringMaker]::new().jinit_StringMaker_0().append_1($this.commonStrings.EXCEPTION_LABEL).append_1([StringUtil]::getInstance_0().toString_1($ev.getMotionGesture_0())).toString_0(), $this, 'release', $e)
             } else {
-                throw $jcaughtN69989
+                throw $jcaughtN68920
             }
         }
     }

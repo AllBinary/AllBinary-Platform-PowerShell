@@ -15,7 +15,7 @@ class HighScoreUtil : JObject {
     static [object] $SUBMIT_TEXTBOX_COMMAND = $null
 
     static HighScoreUtil() {
-        [HighScoreUtil]::SUBMIT_TEXTBOX_COMMAND = [Command]::new().jinit_Command_4('Submit', [StringUtil]::getInstance_0().EMPTY_STRING, [Command]::SCREEN, 1)
+        [HighScoreUtil]::SUBMIT_TEXTBOX_COMMAND = [JCommand]::new().jinit_JCommand_4('Submit', [StringUtil]::getInstance_0().EMPTY_STRING, [JCommand]::SCREEN, 1)
     }
 
     [void] initFields_HighScoreUtil() {

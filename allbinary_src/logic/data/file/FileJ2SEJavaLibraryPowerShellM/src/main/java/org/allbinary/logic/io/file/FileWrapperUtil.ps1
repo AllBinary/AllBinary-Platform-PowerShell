@@ -20,13 +20,13 @@ class FileWrapperUtil : JObject {
             }
             return $abFileArray
         } catch {
-            $jcaughtN67237 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN67237, [Exception])) {
-                $e = $jcaughtN67237
+            $jcaughtN66197 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN66197, [Exception])) {
+                $e = $jcaughtN66197
             [PreLogUtil]::putSE_4('Exception Wrapping Files', 'FileWrapperUtil', 'wrapFiles', $e)
             return [object[]]::new(0)
             } else {
-                throw $jcaughtN67237
+                throw $jcaughtN66197
             }
         }
         return $null
@@ -35,13 +35,13 @@ class FileWrapperUtil : JObject {
         try {
             return [AbFile]::new().jinit_AbFile_1($file)
         } catch {
-            $jcaughtN67670 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN67670, [Exception])) {
-                $e = $jcaughtN67670
+            $jcaughtN66630 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN66630, [Exception])) {
+                $e = $jcaughtN66630
             [PreLogUtil]::putSE_4('Exception Wrapping File', 'FileWrapperUtil', 'wrapFile', $e)
             return [AbFile]::NULL_FILE
             } else {
-                throw $jcaughtN67670
+                throw $jcaughtN66630
             }
         }
         return $null

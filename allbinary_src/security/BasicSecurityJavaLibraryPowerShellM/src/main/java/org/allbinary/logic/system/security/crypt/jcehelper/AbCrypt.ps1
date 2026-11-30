@@ -23,12 +23,12 @@ class AbCrypt : JObject {
             try {
                 [Security]::addProvider_1([BouncyCastleProvider]::new().jinit_BouncyCastleProvider_0())
             } catch {
-                $jcaughtN67520 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN67520, [Exception])) {
-                    $e = $jcaughtN67520
+                $jcaughtN66927 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN66927, [Exception])) {
+                    $e = $jcaughtN66927
                 [PreLogUtil]::putOE_4($commonStrings.EXCEPTION, $this, $commonStrings.INIT, $e)
                 } else {
-                    throw $jcaughtN67520
+                    throw $jcaughtN66927
                 }
             }
             $key = $this.tsUtil.getByteArray_1($keyAsString)
@@ -38,12 +38,12 @@ class AbCrypt : JObject {
             $cipher = [Cipher]::getInstance_1($this.algorithm)
             $this.secretComposite = [SecretComposite]::new().jinit_SecretComposite_3($secretKey, $cipher, $key)
         } catch {
-            $jcaughtN67512 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN67512, [Exception])) {
-                $e = $jcaughtN67512
+            $jcaughtN66919 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN66919, [Exception])) {
+                $e = $jcaughtN66919
             [PreLogUtil]::putOE_4('init Failed', $this, $commonStrings.INIT, $e)
             } else {
-                throw $jcaughtN67512
+                throw $jcaughtN66919
             }
         }
     }
@@ -51,13 +51,13 @@ class AbCrypt : JObject {
         try {
             return $this.secretComposite.encrypt_1($array)
         } catch {
-            $jcaughtN68204 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68204, [Exception])) {
-                $e = $jcaughtN68204
+            $jcaughtN67611 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67611, [Exception])) {
+                $e = $jcaughtN67611
             [PreLogUtil]::putOE_4('Encrypt Failed', $this, 'encrypt', $e)
             return [NullUtil]::getInstance_0().NULL_BYTE_ARRAY
             } else {
-                throw $jcaughtN68204
+                throw $jcaughtN67611
             }
         }
         return $null
@@ -66,13 +66,13 @@ class AbCrypt : JObject {
         try {
             return $this.secretComposite.decrypt_1($array)
         } catch {
-            $jcaughtN68428 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68428, [Exception])) {
-                $e = $jcaughtN68428
+            $jcaughtN67835 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67835, [Exception])) {
+                $e = $jcaughtN67835
             [PreLogUtil]::putOE_4('decrypt Failed', $this, 'decrypt', $e)
             return [NullUtil]::getInstance_0().NULL_BYTE_ARRAY
             } else {
-                throw $jcaughtN68428
+                throw $jcaughtN67835
             }
         }
         return $null

@@ -59,12 +59,12 @@ class TouchButtonsPaintableComposite : ProcessPaintable {
             $this.logUtil.putF_3([StringMaker]::new().jinit_StringMaker_0().append_1('GameKey: ').append_1([StringUtil]::getInstance_0().toString_1($gameKey)).append_1(' MotionGestureInput: ').append_1([StringUtil]::getInstance_0().toString_1($motionGestureInput)).toString_0(), $this, $this.METHOD_NAME)
             $this.inputMappingInterface.processInputMapping_2($gameKey, $motionGestureInput)
         } catch {
-            $jcaughtN70173 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN70173, [Exception])) {
-                $e = $jcaughtN70173
+            $jcaughtN69226 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN69226, [Exception])) {
+                $e = $jcaughtN69226
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.METHOD_NAME, $e)
             } else {
-                throw $jcaughtN70173
+                throw $jcaughtN69226
             }
         }
     }

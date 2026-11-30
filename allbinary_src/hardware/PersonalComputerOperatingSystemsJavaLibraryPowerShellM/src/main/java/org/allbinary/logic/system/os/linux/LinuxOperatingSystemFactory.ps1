@@ -26,7 +26,7 @@ class LinuxOperatingSystemFactory : JObject {
             $operatingSystems = [OperatingSystems]::getInstance_0()
             $osName = [SystemProperties]::getInstance_0().getName_0()
             $operatingSystemInterface = $null
-            if (($osName.compareTo_1($operatingSystems.LINUX) -eq 0)) {
+            if (([JR]::eq($osName.compareTo_1($operatingSystems.LINUX), 0))) {
                 $operatingSystemInterface = [LinuxOS]::new().jinit_LinuxOS_0()
             } else {
                 if ($operatingSystems.isUnknownSpecificOSAllowed_0()) {
@@ -37,16 +37,16 @@ class LinuxOperatingSystemFactory : JObject {
             }
             return $operatingSystemInterface
         } catch {
-            $jcaughtN69063 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69063, [Exception])) {
-                $e = $jcaughtN69063
+            $jcaughtN67214 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67214, [Exception])) {
+                $e = $jcaughtN67214
             if ([LogConfigTypes]::LOGGING.contains_1([LogConfigTypeFactory]::getInstance_0().FACTORYERROR)) {
                 $commonStrings = [CommonStrings]::getInstance_0()
                 $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.GET_INSTANCE, $e)
             }
             return [NoOperatingSystem]::NO_OPERATING_SYSTEM
             } else {
-                throw $jcaughtN69063
+                throw $jcaughtN67214
             }
         }
         return $null

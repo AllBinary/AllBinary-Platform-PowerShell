@@ -43,12 +43,12 @@ class BasicPersitance : JObject {
             $recordStore = [RecordStore]::openRecordStore_2($this.getRecordId_1($abeClientInformation), $true)
             $recordStore.deleteRecord_1($deleteId)
         } catch {
-            $jcaughtN69820 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69820, [Exception])) {
-                $e = $jcaughtN69820
+            $jcaughtN68321 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68321, [Exception])) {
+                $e = $jcaughtN68321
             throw [JR]::throwable($e)
             } else {
-                throw $jcaughtN69820
+                throw $jcaughtN68321
             }
         } finally {
             if ((-not [JR]::isNull($recordStore))) {

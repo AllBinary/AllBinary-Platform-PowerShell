@@ -29,12 +29,12 @@ class AbPath : JObject {
             $EMPTY_STRING_l = [StringUtil]::getInstance_0().EMPTY_STRING
             return [AbPath]::new().jinit_AbPath_2($EMPTY_STRING_l, $EMPTY_STRING_l)
         } catch {
-            $jcaughtN67001 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN67001, [Exception])) {
-                $ex = $jcaughtN67001
+            $jcaughtN66654 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN66654, [Exception])) {
+                $ex = $jcaughtN66654
             throw [JR]::throwable([RuntimeException]::new().jinit_RuntimeException_0())
             } else {
-                throw $jcaughtN67001
+                throw $jcaughtN66654
             }
         }
         return $null
@@ -83,7 +83,7 @@ class AbPath : JObject {
             $beginIndex = $tempPath.indexOf_1($this.commonSeps.COLON)
             if (($beginIndex -ge 0)) {
                 $beginIndex++
-                while ((($tempPath.charAt_1($beginIndex) -eq $this.abPathData.SEPARATORCHAR) -or ($tempPath.charAt_1($beginIndex) -eq $filePathData.SEPARATORCHAR))) {
+                while ((([JR]::eq($tempPath.charAt_1($beginIndex), $this.abPathData.SEPARATORCHAR)) -or ([JR]::eq($tempPath.charAt_1($beginIndex), $filePathData.SEPARATORCHAR)))) {
                     $beginIndex++
                     $this.numberOfSeps++
                     if (($this.numberOfSeps -gt 2)) {

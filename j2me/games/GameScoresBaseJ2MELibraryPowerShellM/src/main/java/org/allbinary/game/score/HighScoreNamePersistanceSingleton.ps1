@@ -57,12 +57,12 @@ class HighScoreNamePersistanceSingleton : JObject {
             $recordStore = [RecordStore]::openRecordStore_2($this.getRecordId_1($abeClientInformation), $true)
             $recordStore.deleteRecord_1($deleteId)
         } catch {
-            $jcaughtN73241 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN73241, [Exception])) {
-                $e = $jcaughtN73241
+            $jcaughtN69496 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN69496, [Exception])) {
+                $e = $jcaughtN69496
             throw [JR]::throwable($e)
             } else {
-                throw $jcaughtN73241
+                throw $jcaughtN69496
             }
         } finally {
             if ((-not [JR]::isNull($recordStore))) {
@@ -99,13 +99,13 @@ class HighScoreNamePersistanceSingleton : JObject {
                 }
             }
         } catch {
-            $jcaughtN73788 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN73788, [Exception])) {
-                $e = $jcaughtN73788
+            $jcaughtN70043 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN70043, [Exception])) {
+                $e = $jcaughtN70043
             $this.save_3($abeClientInformation, $gameInfo, $this.name)
             $this.logUtil.putF_3([StringMaker]::new().jinit_StringMaker_0().append_1($this.commonStrings.EXCEPTION_LABEL).append_1([ExceptionUtil]::getInstance_0().getStackTrace_1($e)).toString_0(), $this, $this.commonStrings.LOAD)
             } else {
-                throw $jcaughtN73788
+                throw $jcaughtN70043
             }
         } finally {
             try {
@@ -114,12 +114,12 @@ class HighScoreNamePersistanceSingleton : JObject {
                     $recordStore.closeRecordStore_0()
                 }
             } catch {
-                $jcaughtN73796 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN73796, [RecordStoreException])) {
-                    $e = $jcaughtN73796
+                $jcaughtN70051 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN70051, [RecordStoreException])) {
+                    $e = $jcaughtN70051
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.LOAD, $e)
                 } else {
-                    throw $jcaughtN73796
+                    throw $jcaughtN70051
                 }
             }
         }
@@ -138,12 +138,12 @@ class HighScoreNamePersistanceSingleton : JObject {
             $recordStore.addRecord_3($savedGameBytes, 0, $savedGameBytes.Length)
             $this.name = $name_l
         } catch {
-            $jcaughtN75197 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN75197, [Exception])) {
-                $e = $jcaughtN75197
+            $jcaughtN71452 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN71452, [Exception])) {
+                $e = $jcaughtN71452
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.SAVE, $e)
             } else {
-                throw $jcaughtN75197
+                throw $jcaughtN71452
             }
         } finally {
             try {
@@ -152,12 +152,12 @@ class HighScoreNamePersistanceSingleton : JObject {
                     $recordStore.closeRecordStore_0()
                 }
             } catch {
-                $jcaughtN75205 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN75205, [RecordStoreException])) {
-                    $e = $jcaughtN75205
+                $jcaughtN71460 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN71460, [RecordStoreException])) {
+                    $e = $jcaughtN71460
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.SAVE, $e)
                 } else {
-                    throw $jcaughtN75205
+                    throw $jcaughtN71460
                 }
             }
         }

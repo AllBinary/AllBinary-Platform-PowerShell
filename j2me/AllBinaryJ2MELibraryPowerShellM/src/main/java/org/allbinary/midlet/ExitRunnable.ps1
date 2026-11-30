@@ -30,23 +30,23 @@ class ExitRunnable : JObject {
             $this.logUtil.putF_3($this.commonStrings.END_RUNNABLE, $this, $this.commonStrings.RUN)
             $this.processor.process_0()
         } catch {
-            $jcaughtN75481 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN75481, [Exception])) {
-                $e = $jcaughtN75481
+            $jcaughtN68085 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68085, [Exception])) {
+                $e = $jcaughtN68085
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.RUN, $e)
             try {
                 $this.processor.process_0()
             } catch {
-                $jcaughtN75847 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN75847, [Exception])) {
-                    $e2 = $jcaughtN75847
+                $jcaughtN68451 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN68451, [Exception])) {
+                    $e2 = $jcaughtN68451
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.RUN, $e)
                 } else {
-                    throw $jcaughtN75847
+                    throw $jcaughtN68451
                 }
             }
             } else {
-                throw $jcaughtN75481
+                throw $jcaughtN68085
             }
         }
     }

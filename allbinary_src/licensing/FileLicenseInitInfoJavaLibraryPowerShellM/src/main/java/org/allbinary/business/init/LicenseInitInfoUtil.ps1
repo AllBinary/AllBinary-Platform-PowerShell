@@ -53,14 +53,14 @@ class LicenseInitInfoUtil : JObject {
                 $dataOutputStream.writeUTF_1([DatabaseEncoder]::encode_1($licenseServerCrypted))
             }
         } catch {
-            $jcaughtN71132 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN71132, [Exception])) {
-                $e = $jcaughtN71132
+            $jcaughtN67863 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67863, [Exception])) {
+                $e = $jcaughtN67863
             $this.logUtil.put_4(('Command Failed: ' + $this.INITFILENAME), $this, 'write', $e)
             [FileStreamFactory]::getInstance_0().delete_2($this.filePath, $this.INITFILENAME)
             throw [JR]::throwable($e)
             } else {
-                throw $jcaughtN71132
+                throw $jcaughtN67863
             }
         }
     }
@@ -98,23 +98,23 @@ class LicenseInitInfoUtil : JObject {
                 throw [JR]::throwable([Exception]::new().jinit_Exception_1(('Could Not Load License InitInfo: ' + $this.INITFILENAME)))
             }
         } catch {
-            $jcaughtN72189 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN72189, [Exception])) {
-                $e = $jcaughtN72189
+            $jcaughtN68920 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68920, [Exception])) {
+                $e = $jcaughtN68920
             try {
                 $this.logUtil.put_4(('Command Failed: ' + $this.INITFILENAME), $this, $METHOD_NAME, $e)
             } catch {
-                $jcaughtN73254 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN73254, [Exception])) {
-                    $e2 = $jcaughtN73254
+                $jcaughtN69985 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN69985, [Exception])) {
+                    $e2 = $jcaughtN69985
                 $this.logUtil.put_4(('LicenseInitInfo Read Retry: ' + $this.INITFILENAME), $this, 'readAgain()', $e2)
                 } else {
-                    throw $jcaughtN73254
+                    throw $jcaughtN69985
                 }
             }
             throw [JR]::throwable([Exception]::new().jinit_Exception_1(('LicenseInitInfo Read Error: ' + $this.INITFILENAME)))
             } else {
-                throw $jcaughtN72189
+                throw $jcaughtN68920
             }
         }
         return $null

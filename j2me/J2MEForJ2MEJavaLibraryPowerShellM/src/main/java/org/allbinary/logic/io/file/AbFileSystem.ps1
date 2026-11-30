@@ -53,13 +53,13 @@ class AbFileSystem : JObject {
             }
             return $true
         } catch {
-            $jcaughtN69528 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69528, [Exception])) {
-                $e = $jcaughtN69528
+            $jcaughtN67091 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67091, [Exception])) {
+                $e = $jcaughtN67091
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.CLOSE, $e)
             return $false
             } else {
-                throw $jcaughtN69528
+                throw $jcaughtN67091
             }
         }
         return $null

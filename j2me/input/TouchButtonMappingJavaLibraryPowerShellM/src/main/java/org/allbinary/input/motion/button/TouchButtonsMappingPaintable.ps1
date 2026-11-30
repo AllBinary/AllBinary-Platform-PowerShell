@@ -23,13 +23,13 @@ class TouchButtonsMappingPaintable : Paintable {
         try {
             $this.paintableTable = $this.createPaintableTable_0()
         } catch {
-            $jcaughtN69926 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69926, [Exception])) {
-                $e = $jcaughtN69926
+            $jcaughtN68444 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68444, [Exception])) {
+                $e = $jcaughtN68444
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, 'updateRectangle', $e)
             } else {
-                throw $jcaughtN69926
+                throw $jcaughtN68444
             }
         }
     }

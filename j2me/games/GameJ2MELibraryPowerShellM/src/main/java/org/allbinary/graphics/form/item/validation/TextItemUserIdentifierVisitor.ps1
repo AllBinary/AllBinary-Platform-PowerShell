@@ -25,13 +25,13 @@ class TextItemUserIdentifierVisitor : Visitor {
                 try {
                     [TextNotificationUtil]::getInstance_0().fireError_1('Only Letters & Numbers Allowed')
                 } catch {
-                    $jcaughtN68716 = [JR]::caught($_)
-                    if ([JR]::instanceOf($jcaughtN68716, [Exception])) {
-                        $e = $jcaughtN68716
+                    $jcaughtN67302 = [JR]::caught($_)
+                    if ([JR]::instanceOf($jcaughtN67302, [Exception])) {
+                        $e = $jcaughtN67302
                     $commonStrings = [CommonStrings]::getInstance_0()
                     $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.VISIT, $e)
                     } else {
-                        throw $jcaughtN68716
+                        throw $jcaughtN67302
                     }
                 }
                 return [BooleanFactory]::getInstance_0().FALSE

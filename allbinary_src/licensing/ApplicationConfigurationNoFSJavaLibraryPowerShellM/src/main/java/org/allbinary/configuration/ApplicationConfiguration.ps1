@@ -31,13 +31,13 @@ class ApplicationConfiguration : JObject {
         try {
             $this.read_0()
         } catch {
-            $jcaughtN68722 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68722, [Exception])) {
-                $e = $jcaughtN68722
+            $jcaughtN67253 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67253, [Exception])) {
+                $e = $jcaughtN67253
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.CONSTRUCTOR, $e)
             } else {
-                throw $jcaughtN68722
+                throw $jcaughtN67253
             }
         }
         return $this

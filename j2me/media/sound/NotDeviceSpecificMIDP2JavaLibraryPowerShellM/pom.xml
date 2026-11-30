@@ -186,6 +186,51 @@
         </dependency>
         -->
 
+        <!-- PowerShell: LogFormatUtil of LogJ2MEJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>LogJ2MEJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: OperatingSystemFactory of NoSystemJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NoSystemJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: ABCustomGaugeItem of NullCustomUIPreJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>NullCustomUIPreJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: NullThread of ThreadJ2MELibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>ThreadJ2MELibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
+        <!-- PowerShell: TouchJ2ME of TouchJ2MENoneJavaLibraryPowerShell is used by a dependency (an optional dependency of a dependency is not transitive, and PowerShell resolves every class of the joined script of a module) -->
+        <dependency>
+            <groupId>org.allbinary</groupId>
+            <artifactId>TouchJ2MENoneJavaLibraryPowerShell</artifactId>
+            <!-- AllBinary Platform Version Start -->
+            <version>1.0.0-SNAPSHOT</version>
+            <!-- AllBinary Platform Version End -->
+            <optional>true</optional>
+        </dependency>
     </dependencies>
 
     <!-- Planned language build: PlannedLanguagePomBuildUpdater -->

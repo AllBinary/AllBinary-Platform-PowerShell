@@ -41,12 +41,12 @@ class ViewPositionEventHandler : BasicEventHandler {
                 $layerInterface = $this.list.objectArray[$index]
                 $layerInterface.onChangeEvent_1($eventObject)
             } catch {
-                $jcaughtN69694 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN69694, [Exception])) {
-                    $e = $jcaughtN69694
+                $jcaughtN68049 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN68049, [Exception])) {
+                    $e = $jcaughtN68049
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN69694
+                    throw $jcaughtN68049
                 }
             }
         }

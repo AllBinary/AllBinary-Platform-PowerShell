@@ -17,14 +17,14 @@ class RepaintRunnable : ARunnable {
             $this.canvas.repaint_0()
             [DisplayInfoSingleton]::getInstance_0().process_0()
         } catch {
-            $jcaughtN74550 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN74550, [Exception])) {
-                $e = $jcaughtN74550
+            $jcaughtN68137 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68137, [Exception])) {
+                $e = $jcaughtN68137
             $commonStrings = [CommonStrings]::getInstance_0()
             $logUtil = [LogUtil]::getInstance_0()
             $logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.RUN, $e)
             } else {
-                throw $jcaughtN74550
+                throw $jcaughtN68137
             }
         }
     }

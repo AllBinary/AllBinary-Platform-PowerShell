@@ -31,13 +31,13 @@ class BasicNeededTouchButtonsBuilder : BaseTouchInput {
             $list.add_1($RIGHT)
             return $list
         } catch {
-            $jcaughtN69392 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69392, [Exception])) {
-                $e = $jcaughtN69392
+            $jcaughtN68131 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68131, [Exception])) {
+                $e = $jcaughtN68131
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.GET_LIST, $e)
             return [BasicArrayListUtil]::getInstance_0().getImmutableInstance_0()
             } else {
-                throw $jcaughtN69392
+                throw $jcaughtN68131
             }
         }
         return $null

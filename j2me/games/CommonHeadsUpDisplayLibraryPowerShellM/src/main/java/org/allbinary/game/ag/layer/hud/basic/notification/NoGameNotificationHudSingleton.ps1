@@ -25,13 +25,13 @@ class NoGameNotificationHudSingleton : JObject {
             $basicHudFactory = [BasicHudFactory]::getInstance_0()
             $this.gameNotificationHud = [NoGameGameNotificationHud]::new().jinit_NoGameGameNotificationHud_0()
         } catch {
-            $jcaughtN69099 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69099, [Exception])) {
-                $e = $jcaughtN69099
+            $jcaughtN67992 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67992, [Exception])) {
+                $e = $jcaughtN67992
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.CONSTRUCTOR, $e)
             } else {
-                throw $jcaughtN69099
+                throw $jcaughtN67992
             }
         }
         return $this

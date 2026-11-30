@@ -82,12 +82,12 @@ class Features : JObject {
             $this.addDefault_1([MainFeatureFactory]::getInstance_0().FULL_SCREEN)
             $this.addDefault_1([MainFeatureFactory]::getInstance_0().LOAD_ONDEMAND)
         } catch {
-            $jcaughtN71021 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN71021, [Exception])) {
-                $e = $jcaughtN71021
+            $jcaughtN69547 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN69547, [Exception])) {
+                $e = $jcaughtN69547
             [PreLogUtil]::putOE_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.INIT, $e)
             } else {
-                throw $jcaughtN71021
+                throw $jcaughtN69547
             }
         }
     }

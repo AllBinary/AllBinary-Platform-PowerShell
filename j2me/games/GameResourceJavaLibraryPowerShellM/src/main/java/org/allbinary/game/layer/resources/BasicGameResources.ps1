@@ -30,13 +30,13 @@ class BasicGameResources : JObject {
                 throw [JR]::throwable([Exception]::new().jinit_Exception_1([StringMaker]::new().jinit_StringMaker_0().append_1('Invalid Value: ').appendint_1($scale).toString_0()))
             }
         } catch {
-            $jcaughtN68063 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68063, [Exception])) {
-                $e = $jcaughtN68063
+            $jcaughtN66976 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN66976, [Exception])) {
+                $e = $jcaughtN66976
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.INIT, $e)
             } else {
-                throw $jcaughtN68063
+                throw $jcaughtN66976
             }
         }
     }

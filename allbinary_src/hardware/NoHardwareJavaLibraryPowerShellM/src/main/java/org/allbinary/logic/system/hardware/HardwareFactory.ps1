@@ -25,12 +25,12 @@ class HardwareFactory : JObject {
         try {
             return $this.SINGLETON
         } catch {
-            $jcaughtN66929 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN66929, [Exception])) {
-                $e = $jcaughtN66929
+            $jcaughtN66041 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN66041, [Exception])) {
+                $e = $jcaughtN66041
             throw [JR]::throwable($e)
             } else {
-                throw $jcaughtN66929
+                throw $jcaughtN66041
             }
         }
         return $null

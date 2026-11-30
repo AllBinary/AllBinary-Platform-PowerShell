@@ -70,9 +70,9 @@ class ImageCache : ImageCacheBase {
             try {
                 $image = $this.createImageFromInputStream_2($key, $resourceInputStream)
             } catch {
-                $jcaughtN76778 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN76778, [Exception])) {
-                    $e = $jcaughtN76778
+                $jcaughtN69395 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN69395, [Exception])) {
+                    $e = $jcaughtN69395
                 $this.logUtil.put_4('Exception: Trying Again After GC', $this, $this.commonStrings.GET, $e)
                 $this.logUtil.putF_3([StringMaker]::new().jinit_StringMaker_0().append_1('InputStream: ').append_1([StringUtil]::getInstance_0().toString_1($resourceInputStream)).toString_0(), $this, $this.commonStrings.GET)
                 $this.tsUtil.gc_0()
@@ -81,7 +81,7 @@ class ImageCache : ImageCacheBase {
                 [Thread]::sleep_1(100)
                 $image = $this.createImageFromInputStream_2($key, $resourceInputStream)
                 } else {
-                    throw $jcaughtN76778
+                    throw $jcaughtN69395
                 }
             }
             if ([J2MEUtil]::isHTML_0()) {

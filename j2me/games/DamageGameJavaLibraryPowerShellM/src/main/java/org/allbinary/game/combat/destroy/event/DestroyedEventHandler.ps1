@@ -41,12 +41,12 @@ class DestroyedEventHandler : BasicEventHandler {
                 $collidableDestroyableDamageableLayer = $this.list.objectArray[$index]
                 $collidableDestroyableDamageableLayer.onDestroyed_1($eventObject)
             } catch {
-                $jcaughtN74338 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN74338, [Exception])) {
-                    $e = $jcaughtN74338
+                $jcaughtN72322 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN72322, [Exception])) {
+                    $e = $jcaughtN72322
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN74338
+                    throw $jcaughtN72322
                 }
             }
         }

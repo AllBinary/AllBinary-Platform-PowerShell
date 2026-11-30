@@ -26,13 +26,13 @@ class ReleaseTouchInputToGameKeyEventAction : GameKeyCompleteMotionGestureInputE
             $this.setGameKey_1($this.NONE)
             $this.setGameKeyEvent_1([GameKeyEventFactory]::getInstance_0().getInstanceForInput_2($this, $this.NONE))
         } catch {
-            $jcaughtN68236 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68236, [Exception])) {
-                $e = $jcaughtN68236
+            $jcaughtN67708 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67708, [Exception])) {
+                $e = $jcaughtN67708
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.CONSTRUCTOR, $e)
             } else {
-                throw $jcaughtN68236
+                throw $jcaughtN67708
             }
         }
         return $this

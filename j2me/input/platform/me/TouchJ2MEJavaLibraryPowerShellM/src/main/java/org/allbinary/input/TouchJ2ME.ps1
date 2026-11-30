@@ -22,13 +22,13 @@ class TouchJ2ME : JObject {
         try {
             $this.motionRecognizer.processDraggedMotionEvent_4($x, $y, $this.DEVICE_ID, 0)
         } catch {
-            $jcaughtN68606 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68606, [Exception])) {
-                $e = $jcaughtN68606
+            $jcaughtN67499 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67499, [Exception])) {
+                $e = $jcaughtN67499
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, 'pointerDragged', $e)
             } else {
-                throw $jcaughtN68606
+                throw $jcaughtN67499
             }
         }
     }
@@ -36,13 +36,13 @@ class TouchJ2ME : JObject {
         try {
             $this.motionRecognizer.processStartMotionEvent_4($x, $y, $this.DEVICE_ID, 0)
         } catch {
-            $jcaughtN68863 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68863, [Exception])) {
-                $e = $jcaughtN68863
+            $jcaughtN67756 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67756, [Exception])) {
+                $e = $jcaughtN67756
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, 'pointerPressed', $e)
             } else {
-                throw $jcaughtN68863
+                throw $jcaughtN67756
             }
         }
     }
@@ -50,13 +50,13 @@ class TouchJ2ME : JObject {
         try {
             $this.motionRecognizer.processEndMotionEvent_4($x, $y, $this.DEVICE_ID, 0)
         } catch {
-            $jcaughtN69120 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69120, [Exception])) {
-                $e = $jcaughtN69120
+            $jcaughtN68013 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68013, [Exception])) {
+                $e = $jcaughtN68013
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, 'pointerReleased', $e)
             } else {
-                throw $jcaughtN69120
+                throw $jcaughtN68013
             }
         }
     }

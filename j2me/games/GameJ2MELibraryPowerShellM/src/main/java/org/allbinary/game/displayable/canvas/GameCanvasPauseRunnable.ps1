@@ -24,13 +24,13 @@ class GameCanvasPauseRunnable : GameRunnable {
                 $this.allBinaryGameCanvas.processSleep_0()
             }
         } catch {
-            $jcaughtN81820 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN81820, [Exception])) {
-                $e = $jcaughtN81820
+            $jcaughtN74494 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN74494, [Exception])) {
+                $e = $jcaughtN74494
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.RUN, $e)
             } else {
-                throw $jcaughtN81820
+                throw $jcaughtN74494
             }
         }
     }

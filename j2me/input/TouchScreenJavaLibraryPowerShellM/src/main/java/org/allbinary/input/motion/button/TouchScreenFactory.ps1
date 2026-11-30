@@ -24,13 +24,13 @@ class TouchScreenFactory : JObject {
             $this.setTouch_1($true)
             $this.setMultiTouch_1($false)
         } catch {
-            $jcaughtN67752 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN67752, [Exception])) {
-                $e = $jcaughtN67752
+            $jcaughtN66750 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN66750, [Exception])) {
+                $e = $jcaughtN66750
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, [TouchScreenFactory]::SINGLETON, $commonStrings.GET_INSTANCE, $e)
             } else {
-                throw $jcaughtN67752
+                throw $jcaughtN66750
             }
         }
         return $this

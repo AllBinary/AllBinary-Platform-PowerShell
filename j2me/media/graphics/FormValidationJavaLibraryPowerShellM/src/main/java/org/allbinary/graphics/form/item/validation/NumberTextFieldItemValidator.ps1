@@ -34,12 +34,12 @@ class NumberTextFieldItemValidator : ValidatorBase {
             try {
                 [JInteger]::parseInt_1($this.textFieldItem.getString_0())
             } catch {
-                $jcaughtN74013 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN74013, [NumberFormatException])) {
-                    $e = $jcaughtN74013
+                $jcaughtN67933 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN67933, [NumberFormatException])) {
+                    $e = $jcaughtN67933
                 $result = [BooleanFactory]::getInstance_0().FALSE
                 } else {
-                    throw $jcaughtN74013
+                    throw $jcaughtN67933
                 }
             }
         } else {
@@ -71,13 +71,13 @@ class NumberTextFieldItemValidator : ValidatorBase {
                     $list.add_1($stringMaker.append_1($name).append_1(' is to large').toString_0())
                 }
             } catch {
-                $jcaughtN74927 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN74927, [NumberFormatException])) {
-                    $e = $jcaughtN74927
+                $jcaughtN68847 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN68847, [NumberFormatException])) {
+                    $e = $jcaughtN68847
                 $stringMaker.delete_2(0, $stringMaker.length_0())
                 $list.add_1($stringMaker.append_1($name).append_1(' is not a number').toString_0())
                 } else {
-                    throw $jcaughtN74927
+                    throw $jcaughtN68847
                 }
             }
         } else {

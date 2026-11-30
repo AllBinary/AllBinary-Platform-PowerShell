@@ -6,8 +6,8 @@ class ABTextFieldItem : ABTextItem {
 
     [void] initFields_ABTextFieldItem() {
     }
-    [object] jinit_ABTextFieldItem_10($canvas, $visitor, $label, $value, $maxSize, $layout_l, $altText, $font_l, $backgroundBasicColor, $foregroundBasicColor) {
-        $this.jinit_ABTextItem_5($label, $layout_l, $altText, $backgroundBasicColor, $foregroundBasicColor)
+    [object] jinit_ABTextFieldItem_10($canvas, $visitor, $label, $value, $maxSize, $layout, $altText, $font_l, $backgroundBasicColor, $foregroundBasicColor) {
+        $this.jinit_ABTextItem_5($label, $layout, $altText, $backgroundBasicColor, $foregroundBasicColor)
         $this.initFields_ABTextFieldItem()
         $this.font = $font_l
         return $this

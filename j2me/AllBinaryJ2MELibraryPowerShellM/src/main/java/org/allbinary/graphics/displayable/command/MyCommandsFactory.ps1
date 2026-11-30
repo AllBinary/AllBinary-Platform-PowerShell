@@ -14,11 +14,11 @@ class MyCommandsFactory : JObject {
     }
 
     [void] initFields_MyCommandsFactory() {
-        $this.NO_COMMAND = [Command]::new().jinit_Command_4([StringUtil]::getInstance_0().EMPTY_STRING, [StringUtil]::getInstance_0().EMPTY_STRING, [JR]::i32(-1), [JR]::i32(-1))
-        $this.GAUGE_CHANGE = [Command]::new().jinit_Command_4('GAUGE_CHANGE', [StringUtil]::getInstance_0().EMPTY_STRING, [Command]::ITEM, 1)
-        $this.SET_DISPLAYABLE = [Command]::new().jinit_Command_4('Display', [StringUtil]::getInstance_0().EMPTY_STRING, [Command]::SCREEN, 2)
-        $this.PAUSE_COMMAND = [Command]::new().jinit_Command_4('Pause', [StringUtil]::getInstance_0().EMPTY_STRING, [Command]::SCREEN, 0)
-        $this.RESUME_COMMAND = [Command]::new().jinit_Command_4('Resume', [StringUtil]::getInstance_0().EMPTY_STRING, [Command]::SCREEN, 0)
+        $this.NO_COMMAND = [JCommand]::new().jinit_JCommand_4([StringUtil]::getInstance_0().EMPTY_STRING, [StringUtil]::getInstance_0().EMPTY_STRING, [JR]::i32(-1), [JR]::i32(-1))
+        $this.GAUGE_CHANGE = [JCommand]::new().jinit_JCommand_4('GAUGE_CHANGE', [StringUtil]::getInstance_0().EMPTY_STRING, [JCommand]::ITEM, 1)
+        $this.SET_DISPLAYABLE = [JCommand]::new().jinit_JCommand_4('Display', [StringUtil]::getInstance_0().EMPTY_STRING, [JCommand]::SCREEN, 2)
+        $this.PAUSE_COMMAND = [JCommand]::new().jinit_JCommand_4('Pause', [StringUtil]::getInstance_0().EMPTY_STRING, [JCommand]::SCREEN, 0)
+        $this.RESUME_COMMAND = [JCommand]::new().jinit_JCommand_4('Resume', [StringUtil]::getInstance_0().EMPTY_STRING, [JCommand]::SCREEN, 0)
     }
     static [object] getInstance_0() {
         return [MyCommandsFactory]::instance

@@ -61,13 +61,13 @@ class RawKeyEventHandler : JObject {
                 $eventListenerInterface = $this.eventListenerInterfaceList.get_1($index)
                 $this.process_4($keyCode, $deviceId, $repeated, $eventListenerInterface)
             } catch {
-                $jcaughtN68941 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN68941, [Exception])) {
-                    $e = $jcaughtN68941
+                $jcaughtN67877 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN67877, [Exception])) {
+                    $e = $jcaughtN67877
                 $commonStrings = [CommonStrings]::getInstance_0()
                 $this.logUtil.put_4($commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN68941
+                    throw $jcaughtN67877
                 }
             }
             $index++
@@ -92,13 +92,13 @@ class RawKeyEventHandler : JObject {
                 $stringBuffer.append_1([RawKeyEventHandler]::LISTENER_LABEL)
                 $stringBuffer.append_1($eventListenerInterface.toString_0())
             } catch {
-                $jcaughtN69858 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN69858, [Exception])) {
-                    $e = $jcaughtN69858
+                $jcaughtN68794 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN68794, [Exception])) {
+                    $e = $jcaughtN68794
                 $commonStrings = [CommonStrings]::getInstance_0()
                 $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.TOSTRING, $e)
                 } else {
-                    throw $jcaughtN69858
+                    throw $jcaughtN68794
                 }
             }
             $index++

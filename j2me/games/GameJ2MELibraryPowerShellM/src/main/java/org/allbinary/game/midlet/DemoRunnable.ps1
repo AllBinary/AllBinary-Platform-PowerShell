@@ -30,12 +30,12 @@ class DemoRunnable : JObject {
             $this.demoGameMidlet.postDemoSetup_0()
             $this.logUtil.putF_3($this.commonStrings.END_RUNNABLE, $this, $this.commonStrings.RUN)
         } catch {
-            $jcaughtN77246 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN77246, [Exception])) {
-                $e = $jcaughtN77246
+            $jcaughtN72362 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN72362, [Exception])) {
+                $e = $jcaughtN72362
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.RUN, $e)
             } else {
-                throw $jcaughtN77246
+                throw $jcaughtN72362
             }
         }
     }

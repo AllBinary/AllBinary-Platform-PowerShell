@@ -38,12 +38,12 @@ class UpGameKeyEventHandlerBase : BasicEventHandler {
                 $playerGameInput = $this.list.objectArray[$index]
                 $playerGameInput.onUpGameKeyEvent_1($eventObject)
             } catch {
-                $jcaughtN68272 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN68272, [Exception])) {
-                    $e = $jcaughtN68272
+                $jcaughtN67825 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN67825, [Exception])) {
+                    $e = $jcaughtN67825
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN68272
+                    throw $jcaughtN67825
                 }
             }
         }
@@ -66,12 +66,12 @@ class UpGameKeyEventHandlerBase : BasicEventHandler {
                 $stringBuffer.append_1([UpGameKeyEventHandlerBase]::LISTENER_LABEL)
                 $stringBuffer.append_1($eventListenerInterface.toString_0())
             } catch {
-                $jcaughtN69163 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN69163, [Exception])) {
-                    $e = $jcaughtN69163
+                $jcaughtN68716 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN68716, [Exception])) {
+                    $e = $jcaughtN68716
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.TOSTRING, $e)
                 } else {
-                    throw $jcaughtN69163
+                    throw $jcaughtN68716
                 }
             }
         }

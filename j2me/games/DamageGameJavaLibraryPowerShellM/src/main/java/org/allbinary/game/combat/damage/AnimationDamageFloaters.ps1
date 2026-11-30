@@ -46,14 +46,14 @@ class AnimationDamageFloaters : DamageFloaters {
                 }
             }
         } catch {
-            $jcaughtN71995 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN71995, [Exception])) {
-                $e = $jcaughtN71995
+            $jcaughtN69518 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN69518, [Exception])) {
+                $e = $jcaughtN69518
             $commonStrings = [CommonStrings]::getInstance_0()
             $canvasStrings = [CanvasStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $canvasStrings.PAINT, $e)
             } else {
-                throw $jcaughtN71995
+                throw $jcaughtN69518
             }
         }
     }

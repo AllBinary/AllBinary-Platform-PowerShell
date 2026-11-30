@@ -38,12 +38,12 @@ class UpKeyEventHandlerBase : BasicEventHandler {
                 $playerGameInput = $this.list.objectArray[$index]
                 $playerGameInput.onUpKeyEvent_1($eventObject)
             } catch {
-                $jcaughtN68226 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN68226, [Exception])) {
-                    $e = $jcaughtN68226
+                $jcaughtN67650 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN67650, [Exception])) {
+                    $e = $jcaughtN67650
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN68226
+                    throw $jcaughtN67650
                 }
             }
         }
@@ -54,12 +54,12 @@ class UpKeyEventHandlerBase : BasicEventHandler {
                 $eventListenerInterface = $this.eventListenerInterfaceList.get_1($index)
                 $this.processForInteger_2($eventObject, $eventListenerInterface)
             } catch {
-                $jcaughtN68581 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN68581, [Exception])) {
-                    $e = $jcaughtN68581
+                $jcaughtN68005 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN68005, [Exception])) {
+                    $e = $jcaughtN68005
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN68581
+                    throw $jcaughtN68005
                 }
             }
             $index++
@@ -81,12 +81,12 @@ class UpKeyEventHandlerBase : BasicEventHandler {
                 $stringBuffer.append_1([UpKeyEventHandlerBase]::LISTENER_LABEL)
                 $stringBuffer.append_1($eventListenerInterface.toString_0())
             } catch {
-                $jcaughtN69336 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN69336, [Exception])) {
-                    $e = $jcaughtN69336
+                $jcaughtN68760 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN68760, [Exception])) {
+                    $e = $jcaughtN68760
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.TOSTRING, $e)
                 } else {
-                    throw $jcaughtN69336
+                    throw $jcaughtN68760
                 }
             }
         }

@@ -44,7 +44,7 @@ class StringUtil : JObject {
         $size = $string.length_0()
         $index = 0
         for (; ($index -lt $size); $index++) {
-            if (($string.charAt_1($index) -eq $aChar)) {
+            if (([JR]::eq($string.charAt_1($index), $aChar))) {
                 $count++
             }
         }

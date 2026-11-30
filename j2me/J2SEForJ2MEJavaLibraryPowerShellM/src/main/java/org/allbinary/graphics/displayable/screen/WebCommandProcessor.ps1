@@ -32,13 +32,13 @@ class WebCommandProcessor : JObject {
                 [Desktop]::getDesktop_0().browse_1([JURI]::new().jinit_JURI_1($this.list.removeAt_1(0)))
             }
         } catch {
-            $jcaughtN76365 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN76365, [Exception])) {
-                $e = $jcaughtN76365
+            $jcaughtN68278 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68278, [Exception])) {
+                $e = $jcaughtN68278
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.PROCESS, $e)
             } else {
-                throw $jcaughtN76365
+                throw $jcaughtN68278
             }
         }
     }

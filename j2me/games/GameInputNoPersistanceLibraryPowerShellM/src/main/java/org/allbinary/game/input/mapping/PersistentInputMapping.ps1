@@ -69,15 +69,15 @@ class PersistentInputMapping : JObject {
         try {
             $this.inputPersistance.loadAll_1($abeClientInformation)
         } catch {
-            $jcaughtN71532 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN71532, [Exception])) {
-                $e = $jcaughtN71532
+            $jcaughtN69819 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN69819, [Exception])) {
+                $e = $jcaughtN69819
             [PreLogUtil]::putOE_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.INIT, $e)
             $this.inputPersistance.deleteRecoreStore_1($abeClientInformation)
             $this.setDefault_1($abeClientInformation)
             $this.inputPersistance.loadAll_1($abeClientInformation)
             } else {
-                throw $jcaughtN71532
+                throw $jcaughtN69819
             }
         }
         $list = $this.inputPersistance.getList_0()

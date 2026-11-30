@@ -39,12 +39,12 @@ class DefaultGameInitializationListener : JObject {
                 $this.swtJOGLProcessor.onSurfaceChanged_0()
             }
         } catch {
-            $jcaughtN77369 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN77369, [Exception])) {
-                $e = $jcaughtN77369
+            $jcaughtN67601 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67601, [Exception])) {
+                $e = $jcaughtN67601
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $ON_GAME_INITIALIZED, $e)
             } else {
-                throw $jcaughtN77369
+                throw $jcaughtN67601
             }
         }
     }

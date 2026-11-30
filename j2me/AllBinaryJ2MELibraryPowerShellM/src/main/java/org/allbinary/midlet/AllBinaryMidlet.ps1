@@ -78,12 +78,12 @@ class AllBinaryMidlet : MIDlet {
             [PreLogUtil]::put_3([Memory]::getInfo_0(), $this, $METHOD_NAME)
             $this.setDestroyed_1($true)
         } catch {
-            $jcaughtN88048 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN88048, [Exception])) {
-                $e = $jcaughtN88048
+            $jcaughtN71079 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN71079, [Exception])) {
+                $e = $jcaughtN71079
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $METHOD_NAME, $e)
             } else {
-                throw $jcaughtN88048
+                throw $jcaughtN71079
             }
         }
     }

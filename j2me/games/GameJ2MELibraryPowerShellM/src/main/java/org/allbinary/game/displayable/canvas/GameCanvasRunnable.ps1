@@ -24,13 +24,13 @@ class GameCanvasRunnable : GameRunnable {
             $this.gameTickDisplayInfoSingleton.update_0()
             $this.allBinaryGameCanvas.processGame_0()
         } catch {
-            $jcaughtN81664 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN81664, [Exception])) {
-                $e = $jcaughtN81664
+            $jcaughtN74410 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN74410, [Exception])) {
+                $e = $jcaughtN74410
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.RUN, $e)
             } else {
-                throw $jcaughtN81664
+                throw $jcaughtN74410
             }
         }
     }

@@ -51,13 +51,13 @@ class BasicHud : JObject {
             $this.x = $this.hudGraphicsPosition.getPoint_0().getX_0()
             $this.setY_1($this.hudGraphicsPosition.getPoint_0().getY_0())
         } catch {
-            $jcaughtN71439 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN71439, [Exception])) {
-                $e = $jcaughtN71439
+            $jcaughtN70172 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN70172, [Exception])) {
+                $e = $jcaughtN70172
             $commonStrings_l = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings_l.EXCEPTION, $this, $this.canvasStrings.ON_DISPLAY_CHANGE_EVENT, $e)
             } else {
-                throw $jcaughtN71439
+                throw $jcaughtN70172
             }
         }
         $this.myFontProcessor = [MyFontProcessor]::getInstance_0()

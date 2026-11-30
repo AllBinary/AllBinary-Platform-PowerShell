@@ -33,17 +33,17 @@ class InputPersistance : BasicPersitance {
         [PreLogUtil]::put_3([StringMaker]::new().jinit_StringMaker_0().append_1($this.persistanceStrings.NOT_SAVING).append_1([StringUtil]::getInstance_0().toString_1($hashtable)).toString_0(), $this, $this.commonStrings.SAVE)
         $recordStore = [RecordStore]::openRecordStore_2($this.getRecordId_1($abeClientInformation), $true)
         $gameActionInput = $null
-        $list_l = $null
+        $list = $null
         $input_ = $null
         $inputObjectArray = $this.hashtableUtil.getKeysAsArray_1($hashtable)
         $size = $inputObjectArray.Length
         $index = 0
         for (; ($index -lt $size); $index++) {
             $gameActionInput = $inputObjectArray[$index]
-            $list_l = $hashtable.get_1($inputObjectArray[$index])
+            $list = $hashtable.get_1($inputObjectArray[$index])
             $index2 = 0
-            for (; ($index2 -lt $list_l.size_0()); $index2++) {
-                $input_ = $list_l.get_1($index2)
+            for (; ($index2 -lt $list.size_0()); $index2++) {
+                $input_ = $list.get_1($index2)
             }
         }
         $recordStore.closeRecordStore_0()

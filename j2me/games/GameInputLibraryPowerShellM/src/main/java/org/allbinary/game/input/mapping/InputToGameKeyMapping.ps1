@@ -138,12 +138,12 @@ class InputToGameKeyMapping : InputMapping {
                 $this.initGameKey_2($canvas, $this.mappedGameKeys[$index])
             }
         } catch {
-            $jcaughtN78354 = [JR]::caught($_)
+            $jcaughtN72013 = [JR]::caught($_)
             if ($true) {
-                $t = $jcaughtN78354
+                $t = $jcaughtN72013
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.INIT, $t)
             } else {
-                throw $jcaughtN78354
+                throw $jcaughtN72013
             }
         }
     }

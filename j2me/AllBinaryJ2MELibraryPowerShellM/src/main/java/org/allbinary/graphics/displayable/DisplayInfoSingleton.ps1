@@ -207,12 +207,12 @@ class DisplayInfoSingleton : JObject {
             }
             $this.list.clear_0()
         } catch {
-            $jcaughtN83348 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN83348, [Exception])) {
-                $e = $jcaughtN83348
+            $jcaughtN74762 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN74762, [Exception])) {
+                $e = $jcaughtN74762
             [PreLogUtil]::putOE_4($this.commonStrings.EXCEPTION, $this, $this.FIRE_METHOD_NAME, $e)
             } else {
-                throw $jcaughtN83348
+                throw $jcaughtN74762
             }
         }
     }
@@ -224,12 +224,12 @@ class DisplayInfoSingleton : JObject {
             [LastDisplayChangeEventHandler]::getInstance_0().fireEvent_1($this.displayChangeEvent)
             $swtJOGLProcessor.onSurfaceChanged_0()
         } catch {
-            $jcaughtN83556 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN83556, [Exception])) {
-                $e = $jcaughtN83556
+            $jcaughtN74970 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN74970, [Exception])) {
+                $e = $jcaughtN74970
             [PreLogUtil]::putOE_4($this.commonStrings.EXCEPTION, $this, $this.FIRE_METHOD_NAME, $e)
             } else {
-                throw $jcaughtN83556
+                throw $jcaughtN74970
             }
         }
     }

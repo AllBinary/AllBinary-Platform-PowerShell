@@ -58,15 +58,15 @@ class GameMotionGestureListener : JObject {
             $this.signed.onMotionGestureCompleted_1($this.touchGestureCollection)
             $this.touchGestureCollection.clear_0()
         } catch {
-            $jcaughtN69838 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69838, [Exception])) {
-                $e = $jcaughtN69838
+            $jcaughtN68769 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68769, [Exception])) {
+                $e = $jcaughtN68769
             $stringBuffer = [StringMaker]::new().jinit_StringMaker_0()
             $stringBuffer.append_1($this.commonStrings.EXCEPTION_LABEL)
             $stringBuffer.append_1([StringUtil]::getInstance_0().toString_1($ev.getMotionGesture_0()))
             $this.logUtil.put_4($stringBuffer.toString_0(), $this, 'release', $e)
             } else {
-                throw $jcaughtN69838
+                throw $jcaughtN68769
             }
         }
     }
@@ -86,15 +86,15 @@ class GameMotionGestureListener : JObject {
                 $this.touchGestureCollection.clear_0()
             }
         } catch {
-            $jcaughtN70305 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN70305, [Exception])) {
-                $e = $jcaughtN70305
+            $jcaughtN69236 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN69236, [Exception])) {
+                $e = $jcaughtN69236
             $stringBuffer = [StringMaker]::new().jinit_StringMaker_0()
             $stringBuffer.append_1($this.commonStrings.EXCEPTION_LABEL)
             $stringBuffer.append_1([StringUtil]::getInstance_0().toString_1($ev.getMotionGesture_0()))
             $this.logUtil.put_4($stringBuffer.toString_0(), $this, 'onMotionGestureEvent', $e)
             } else {
-                throw $jcaughtN70305
+                throw $jcaughtN69236
             }
         }
     }

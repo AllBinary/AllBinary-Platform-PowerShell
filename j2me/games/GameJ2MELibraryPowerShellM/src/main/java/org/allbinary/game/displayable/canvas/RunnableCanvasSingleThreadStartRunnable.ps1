@@ -18,13 +18,13 @@ class RunnableCanvasSingleThreadStartRunnable : GameRunnable {
         try {
             $this.runnableCanvas.run_0()
         } catch {
-            $jcaughtN76031 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN76031, [Exception])) {
-                $e = $jcaughtN76031
+            $jcaughtN69175 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN69175, [Exception])) {
+                $e = $jcaughtN69175
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.RUN, $e)
             } else {
-                throw $jcaughtN76031
+                throw $jcaughtN69175
             }
         }
     }

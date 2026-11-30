@@ -24,8 +24,8 @@ class WeaponLayer : MultiPlayerGameLayer {
         $this.weaponProperties = [WeaponProperties]::NULL_WEAPON_PROPERTIES
         $this.collidableWeaponBehavior = [CollidableWeaponBehavior]::getNullInstance_0()
     }
-    [object] jinit_WeaponLayer_8($name, $remoteInfo_l, $multiPlayerType_l, $movement_l, $animationInterface_l, $destroyedAnimationInterface_l, $rectangle, $viewPosition) {
-        $this.jinit_MultiPlayerGameLayer_5($remoteInfo_l, [BasicGroupFactory]::getInstance_0().NONE_ARRAY, $name, $rectangle, $viewPosition)
+    [object] jinit_WeaponLayer_8($name, $remoteInfo, $multiPlayerType_l, $movement_l, $animationInterface_l, $destroyedAnimationInterface_l, $rectangle, $viewPosition) {
+        $this.jinit_MultiPlayerGameLayer_5($remoteInfo, [BasicGroupFactory]::getInstance_0().NONE_ARRAY, $name, $rectangle, $viewPosition)
         $this.initFields_WeaponLayer()
         $this.initAnimationInterface = $animationInterface_l
         $this.setAnimationInterface_1($animationInterface_l)

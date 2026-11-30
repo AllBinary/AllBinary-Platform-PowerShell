@@ -22,13 +22,13 @@ class TextItemNumberVisitor : Visitor {
                 try {
                     [TextNotificationUtil]::getInstance_0().fireError_1('Numbers Only')
                 } catch {
-                    $jcaughtN68635 = [JR]::caught($_)
-                    if ([JR]::instanceOf($jcaughtN68635, [Exception])) {
-                        $e = $jcaughtN68635
+                    $jcaughtN67221 = [JR]::caught($_)
+                    if ([JR]::instanceOf($jcaughtN67221, [Exception])) {
+                        $e = $jcaughtN67221
                     $commonStrings = [CommonStrings]::getInstance_0()
                     $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.VISIT, $e)
                     } else {
-                        throw $jcaughtN68635
+                        throw $jcaughtN67221
                     }
                 }
                 return [BooleanFactory]::getInstance_0().FALSE

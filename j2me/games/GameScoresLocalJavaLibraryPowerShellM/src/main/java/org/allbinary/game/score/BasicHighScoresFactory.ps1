@@ -33,12 +33,12 @@ class BasicHighScoresFactory : HighScoresBase {
             $this.highScoresArray[0] = [RecordStoreHighScores]::getInstance_6($this.abeClientInformation, $gameInfo, $this.TOP, $this.PERSONAL_HIGH_SCORES, $this.SCORES, [ScoreComparator]::new().jinit_ScoreComparator_1($true))
             $highScoresResultsListener.setHighScoresArray_1($this.highScoresArray)
         } catch {
-            $jcaughtN69718 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69718, [Exception])) {
-                $e = $jcaughtN69718
+            $jcaughtN68350 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68350, [Exception])) {
+                $e = $jcaughtN68350
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.FETCH, $e)
             } else {
-                throw $jcaughtN69718
+                throw $jcaughtN68350
             }
         }
     }

@@ -22,23 +22,23 @@ class ProgressMidlet : AllBinaryMidlet {
             $runnable = [ExitRunnable]::new().jinit_ExitRunnable_3($this, $processor, $isProgress)
             $primaryThreadPool.runTask_1($runnable)
         } catch {
-            $jcaughtN71894 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN71894, [Exception])) {
-                $e = $jcaughtN71894
+            $jcaughtN68252 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68252, [Exception])) {
+                $e = $jcaughtN68252
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'exit', $e)
             try {
                 $processor.process_0()
             } catch {
-                $jcaughtN72109 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN72109, [Exception])) {
-                    $e2 = $jcaughtN72109
+                $jcaughtN68467 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN68467, [Exception])) {
+                    $e2 = $jcaughtN68467
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'exit', $e)
                 } else {
-                    throw $jcaughtN72109
+                    throw $jcaughtN68467
                 }
             }
             } else {
-                throw $jcaughtN71894
+                throw $jcaughtN68252
             }
         }
     }

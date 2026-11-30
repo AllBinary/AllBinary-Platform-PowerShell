@@ -38,15 +38,15 @@ class ScrollSelectionForm : PaintableForm {
                 return [PaintableForm]::getNullPaintableForm_0()
             }
         } catch {
-            $jcaughtN80204 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN80204, [Exception])) {
-                $e = $jcaughtN80204
+            $jcaughtN69757 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN69757, [Exception])) {
+                $e = $jcaughtN69757
             $commonStrings_l = [CommonStrings]::getInstance_0()
             $logUtil_l = [LogUtil]::getInstance_0()
             $logUtil_l.put_4($commonStrings_l.EXCEPTION, $logUtil_l, $commonStrings_l.EXCEPTION, $e)
             return [PaintableForm]::getNullPaintableForm_0()
             } else {
-                throw $jcaughtN80204
+                throw $jcaughtN69757
             }
         }
         return $null

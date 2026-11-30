@@ -50,14 +50,14 @@ class CellPositionFactory : JObject {
         try {
             return $this.cellPositionArray[$i_column][$i_row]
         } catch {
-            $jcaughtN68397 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68397, [Exception])) {
-                $e = $jcaughtN68397
+            $jcaughtN67395 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67395, [Exception])) {
+                $e = $jcaughtN67395
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4([StringMaker]::new().jinit_StringMaker_0().append_1('columns: ').appendint_1($this.getColumns_0()).append_1(' rows: ').appendint_1($this.getRows_0()).append_1(' col: ').appendint_1($i_column).append_1(' row: ').appendint_1($i_row).toString_0(), $this, $commonStrings.GET_INSTANCE, $e)
             return $this.NONE
             } else {
-                throw $jcaughtN68397
+                throw $jcaughtN67395
             }
         }
         return $null

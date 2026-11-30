@@ -35,13 +35,13 @@ class DirectionalAnalogLocationInputProcessor : AnalogLocationInputProcessor {
             $this.leftTriggerGameKeyEvent = [GameKeyEventFactory]::getInstance_0().getInstanceForInput_2($this, $this.gameKeyFactory.KEY_NUM0)
             $this.rightTriggerGameKeyEvent = [GameKeyEventFactory]::getInstance_0().getInstanceForInput_2($this, $this.gameKeyFactory.KEY_NUM5)
         } catch {
-            $jcaughtN70163 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN70163, [Exception])) {
-                $e = $jcaughtN70163
+            $jcaughtN68771 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68771, [Exception])) {
+                $e = $jcaughtN68771
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.CONSTRUCTOR, $e)
             } else {
-                throw $jcaughtN70163
+                throw $jcaughtN68771
             }
         }
         return $this
@@ -71,13 +71,13 @@ class DirectionalAnalogLocationInputProcessor : AnalogLocationInputProcessor {
                 $this.inputProcessorArray[$this.rightTriggerGameKeyEvent.getKey_0()].processAnalog_3($allbinaryLayerManager, $this.rightTriggerGameKeyEvent, $rightTrigger)
             }
         } catch {
-            $jcaughtN70785 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN70785, [Exception])) {
-                $e = $jcaughtN70785
+            $jcaughtN69393 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN69393, [Exception])) {
+                $e = $jcaughtN69393
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4('Unable to process analog input', $this, $commonStrings.PROCESS, $e)
             } else {
-                throw $jcaughtN70785
+                throw $jcaughtN69393
             }
         }
     }

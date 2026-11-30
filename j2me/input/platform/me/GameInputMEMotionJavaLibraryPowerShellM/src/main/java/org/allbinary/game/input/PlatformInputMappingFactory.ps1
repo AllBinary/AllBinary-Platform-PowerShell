@@ -30,13 +30,13 @@ class PlatformInputMappingFactory : JObject {
                 $this.inputToGameKeyMapping = [MotionJ2MEGameInputMapping]::new().jinit_MotionJ2MEGameInputMapping_0()
             }
         } catch {
-            $jcaughtN68217 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68217, [Exception])) {
-                $e = $jcaughtN68217
+            $jcaughtN67010 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67010, [Exception])) {
+                $e = $jcaughtN67010
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.GET_INSTANCE, $e)
             } else {
-                throw $jcaughtN68217
+                throw $jcaughtN67010
             }
         }
         return $this.inputToGameKeyMapping

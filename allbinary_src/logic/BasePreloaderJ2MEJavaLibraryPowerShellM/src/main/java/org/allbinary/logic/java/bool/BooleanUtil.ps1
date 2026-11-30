@@ -40,7 +40,7 @@ class BooleanUtil : JObject {
     [object] isStringBoolean_1($booleanString) {
         $booleanFactory = [BooleanFactory]::getInstance_0()
         $booleanStringLowerCase = $booleanString.toLowerCase_0()
-        if ((($booleanStringLowerCase.compareTo_1($booleanFactory.TRUE_STRING) -eq 0) -or ($booleanStringLowerCase.compareTo_1($booleanFactory.FALSE_STRING) -eq 0))) {
+        if ((([JR]::eq($booleanStringLowerCase.compareTo_1($booleanFactory.TRUE_STRING), 0)) -or ([JR]::eq($booleanStringLowerCase.compareTo_1($booleanFactory.FALSE_STRING), 0)))) {
             return $true
         }
         return $false

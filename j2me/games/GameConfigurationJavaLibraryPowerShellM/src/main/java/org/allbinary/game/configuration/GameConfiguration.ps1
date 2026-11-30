@@ -37,7 +37,7 @@ class GameConfiguration : JObject {
         if ((-not [JR]::eq($this.value, $value_l))) {
             $oldValue = $this.value
             $this.value = $value_l
-            [GameFeatureEventHandler]::getInstance_0().fireEvent_1([GameFeatureEvent]::new().jinit_GameFeatureEvent_2($this, [StringMaker]::new().jinit_StringMaker_0().append_1($this.name).append_1(' value: from: ').appendint_1($oldValue.intValue_0()).append_1(' to ').appendint_1($this.value.intValue_0()).toString_0()))
+            [GameFeatureEventHandler]::getInstance_0().fireEvent_1([GameFeatureEvent]::new().jinit_GameFeatureEvent_2($this, [StringMaker]::new().jinit_StringMaker_0().append_1($this.name).append_1(' value: from: ').appendint_1([JR]::d2i($oldValue.intValue_0())).append_1(' to ').appendint_1([JR]::d2i($this.value.intValue_0())).toString_0()))
         }
     }
     [object] getValue_0() {
@@ -80,13 +80,13 @@ class GameConfiguration : JObject {
         $stringBuffer.append_1('Name: ')
         $stringBuffer.append_1($this.name)
         $stringBuffer.append_1(' Min: ')
-        $stringBuffer.appendint_1($this.getMinValue_0().intValue_0())
+        $stringBuffer.appendint_1([JR]::d2i($this.getMinValue_0().intValue_0()))
         $stringBuffer.append_1(' Max: ')
-        $stringBuffer.appendint_1($this.getMaxValue_0().intValue_0())
+        $stringBuffer.appendint_1([JR]::d2i($this.getMaxValue_0().intValue_0()))
         $stringBuffer.append_1(' Value: ')
-        $stringBuffer.appendint_1($this.getValue_0().intValue_0())
+        $stringBuffer.appendint_1([JR]::d2i($this.getValue_0().intValue_0()))
         $stringBuffer.append_1(' Default: ')
-        $stringBuffer.appendint_1($this.getDefaultValue_0().intValue_0())
+        $stringBuffer.appendint_1([JR]::d2i($this.getDefaultValue_0().intValue_0()))
         $stringBuffer.append_1(' Modifiable: ')
         $stringBuffer.appendboolean_1($this.isModifiable_0().booleanValue_0())
         return $stringBuffer.toString_0()

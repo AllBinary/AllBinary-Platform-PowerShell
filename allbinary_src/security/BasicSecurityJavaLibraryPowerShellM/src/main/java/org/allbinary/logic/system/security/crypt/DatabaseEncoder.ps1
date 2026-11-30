@@ -23,14 +23,14 @@ class DatabaseEncoder : JObject {
             }
             return $stringBuffer.toString_0()
         } catch {
-            $jcaughtN67852 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN67852, [Exception])) {
-                $e = $jcaughtN67852
+            $jcaughtN66990 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN66990, [Exception])) {
+                $e = $jcaughtN66990
             $commonStrings = [CommonStrings]::getInstance_0()
             [PreLogUtil]::putOE_4($commonStrings.EXCEPTION, 'DatabaseEncoder', 'decode', $e)
             return [StringUtil]::getInstance_0().EMPTY_STRING
             } else {
-                throw $jcaughtN67852
+                throw $jcaughtN66990
             }
         }
         return $null
@@ -49,14 +49,14 @@ class DatabaseEncoder : JObject {
             }
             return $decode
         } catch {
-            $jcaughtN68436 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68436, [Exception])) {
-                $e = $jcaughtN68436
+            $jcaughtN67574 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67574, [Exception])) {
+                $e = $jcaughtN67574
             $commonStrings = [CommonStrings]::getInstance_0()
             [PreLogUtil]::putSE_4($commonStrings.EXCEPTION, 'DatabaseEncoder', 'decode', $e)
             return [NullUtil]::getInstance_0().NULL_BYTE_ARRAY
             } else {
-                throw $jcaughtN68436
+                throw $jcaughtN67574
             }
         }
         return $null

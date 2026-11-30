@@ -7,9 +7,9 @@ class InGameOptionsForm : CommandForm {
     static [object] $DEFAULT = $null
 
     static InGameOptionsForm() {
-        [InGameOptionsForm]::DISPLAY = [Command]::new().jinit_Command_4('Options In Game', [StringUtil]::getInstance_0().EMPTY_STRING, [Command]::SCREEN, 1)
-        [InGameOptionsForm]::SAVE = [Command]::new().jinit_Command_4('Save', [StringUtil]::getInstance_0().EMPTY_STRING, [Command]::SCREEN, 1)
-        [InGameOptionsForm]::DEFAULT = [Command]::new().jinit_Command_4('Default', [StringUtil]::getInstance_0().EMPTY_STRING, [Command]::SCREEN, 1)
+        [InGameOptionsForm]::DISPLAY = [JCommand]::new().jinit_JCommand_4('Options In Game', [StringUtil]::getInstance_0().EMPTY_STRING, [JCommand]::SCREEN, 1)
+        [InGameOptionsForm]::SAVE = [JCommand]::new().jinit_JCommand_4('Save', [StringUtil]::getInstance_0().EMPTY_STRING, [JCommand]::SCREEN, 1)
+        [InGameOptionsForm]::DEFAULT = [JCommand]::new().jinit_JCommand_4('Default', [StringUtil]::getInstance_0().EMPTY_STRING, [JCommand]::SCREEN, 1)
     }
 
     [void] initFields_InGameOptionsForm() {

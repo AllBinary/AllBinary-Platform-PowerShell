@@ -19,13 +19,13 @@ class ThrustAIVisitor : Visitor {
             $basicAI = $anyType
             $basicAI.processKeyAI_1([Canvas]::UP)
         } catch {
-            $jcaughtN75420 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN75420, [Exception])) {
-                $e = $jcaughtN75420
+            $jcaughtN68364 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68364, [Exception])) {
+                $e = $jcaughtN68364
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.VISIT, $e)
             } else {
-                throw $jcaughtN75420
+                throw $jcaughtN68364
             }
         }
         return $this.TRUE

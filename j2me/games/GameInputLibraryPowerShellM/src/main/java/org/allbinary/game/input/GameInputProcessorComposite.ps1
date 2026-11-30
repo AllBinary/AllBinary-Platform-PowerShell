@@ -21,12 +21,12 @@ class GameInputProcessorComposite : PlayerGameInput {
             $list = $this.getGameKeyEventList_0()
             $this.gameInputProcessorInterface.onInput_1($list)
         } catch {
-            $jcaughtN68230 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68230, [Exception])) {
-                $e = $jcaughtN68230
+            $jcaughtN67166 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67166, [Exception])) {
+                $e = $jcaughtN67166
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.UPDATE, $e)
             } else {
-                throw $jcaughtN68230
+                throw $jcaughtN67166
             }
         }
     }

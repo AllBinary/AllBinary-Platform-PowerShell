@@ -61,15 +61,15 @@ class OperatingSystemFactory : JObject {
             }
             return $this.genericOperatingSystem
         } catch {
-            $jcaughtN69962 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69962, [Exception])) {
-                $e = $jcaughtN69962
+            $jcaughtN67830 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67830, [Exception])) {
+                $e = $jcaughtN67830
             if ([LogConfigTypes]::LOGGING.contains_1([LogConfigTypeFactory]::getInstance_0().FACTORYERROR)) {
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.GET_INSTANCE, $e)
             }
             return [NoOperatingSystem]::NO_OPERATING_SYSTEM
             } else {
-                throw $jcaughtN69962
+                throw $jcaughtN67830
             }
         }
         return $null

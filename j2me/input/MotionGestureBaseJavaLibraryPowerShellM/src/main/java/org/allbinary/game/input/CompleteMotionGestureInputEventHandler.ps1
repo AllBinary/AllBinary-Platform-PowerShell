@@ -41,12 +41,12 @@ class CompleteMotionGestureInputEventHandler : BasicEventHandler {
                 $completeMotionGestureInputEventListener = $this.list.objectArray[$index]
                 $completeMotionGestureInputEventListener.onCompleteMotionGestureInputEvent_1($eventObject)
             } catch {
-                $jcaughtN67809 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN67809, [Exception])) {
-                    $e = $jcaughtN67809
+                $jcaughtN67380 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN67380, [Exception])) {
+                    $e = $jcaughtN67380
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN67809
+                    throw $jcaughtN67380
                 }
             }
         }

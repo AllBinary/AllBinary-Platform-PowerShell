@@ -11,8 +11,8 @@ class PickupLayer : MultiPlayerGameLayer {
         $this.pickedUpLayerInterfaceFactoryInterface = [CountedPickedUpLayerInterfaceFactory]::NULL_COUNTED_PICKUP_LAYER_FACTORY
         $this.animationInterface = [NullAnimationFactory]::getFactoryInstance_0().getInstance_1(0)
     }
-    [object] jinit_PickupLayer_7($name, $remoteInfo_l, $total, $pickedUpLayerInterfaceFactoryInterface_l, $animationInterface_l, $rectangle, $viewPosition) {
-        $this.jinit_MultiPlayerGameLayer_5($remoteInfo_l, [BasicGroupFactory]::getInstance_0().NONE_ARRAY, $name, $rectangle, $viewPosition)
+    [object] jinit_PickupLayer_7($name, $remoteInfo, $total, $pickedUpLayerInterfaceFactoryInterface_l, $animationInterface_l, $rectangle, $viewPosition) {
+        $this.jinit_MultiPlayerGameLayer_5($remoteInfo, [BasicGroupFactory]::getInstance_0().NONE_ARRAY, $name, $rectangle, $viewPosition)
         $this.initFields_PickupLayer()
         $this.setCollidableInferface_1([CollidableAlwaysPickupNeverCollideBehaviorFactory]::getInstance_0().createBehavior_0())
         $this.setLayerWidth_1(10)

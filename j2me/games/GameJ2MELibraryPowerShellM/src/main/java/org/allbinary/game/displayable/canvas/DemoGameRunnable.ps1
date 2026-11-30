@@ -21,13 +21,13 @@ class DemoGameRunnable : GameRunnable {
             $this.demoCanvas.getLoopTimeHelperP_0().setStartTime_1($this.gameTickTimeDelayHelper.setStartTime_0())
             $this.demoCanvas.processGame_0()
         } catch {
-            $jcaughtN82120 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN82120, [Exception])) {
-                $e = $jcaughtN82120
+            $jcaughtN74938 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN74938, [Exception])) {
+                $e = $jcaughtN74938
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.RUN, $e)
             } else {
-                throw $jcaughtN82120
+                throw $jcaughtN74938
             }
         }
     }

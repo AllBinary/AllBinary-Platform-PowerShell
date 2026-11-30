@@ -57,12 +57,12 @@ class AbFileSystem : JObject {
                 return [JString]::newString_3($bytes, 0, $size)
             }
         } catch {
-            $jcaughtN70581 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN70581, [Exception])) {
-                $e = $jcaughtN70581
+            $jcaughtN67284 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67284, [Exception])) {
+                $e = $jcaughtN67284
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'readAsString', $e)
             } else {
-                throw $jcaughtN70581
+                throw $jcaughtN67284
             }
         } finally {
             $this.close_1($closeable)
@@ -78,13 +78,13 @@ class AbFileSystem : JObject {
             }
             return $true
         } catch {
-            $jcaughtN71036 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN71036, [Exception])) {
-                $e = $jcaughtN71036
+            $jcaughtN67739 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67739, [Exception])) {
+                $e = $jcaughtN67739
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.CLOSE, $e)
             return $false
             } else {
-                throw $jcaughtN71036
+                throw $jcaughtN67739
             }
         }
         return $null

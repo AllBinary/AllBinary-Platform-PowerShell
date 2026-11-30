@@ -94,12 +94,12 @@ class MultipleScrollSelectionHorizontalForm : ScrollSelectionForm {
                 $dx = $this.multipleScrollSelectionHorizontalFormTypeItemIndexPaintable.paint_5($graphics, $index, $item, $dx, $dy)
             }
         } catch {
-            $jcaughtN77201 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN77201, [Exception])) {
-                $e = $jcaughtN77201
+            $jcaughtN71022 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN71022, [Exception])) {
+                $e = $jcaughtN71022
             [PreLogUtil]::put_3($this.commonStrings.EXCEPTION, $this, $this.canvasStrings.PAINT)
             } else {
-                throw $jcaughtN77201
+                throw $jcaughtN71022
             }
         }
     }

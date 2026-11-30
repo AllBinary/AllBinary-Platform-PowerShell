@@ -59,12 +59,12 @@ class CheatGameInputProcessor : PlayerGameInput {
             }
             $list.clear_0()
         } catch {
-            $jcaughtN82984 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN82984, [Exception])) {
-                $e = $jcaughtN82984
+            $jcaughtN76025 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN76025, [Exception])) {
+                $e = $jcaughtN76025
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.UPDATE, $e)
             } else {
-                throw $jcaughtN82984
+                throw $jcaughtN76025
             }
         }
     }

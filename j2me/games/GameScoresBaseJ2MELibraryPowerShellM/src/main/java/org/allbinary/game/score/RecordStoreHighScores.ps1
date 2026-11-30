@@ -61,18 +61,18 @@ class RecordStoreHighScores : HighScores {
             $recordId = $recordStore.addRecord_3($highScoreBytes, 0, $highScoreBytes.Length)
             $this.load_0()
         } catch {
-            $jcaughtN74206 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN74206, [RecordStoreException])) {
-                $e = $jcaughtN74206
+            $jcaughtN70317 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN70317, [RecordStoreException])) {
+                $e = $jcaughtN70317
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.ADD, $e)
-            } elseif ([JR]::instanceOf($jcaughtN74206, [IOException])) {
-                $e = $jcaughtN74206
+            } elseif ([JR]::instanceOf($jcaughtN70317, [IOException])) {
+                $e = $jcaughtN70317
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.ADD, $e)
-            } elseif ([JR]::instanceOf($jcaughtN74206, [Exception])) {
-                $e = $jcaughtN74206
+            } elseif ([JR]::instanceOf($jcaughtN70317, [Exception])) {
+                $e = $jcaughtN70317
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.ADD, $e)
             } else {
-                throw $jcaughtN74206
+                throw $jcaughtN70317
             }
         } finally {
             try {
@@ -81,12 +81,12 @@ class RecordStoreHighScores : HighScores {
                     $recordStore.closeRecordStore_0()
                 }
             } catch {
-                $jcaughtN74214 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN74214, [RecordStoreException])) {
-                    $e = $jcaughtN74214
+                $jcaughtN70325 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN70325, [RecordStoreException])) {
+                    $e = $jcaughtN70325
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.ADD, $e)
                 } else {
-                    throw $jcaughtN74214
+                    throw $jcaughtN70325
                 }
             }
         }
@@ -120,15 +120,15 @@ class RecordStoreHighScores : HighScores {
                 $recordStore.deleteRecord_1($bestHighScore.getId_0())
             }
         } catch {
-            $jcaughtN75288 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN75288, [RecordStoreException])) {
-                $e = $jcaughtN75288
+            $jcaughtN71399 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN71399, [RecordStoreException])) {
+                $e = $jcaughtN71399
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'removeLowestHighScore', $e)
-            } elseif ([JR]::instanceOf($jcaughtN75288, [Exception])) {
-                $e = $jcaughtN75288
+            } elseif ([JR]::instanceOf($jcaughtN71399, [Exception])) {
+                $e = $jcaughtN71399
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'removeLowestHighScore', $e)
             } else {
-                throw $jcaughtN75288
+                throw $jcaughtN71399
             }
         } finally {
             try {
@@ -137,12 +137,12 @@ class RecordStoreHighScores : HighScores {
                     $recordStore.closeRecordStore_0()
                 }
             } catch {
-                $jcaughtN75296 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN75296, [RecordStoreException])) {
-                    $e = $jcaughtN75296
+                $jcaughtN71407 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN71407, [RecordStoreException])) {
+                    $e = $jcaughtN71407
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'removeLowestHighScore', $e)
                 } else {
-                    throw $jcaughtN75296
+                    throw $jcaughtN71407
                 }
             }
         }
@@ -179,33 +179,33 @@ class RecordStoreHighScores : HighScores {
                         }
                         $list.addAt_2($lastIndex, $newHighScore)
                     } catch {
-                        $jcaughtN77570 = [JR]::caught($_)
-                        if ([JR]::instanceOf($jcaughtN77570, [EOFException])) {
-                            $e = $jcaughtN77570
+                        $jcaughtN73681 = [JR]::caught($_)
+                        if ([JR]::instanceOf($jcaughtN73681, [EOFException])) {
+                            $e = $jcaughtN73681
                         $this.logUtil.put_4('EOF', $this, $this.commonStrings.LOAD, $e)
                         throw [JR]::throwable($e)
                         } else {
-                            throw $jcaughtN77570
+                            throw $jcaughtN73681
                         }
                     }
                 }
             }
         } catch {
-            $jcaughtN76851 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN76851, [RecordStoreNotFoundException])) {
-                $e = $jcaughtN76851
+            $jcaughtN72962 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN72962, [RecordStoreNotFoundException])) {
+                $e = $jcaughtN72962
             $this.logUtil.put_4('No High Scores', $this, $this.commonStrings.LOAD, $e)
-            } elseif ([JR]::instanceOf($jcaughtN76851, [RecordStoreException])) {
-                $e = $jcaughtN76851
+            } elseif ([JR]::instanceOf($jcaughtN72962, [RecordStoreException])) {
+                $e = $jcaughtN72962
             $this.logUtil.put_4($this.commonStrings.UNKNOWN, $this, $this.commonStrings.LOAD, $e)
-            } elseif ([JR]::instanceOf($jcaughtN76851, [IOException])) {
-                $e = $jcaughtN76851
+            } elseif ([JR]::instanceOf($jcaughtN72962, [IOException])) {
+                $e = $jcaughtN72962
             $this.logUtil.put_4($this.commonStrings.UNKNOWN, $this, $this.commonStrings.LOAD, $e)
-            } elseif ([JR]::instanceOf($jcaughtN76851, [Exception])) {
-                $e = $jcaughtN76851
+            } elseif ([JR]::instanceOf($jcaughtN72962, [Exception])) {
+                $e = $jcaughtN72962
             $this.logUtil.put_4($this.commonStrings.UNKNOWN, $this, $this.commonStrings.LOAD, $e)
             } else {
-                throw $jcaughtN76851
+                throw $jcaughtN72962
             }
         } finally {
             try {
@@ -214,12 +214,12 @@ class RecordStoreHighScores : HighScores {
                     $recordStore.closeRecordStore_0()
                 }
             } catch {
-                $jcaughtN76859 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN76859, [RecordStoreException])) {
-                    $e = $jcaughtN76859
+                $jcaughtN72970 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN72970, [RecordStoreException])) {
+                    $e = $jcaughtN72970
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.LOAD, $e)
                 } else {
-                    throw $jcaughtN76859
+                    throw $jcaughtN72970
                 }
             }
         }
@@ -253,13 +253,13 @@ class RecordStoreHighScores : HighScores {
             $this.logUtil.putF_3('Not a High Score', $this, 'isBestScore')
             return $false
         } catch {
-            $jcaughtN78978 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN78978, [Exception])) {
-                $e = $jcaughtN78978
+            $jcaughtN75089 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN75089, [Exception])) {
+                $e = $jcaughtN75089
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.ADD, $e)
             throw [JR]::throwable($e)
             } else {
-                throw $jcaughtN78978
+                throw $jcaughtN75089
             }
         }
         return $null

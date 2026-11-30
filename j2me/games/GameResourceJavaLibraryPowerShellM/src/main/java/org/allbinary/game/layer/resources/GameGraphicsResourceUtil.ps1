@@ -31,13 +31,13 @@ class GameGraphicsResourceUtil : JObject {
         try {
             $this.name = $this.getString_0()
         } catch {
-            $jcaughtN69071 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69071, [Exception])) {
-                $e = $jcaughtN69071
+            $jcaughtN67597 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67597, [Exception])) {
+                $e = $jcaughtN67597
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.CONSTRUCTOR, $e)
             } else {
-                throw $jcaughtN69071
+                throw $jcaughtN67597
             }
         }
         return $this

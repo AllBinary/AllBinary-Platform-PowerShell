@@ -18,12 +18,12 @@ class Life : JObject {
         try {
             return [Life]::new().jinit_Life_2([JR]::i16(0), [JR]::i16(0))
         } catch {
-            $jcaughtN66081 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN66081, [Exception])) {
-                $e = $jcaughtN66081
+            $jcaughtN65752 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN65752, [Exception])) {
+                $e = $jcaughtN65752
             throw [JR]::throwable([RuntimeException]::new().jinit_RuntimeException_0())
             } else {
-                throw $jcaughtN66081
+                throw $jcaughtN65752
             }
         }
         return $null

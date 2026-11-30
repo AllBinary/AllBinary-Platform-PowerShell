@@ -27,12 +27,12 @@ class CommandRunnable : JObject {
             $commandListener.commandAction_2($this.command, $canvas)
             $this.logUtil.putF_3($this.commonStrings.END_RUNNABLE, $this, $this.commonStrings.RUN)
         } catch {
-            $jcaughtN78264 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN78264, [Exception])) {
-                $e = $jcaughtN78264
+            $jcaughtN70006 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN70006, [Exception])) {
+                $e = $jcaughtN70006
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.RUN, $e)
             } else {
-                throw $jcaughtN78264
+                throw $jcaughtN70006
             }
         }
     }

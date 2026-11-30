@@ -12,9 +12,9 @@ class HighScoreCommands : JObject {
     }
 
     [void] initFields_HighScoreCommands() {
-        $this.DISPLAY = [Command]::new().jinit_Command_4('Scores', [StringUtil]::getInstance_0().EMPTY_STRING, [Command]::SCREEN, 1)
-        $this.PERSONAL = [Command]::new().jinit_Command_4('Personal', [StringUtil]::getInstance_0().EMPTY_STRING, [Command]::SCREEN, 1)
-        $this.WORLD = [Command]::new().jinit_Command_4('World', [StringUtil]::getInstance_0().EMPTY_STRING, [Command]::SCREEN, 1)
+        $this.DISPLAY = [JCommand]::new().jinit_JCommand_4('Scores', [StringUtil]::getInstance_0().EMPTY_STRING, [JCommand]::SCREEN, 1)
+        $this.PERSONAL = [JCommand]::new().jinit_JCommand_4('Personal', [StringUtil]::getInstance_0().EMPTY_STRING, [JCommand]::SCREEN, 1)
+        $this.WORLD = [JCommand]::new().jinit_JCommand_4('World', [StringUtil]::getInstance_0().EMPTY_STRING, [JCommand]::SCREEN, 1)
     }
 
     [object] jinit_HighScoreCommands_0() {

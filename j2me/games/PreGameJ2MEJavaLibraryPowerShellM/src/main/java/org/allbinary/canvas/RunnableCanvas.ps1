@@ -124,12 +124,12 @@ class RunnableCanvas : MyCanvas {
         try {
             $this.stopWaiting_0()
         } catch {
-            $jcaughtN80301 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN80301, [Exception])) {
-                $e = $jcaughtN80301
+            $jcaughtN72280 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN72280, [Exception])) {
+                $e = $jcaughtN72280
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'showNotify', $e)
             } else {
-                throw $jcaughtN80301
+                throw $jcaughtN72280
             }
         }
     }

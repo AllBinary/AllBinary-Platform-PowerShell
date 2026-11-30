@@ -32,12 +32,12 @@ class CommandForm : Form {
         try {
             $this.repaintProcessor.process_0()
         } catch {
-            $jcaughtN77151 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN77151, [Exception])) {
-                $e = $jcaughtN77151
+            $jcaughtN69230 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN69230, [Exception])) {
+                $e = $jcaughtN69230
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.CONSTRUCTOR, $e)
             } else {
-                throw $jcaughtN77151
+                throw $jcaughtN69230
             }
         }
         return $this

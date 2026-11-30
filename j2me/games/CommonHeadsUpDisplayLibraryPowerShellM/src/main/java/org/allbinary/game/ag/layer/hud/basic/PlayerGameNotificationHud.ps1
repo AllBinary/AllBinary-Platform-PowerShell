@@ -51,14 +51,14 @@ class PlayerGameNotificationHud : GameNotificationHud {
             $this.processor.process_0()
             $this.processor = [Processor]::getInstance_0()
         } catch {
-            $jcaughtN73965 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN73965, [Exception])) {
-                $e = $jcaughtN73965
+            $jcaughtN71386 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN71386, [Exception])) {
+                $e = $jcaughtN71386
             $logUtil_l = [LogUtil]::getInstance_0()
             $commonStrings_l = [CommonStrings]::getInstance_0()
             $logUtil_l.put_4($commonStrings_l.EXCEPTION, $this, $commonStrings_l.UPDATE, $e)
             } else {
-                throw $jcaughtN73965
+                throw $jcaughtN71386
             }
         }
     }

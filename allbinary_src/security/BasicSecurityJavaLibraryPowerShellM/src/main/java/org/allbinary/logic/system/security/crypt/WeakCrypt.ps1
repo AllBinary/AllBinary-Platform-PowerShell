@@ -22,13 +22,13 @@ class WeakCrypt : JObject {
         try {
             $this.abCrypt.init_1([WeakCrypt]::keys[$key])
         } catch {
-            $jcaughtN67343 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN67343, [Exception])) {
-                $e = $jcaughtN67343
+            $jcaughtN66831 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN66831, [Exception])) {
+                $e = $jcaughtN66831
             $commonStrings = [CommonStrings]::getInstance_0()
             [PreLogUtil]::putOE_4($commonStrings.EXCEPTION, $this, 'SuperCrypt(key)', $e)
             } else {
-                throw $jcaughtN67343
+                throw $jcaughtN66831
             }
         }
         return $this
@@ -38,13 +38,13 @@ class WeakCrypt : JObject {
             $crypted = $this.abCrypt.encrypt_1($this.tsUtil.getByteArray_1($value))
             return [DatabaseEncoder]::encode_1($crypted)
         } catch {
-            $jcaughtN67589 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN67589, [Exception])) {
-                $e = $jcaughtN67589
+            $jcaughtN67077 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67077, [Exception])) {
+                $e = $jcaughtN67077
             [PreLogUtil]::putOE_4('Encrypt Failed', $this, 'encrypt', $e)
             return [StringUtil]::getInstance_0().EMPTY_STRING
             } else {
-                throw $jcaughtN67589
+                throw $jcaughtN67077
             }
         }
         return $null
@@ -54,13 +54,13 @@ class WeakCrypt : JObject {
             $decrypted = $this.abCrypt.decrypt_1([DatabaseEncoder]::decode_1($value))
             return [JString]::newString_1($decrypted)
         } catch {
-            $jcaughtN67881 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN67881, [Exception])) {
-                $e = $jcaughtN67881
+            $jcaughtN67369 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67369, [Exception])) {
+                $e = $jcaughtN67369
             [PreLogUtil]::putOE_4('decrypt Failed', $this, 'decrypt', $e)
             return [StringUtil]::getInstance_0().EMPTY_STRING
             } else {
-                throw $jcaughtN67881
+                throw $jcaughtN67369
             }
         }
         return $null

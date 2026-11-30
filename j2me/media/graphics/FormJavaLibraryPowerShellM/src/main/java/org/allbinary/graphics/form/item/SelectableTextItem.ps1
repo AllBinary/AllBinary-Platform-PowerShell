@@ -5,8 +5,8 @@ class SelectableTextItem : ABTextItem {
 
     [void] initFields_SelectableTextItem() {
     }
-    [object] jinit_SelectableTextItem_5($label, $layout_l, $altText, $backgroundBasicColor, $foregroundBasicColor) {
-        $this.jinit_ABTextItem_5($label, $layout_l, $altText, $backgroundBasicColor, $foregroundBasicColor)
+    [object] jinit_SelectableTextItem_5($label, $layout, $altText, $backgroundBasicColor, $foregroundBasicColor) {
+        $this.jinit_ABTextItem_5($label, $layout, $altText, $backgroundBasicColor, $foregroundBasicColor)
         $this.initFields_SelectableTextItem()
         return $this
     }

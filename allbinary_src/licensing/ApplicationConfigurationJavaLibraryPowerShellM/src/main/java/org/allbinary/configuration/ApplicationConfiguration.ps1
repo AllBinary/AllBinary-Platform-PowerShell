@@ -37,13 +37,13 @@ class ApplicationConfiguration : JObject {
                 $this.write_0()
             }
         } catch {
-            $jcaughtN71955 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN71955, [Exception])) {
-                $e = $jcaughtN71955
+            $jcaughtN67863 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67863, [Exception])) {
+                $e = $jcaughtN67863
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.CONSTRUCTOR, $e)
             } else {
-                throw $jcaughtN71955
+                throw $jcaughtN67863
             }
         }
         return $this
@@ -103,12 +103,12 @@ class ApplicationConfiguration : JObject {
             }
             $dataOutputStream.flush_0()
         } catch {
-            $jcaughtN73076 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN73076, [Exception])) {
-                $e = $jcaughtN73076
+            $jcaughtN68984 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68984, [Exception])) {
+                $e = $jcaughtN68984
             throw [JR]::throwable($e)
             } else {
-                throw $jcaughtN73076
+                throw $jcaughtN68984
             }
         } finally {
             [StreamUtil]::getInstance_0().close_1($closeable)

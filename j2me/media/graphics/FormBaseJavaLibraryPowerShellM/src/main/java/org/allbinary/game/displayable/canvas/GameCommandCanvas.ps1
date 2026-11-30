@@ -54,12 +54,12 @@ class GameCommandCanvas : MyCanvas {
                 $this.initMenu_0()
                 $this.repaintProcessor.process_0()
             } catch {
-                $jcaughtN86711 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN86711, [Exception])) {
-                    $e = $jcaughtN86711
+                $jcaughtN76319 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN76319, [Exception])) {
+                    $e = $jcaughtN76319
                 throw [JR]::throwable([RuntimeException]::new().jinit_RuntimeException_0())
                 } else {
-                    throw $jcaughtN86711
+                    throw $jcaughtN76319
                 }
             }
         }
@@ -74,12 +74,12 @@ class GameCommandCanvas : MyCanvas {
             $this.menuForm.init_2($rectangle, [FormTypeFactory]::getInstance_0().VERTICAL_CENTER_FORM)
             $this.update_0()
         } catch {
-            $jcaughtN86931 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN86931, [Exception])) {
-                $e = $jcaughtN86931
+            $jcaughtN76539 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN76539, [Exception])) {
+                $e = $jcaughtN76539
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.canvasStrings.ON_DISPLAY_CHANGE_EVENT, $e)
             } else {
-                throw $jcaughtN86931
+                throw $jcaughtN76539
             }
         }
         $this.myFontProcessor = [MyFontProcessor]::getInstance_0()
@@ -170,12 +170,12 @@ class GameCommandCanvas : MyCanvas {
                 $this.logUtil.putF_3([StringMaker]::new().jinit_StringMaker_0().append_1($this.gameInputStrings.NO_KEY).appendint_1($keyCode).toString_0(), $this, $this.gameInputStrings.ADD_KEY_EVENT)
             }
         } catch {
-            $jcaughtN90398 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN90398, [Exception])) {
-                $e = $jcaughtN90398
+            $jcaughtN80006 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN80006, [Exception])) {
+                $e = $jcaughtN80006
             $this.logUtil.put_4('Key Event Error', $this, $this.gameInputStrings.ADD_KEY_EVENT, $e)
             } else {
-                throw $jcaughtN90398
+                throw $jcaughtN80006
             }
         }
     }
@@ -190,12 +190,12 @@ class GameCommandCanvas : MyCanvas {
                 $this.logUtil.putF_3([StringMaker]::new().jinit_StringMaker_0().append_1($this.gameInputStrings.NO_KEY).appendint_1($keyCode).toString_0(), $this, $this.gameInputStrings.REMOVE_KEY_EVENT)
             }
         } catch {
-            $jcaughtN90988 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN90988, [Exception])) {
-                $e = $jcaughtN90988
+            $jcaughtN80596 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN80596, [Exception])) {
+                $e = $jcaughtN80596
             $this.logUtil.put_4('Key Event Error', $this, $this.gameInputStrings.REMOVE_KEY_EVENT, $e)
             } else {
-                throw $jcaughtN90988
+                throw $jcaughtN80596
             }
         }
     }

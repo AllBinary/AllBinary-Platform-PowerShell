@@ -49,14 +49,14 @@ class VectorRotationGenerator : JObject {
             $newPoints = $this.vectorAnimationUtil.toAnimationArrayFromListOfPointListWithPointsPerFrame_2($pointsBasicArrayList, $pointBasicArrayList.size_0())
             return $newPoints
         } catch {
-            $jcaughtN69014 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69014, [Exception])) {
-                $e = $jcaughtN69014
+            $jcaughtN67714 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67714, [Exception])) {
+                $e = $jcaughtN67714
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.GET_INSTANCE, $e)
             return [NullUtil]::getInstance_0().NULL_INT_ARRAY_ARRAY_ARRAY
             } else {
-                throw $jcaughtN69014
+                throw $jcaughtN67714
             }
         }
         return $null

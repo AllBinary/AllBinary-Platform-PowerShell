@@ -29,13 +29,13 @@ class BasicEventHandler : JObject {
                 $stringBuffer.append_1($LISTENER)
                 $stringBuffer.append_1([StringUtil]::getInstance_0().toString_1($eventListenerInterface))
             } catch {
-                $jcaughtN68505 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN68505, [Exception])) {
-                    $e = $jcaughtN68505
+                $jcaughtN67441 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN67441, [Exception])) {
+                    $e = $jcaughtN67441
                 $commonStrings = [CommonStrings]::getInstance_0()
                 $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.TOSTRING, $e)
                 } else {
-                    throw $jcaughtN68505
+                    throw $jcaughtN67441
                 }
             }
             $index++
@@ -70,13 +70,13 @@ class BasicEventHandler : JObject {
                 $eventListenerInterface = $this.eventListenerInterfaceList.objectArray[$index]
                 $this.process_2($eventObject, $eventListenerInterface)
             } catch {
-                $jcaughtN69484 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN69484, [Exception])) {
-                    $e = $jcaughtN69484
+                $jcaughtN68420 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN68420, [Exception])) {
+                    $e = $jcaughtN68420
                 $commonStrings = [CommonStrings]::getInstance_0()
                 $this.logUtil.put_4($commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN69484
+                    throw $jcaughtN68420
                 }
             }
             $index++

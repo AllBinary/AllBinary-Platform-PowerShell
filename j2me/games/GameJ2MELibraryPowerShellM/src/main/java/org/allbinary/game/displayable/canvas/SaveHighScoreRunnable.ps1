@@ -26,14 +26,14 @@ class SaveHighScoreRunnable : JObject {
                 $this.textBox.saveHighScore_0()
             }
         } catch {
-            $jcaughtN82649 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN82649, [Exception])) {
-                $e = $jcaughtN82649
+            $jcaughtN72855 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN72855, [Exception])) {
+                $e = $jcaughtN72855
             $commonStrings = [CommonStrings]::getInstance_0()
             $logUtil.put_4($commonStrings.EXCEPTION, $this, 'run', $e)
             $this.progressCanvas.end_0()
             } else {
-                throw $jcaughtN82649
+                throw $jcaughtN72855
             }
         }
     }

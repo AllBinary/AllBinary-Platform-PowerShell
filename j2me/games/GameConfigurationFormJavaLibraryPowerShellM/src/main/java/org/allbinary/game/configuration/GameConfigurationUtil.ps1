@@ -47,9 +47,9 @@ class GameConfigurationUtil : JObject {
         $stringBuffer.append_1($this.GAUGE_UPDATE)
         $stringBuffer.append_1($gameConfiguration.getName_0())
         $stringBuffer.append_1($this.FROM)
-        $stringBuffer.appendint_1($gameConfiguration.getValue_0().intValue_0())
+        $stringBuffer.appendint_1([JR]::d2i($gameConfiguration.getValue_0().intValue_0()))
         $stringBuffer.append_1($this.TO)
-        $stringBuffer.appendint_1($value.intValue_0())
+        $stringBuffer.appendint_1([JR]::d2i($value.intValue_0()))
         $this.logUtil.putF_3($stringBuffer.toString_0(), $this, $this.commonStrings.UPDATE)
         $gameConfiguration.setValue_1($value)
     }
@@ -60,9 +60,9 @@ class GameConfigurationUtil : JObject {
         $stringBuffer.append_1('Gauge Default: ')
         $stringBuffer.append_1($gameConfiguration.getName_0())
         $stringBuffer.append_1($this.TO)
-        $stringBuffer.appendint_1($gameConfiguration.getDefaultValue_0().intValue_0())
+        $stringBuffer.appendint_1([JR]::d2i($gameConfiguration.getDefaultValue_0().intValue_0()))
         $this.logUtil.putF_3($stringBuffer.toString_0(), $this, 'setDefault')
-        $gauge.setValue_1([JR]::i32($gameConfiguration.getDefaultValue_0().intValue_0() - $gameConfiguration.getMinValue_0().intValue_0()))
+        $gauge.setValue_1(($gameConfiguration.getDefaultValue_0().intValue_0() - $gameConfiguration.getMinValue_0().intValue_0()))
         $gameConfiguration.setValue_1($gameConfiguration.getDefaultValue_0())
     }
     [void] updateChallange_2($gameOptionsForm, $gameConfiguration) {
@@ -83,13 +83,13 @@ class GameConfigurationUtil : JObject {
                     $name = $item.getLabel_0()
                     $nextGameConfiguration = $gameConfigurationSingleton.getInstanceByName_1($name)
                     if (([JR]::eq($nextGameConfiguration, $gameConfigurationCentral.COLLIDE_DAMAGE))) {
-                        $gauge.setValue_1([JR]::i32($gameConfigurationCentral.COLLIDE_DAMAGE.getValue_0().intValue_0() - $gameConfiguration.getMinValue_0().intValue_0()))
+                        $gauge.setValue_1(($gameConfigurationCentral.COLLIDE_DAMAGE.getValue_0().intValue_0() - $gameConfiguration.getMinValue_0().intValue_0()))
                     } elseif (([JR]::eq($nextGameConfiguration, $gameConfigurationCentral.DURABILITY_CHALLENGE_LEVEL))) {
-                        $gauge.setValue_1([JR]::i32($gameConfigurationCentral.DURABILITY_CHALLENGE_LEVEL.getValue_0().intValue_0() - $gameConfiguration.getMinValue_0().intValue_0()))
+                        $gauge.setValue_1(($gameConfigurationCentral.DURABILITY_CHALLENGE_LEVEL.getValue_0().intValue_0() - $gameConfiguration.getMinValue_0().intValue_0()))
                     } elseif (([JR]::eq($nextGameConfiguration, $gameConfigurationCentral.ATTACK_CHALLENGE_LEVEL))) {
-                        $gauge.setValue_1([JR]::i32($gameConfigurationCentral.ATTACK_CHALLENGE_LEVEL.getValue_0().intValue_0() - $gameConfiguration.getMinValue_0().intValue_0()))
+                        $gauge.setValue_1(($gameConfigurationCentral.ATTACK_CHALLENGE_LEVEL.getValue_0().intValue_0() - $gameConfiguration.getMinValue_0().intValue_0()))
                     } elseif (([JR]::eq($nextGameConfiguration, $gameConfigurationCentral.SPEED_CHALLENGE_LEVEL))) {
-                        $gauge.setValue_1([JR]::i32($gameConfigurationCentral.SPEED_CHALLENGE_LEVEL.getValue_0().intValue_0() - $gameConfiguration.getMinValue_0().intValue_0()))
+                        $gauge.setValue_1(($gameConfigurationCentral.SPEED_CHALLENGE_LEVEL.getValue_0().intValue_0() - $gameConfiguration.getMinValue_0().intValue_0()))
                     }
                 }
             }
@@ -98,7 +98,7 @@ class GameConfigurationUtil : JObject {
     [void] updateCompetitionValue_0() {
         $this.logUtil.putF_3($this.commonStrings.START, $this, 'updateCompetitionValue')
         $gameConfigurationCentral = [GameConfigurationCentral]::getInstance_0()
-        $this.COMPETITION_VALUE = [JR]::i32([JR]::i32([JR]::i32($gameConfigurationCentral.COLLIDE_DAMAGE.getValue_0().intValue_0() + $gameConfigurationCentral.ATTACK_CHALLENGE_LEVEL.getValue_0().intValue_0()) + $gameConfigurationCentral.DURABILITY_CHALLENGE_LEVEL.getValue_0().intValue_0()) + $gameConfigurationCentral.SPEED_CHALLENGE_LEVEL.getValue_0().intValue_0())
+        $this.COMPETITION_VALUE = ((($gameConfigurationCentral.COLLIDE_DAMAGE.getValue_0().intValue_0() + $gameConfigurationCentral.ATTACK_CHALLENGE_LEVEL.getValue_0().intValue_0()) + $gameConfigurationCentral.DURABILITY_CHALLENGE_LEVEL.getValue_0().intValue_0()) + $gameConfigurationCentral.SPEED_CHALLENGE_LEVEL.getValue_0().intValue_0())
         $this.COMPETITION_VALUE = (([int]$this.COMPETITION_VALUE -shr 2))
     }
     [object] getCompetitionValue_0() {

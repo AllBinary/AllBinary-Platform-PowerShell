@@ -147,12 +147,12 @@ class ScrollCurrentSelectionForm : ScrollSelectionForm {
                 }
             }
         } catch {
-            $jcaughtN76853 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN76853, [Exception])) {
-                $e = $jcaughtN76853
+            $jcaughtN71515 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN71515, [Exception])) {
+                $e = $jcaughtN71515
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.canvasStrings.PAINT, $e)
             } else {
-                throw $jcaughtN76853
+                throw $jcaughtN71515
             }
         }
     }

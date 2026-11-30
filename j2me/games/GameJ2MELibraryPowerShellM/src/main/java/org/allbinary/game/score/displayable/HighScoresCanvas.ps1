@@ -71,12 +71,12 @@ class HighScoresCanvas : GameCommandCanvas {
         try {
             $this.highScoresFactoryInterface.fetchHighScores_2($this.getGameInfo_0(), $this)
         } catch {
-            $jcaughtN85928 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN85928, [Exception])) {
-                $e = $jcaughtN85928
+            $jcaughtN77126 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN77126, [Exception])) {
+                $e = $jcaughtN77126
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.UPDATE, $e)
             } else {
-                throw $jcaughtN85928
+                throw $jcaughtN77126
             }
         }
     }
@@ -95,12 +95,12 @@ class HighScoresCanvas : GameCommandCanvas {
             $this.updateCommand_1($this.currentCommand)
             $this.setPaintable_1($this.getHighScoresPaintable_0())
         } catch {
-            $jcaughtN86155 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN86155, [Exception])) {
-                $e = $jcaughtN86155
+            $jcaughtN77353 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN77353, [Exception])) {
+                $e = $jcaughtN77353
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.UPDATE, $e)
             } else {
-                throw $jcaughtN86155
+                throw $jcaughtN77353
             }
         }
     }

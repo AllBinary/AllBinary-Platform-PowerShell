@@ -34,13 +34,13 @@ class InGameOptionsFormFactory : JObject {
                 $this.SINGLETON = [InGameOptionsForm]::new().jinit_InGameOptionsForm_4($commandListener, $title, $backgrounBasicColor, $foregroundBasicColor)
             }
         } catch {
-            $jcaughtN75710 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN75710, [Exception])) {
-                $e = $jcaughtN75710
+            $jcaughtN68402 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68402, [Exception])) {
+                $e = $jcaughtN68402
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.INIT, $e)
             } else {
-                throw $jcaughtN75710
+                throw $jcaughtN68402
             }
         }
     }

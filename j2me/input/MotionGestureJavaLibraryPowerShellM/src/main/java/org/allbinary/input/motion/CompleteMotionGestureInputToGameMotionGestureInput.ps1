@@ -56,12 +56,12 @@ class CompleteMotionGestureInputToGameMotionGestureInput : JObject {
             $list.add_1($touchMotionGestureFactory.RELEASED)
             $motionGestureConfiguration.addMotionGestureAction_2($list, [ReleaseTouchInputToGameKeyEventAction]::getInstance_0())
         } catch {
-            $jcaughtN69676 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69676, [Exception])) {
-                $e = $jcaughtN69676
+            $jcaughtN68497 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68497, [Exception])) {
+                $e = $jcaughtN68497
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.INIT, $e)
             } else {
-                throw $jcaughtN69676
+                throw $jcaughtN68497
             }
         }
     }

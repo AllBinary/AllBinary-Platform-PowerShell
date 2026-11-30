@@ -38,7 +38,7 @@ class OpenGLESImage : Image {
         return $false
         return $null
     }
-    [void] drawRegion_9($gl, $viewHeight, $x_src, $y_src, $width_l, $height_l, $x, $y, $z) {
+    [void] drawRegion_9($gl, $viewHeight, $x_src, $y_src, $width, $height, $x, $y, $z) {
     }
     [void] draw_4($gl, $x, $y, $z) {
     }

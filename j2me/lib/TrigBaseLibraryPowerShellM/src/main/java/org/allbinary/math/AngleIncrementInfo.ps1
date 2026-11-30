@@ -39,16 +39,16 @@ class AngleIncrementInfo : JObject {
     }
     [object] getClosestGeneralDirection_1($angle) {
         $closestDirection = [SmallIntegerSingletonFactory]::getInstance_0().getAt_1(360)
-        if (([JR]::i32($this.UP_FRAME.intValue_0() - $angle) -lt [JR]::i32($closestDirection.intValue_0() - $angle))) {
+        if ((($this.UP_FRAME.intValue_0() - $angle) -lt ($closestDirection.intValue_0() - $angle))) {
             $closestDirection = $this.UP_FRAME
         }
-        if (([JR]::i32($this.DOWN_FRAME.intValue_0() - $angle) -lt [JR]::i32($closestDirection.intValue_0() - $angle))) {
+        if ((($this.DOWN_FRAME.intValue_0() - $angle) -lt ($closestDirection.intValue_0() - $angle))) {
             $closestDirection = $this.DOWN_FRAME
         }
-        if (([JR]::i32($this.LEFT_FRAME.intValue_0() - $angle) -lt [JR]::i32($closestDirection.intValue_0() - $angle))) {
+        if ((($this.LEFT_FRAME.intValue_0() - $angle) -lt ($closestDirection.intValue_0() - $angle))) {
             $closestDirection = $this.LEFT_FRAME
         }
-        if (([JR]::i32($this.RIGHT_FRAME.intValue_0() - $angle) -lt [JR]::i32($closestDirection.intValue_0() - $angle))) {
+        if ((($this.RIGHT_FRAME.intValue_0() - $angle) -lt ($closestDirection.intValue_0() - $angle))) {
             $closestDirection = $this.RIGHT_FRAME
         }
         return $closestDirection.intValue_0()

@@ -41,12 +41,12 @@ class PressGameKeyEventHandler : BasicEventHandler {
                 $playerGameInput = $this.list.objectArray[$index]
                 $playerGameInput.onPressGameKeyEvent_1($eventObject)
             } catch {
-                $jcaughtN68953 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN68953, [Exception])) {
-                    $e = $jcaughtN68953
+                $jcaughtN67802 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN67802, [Exception])) {
+                    $e = $jcaughtN67802
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN68953
+                    throw $jcaughtN67802
                 }
             }
         }

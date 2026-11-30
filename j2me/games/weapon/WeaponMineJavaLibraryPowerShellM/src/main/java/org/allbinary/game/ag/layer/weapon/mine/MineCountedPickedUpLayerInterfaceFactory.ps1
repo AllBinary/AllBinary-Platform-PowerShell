@@ -36,7 +36,7 @@ class MineCountedPickedUpLayerInterfaceFactory : CountedPickedUpLayerInterfaceFa
         $sourceLayerInterface = $hashtable.get_1($this.smallIntegerSingletonFactory.getAt_1(0))
         $angle = $hashtable.get_1($this.smallIntegerSingletonFactory.getAt_1(1))
         $scoreableInterface = $sourceLayerInterface
-        return $this.weaponLayerCircularStaticPool.getInstanceWeaponLayer_8($sourceLayerInterface, $x, $y, $z, $angle.intValue_0(), 0, $this.weaponProperties, $scoreableInterface)
+        return $this.weaponLayerCircularStaticPool.getInstanceWeaponLayer_8($sourceLayerInterface, $x, $y, $z, [JR]::d2i($angle.intValue_0()), 0, $this.weaponProperties, $scoreableInterface)
         return $null
     }
 }

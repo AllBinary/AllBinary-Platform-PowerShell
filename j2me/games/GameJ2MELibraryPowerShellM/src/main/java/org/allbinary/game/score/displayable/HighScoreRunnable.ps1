@@ -36,12 +36,12 @@ class HighScoreRunnable : ARunnable {
             $logUtil.putF_3($stringMaker.append_1('HighScoresCanvas - Now that the canvas has completed repaint go ahead and fetch the scores: ').appendlong_1($currentTimeMillis).toString_0(), $this, $commonStrings.RUN)
             $highScoresCanvas_l.executeUpdate_0()
         } catch {
-            $jcaughtN78817 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN78817, [Exception])) {
-                $e = $jcaughtN78817
+            $jcaughtN71878 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN71878, [Exception])) {
+                $e = $jcaughtN71878
             $logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.RUN, $e)
             } else {
-                throw $jcaughtN78817
+                throw $jcaughtN71878
             }
         }
     }

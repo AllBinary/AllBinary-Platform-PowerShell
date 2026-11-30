@@ -23,13 +23,13 @@ class GameFeatureItemCommandListener : JObject {
                 [GameConfigurationUtil]::getInstance_0().change_2($this.gameOptionsForm, $item)
             }
         } catch {
-            $jcaughtN77247 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN77247, [Exception])) {
-                $e = $jcaughtN77247
+            $jcaughtN68860 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68860, [Exception])) {
+                $e = $jcaughtN68860
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, [MidletStrings]::getInstance_0().COMMAND_ACTION, $e)
             } else {
-                throw $jcaughtN77247
+                throw $jcaughtN68860
             }
         }
     }

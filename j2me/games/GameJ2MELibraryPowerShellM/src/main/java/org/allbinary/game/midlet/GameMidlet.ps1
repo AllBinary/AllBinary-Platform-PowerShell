@@ -140,12 +140,12 @@ class GameMidlet : ProgressMidlet {
             ([ProgressMidlet]$this).destroyApp_1($true)
             [PreLogUtil]::put_3($this.commonStrings.END, $this, $METHOD_NAME)
         } catch {
-            $jcaughtN103433 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN103433, [Exception])) {
-                $e = $jcaughtN103433
+            $jcaughtN91032 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN91032, [Exception])) {
+                $e = $jcaughtN91032
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $METHOD_NAME, $e)
             } else {
-                throw $jcaughtN103433
+                throw $jcaughtN91032
             }
         }
         $this.logUtil.putF_3($this.commonStrings.END, $this, $METHOD_NAME)
@@ -169,14 +169,14 @@ class GameMidlet : ProgressMidlet {
                 }
             }
         } catch {
-            $jcaughtN104012 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN104012, [Exception])) {
-                $e = $jcaughtN104012
+            $jcaughtN91611 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN91611, [Exception])) {
+                $e = $jcaughtN91611
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'startApp', $e)
             $this.destroyApp_1($false)
             $this.notifyDestroyed_0()
             } else {
-                throw $jcaughtN104012
+                throw $jcaughtN91611
             }
         }
     }
@@ -195,7 +195,7 @@ class GameMidlet : ProgressMidlet {
             $allbinaryGameCanvasRunnableInterface_l = $this.allbinaryGameCanvasRunnableInterface
             $gameCanvasRunnableInterface = $allbinaryGameCanvasRunnableInterface_l
             if (([JR]::eq($command, $gameCommandsFactory.SHOW_GAME_CANVAS))) {
-                if (((-not [JR]::eq($this.getDisplay_0().getCurrent_0(), $gameCanvasRunnableInterface)) -and (-not [JR]::eq($allbinaryGameCanvasRunnableInterface_l.getType_0(), [NullGameCanvasRunnable]::NULL_GAME_CANVAS_RUNNABLE.getType_0())))) {
+                if (((-not [JR]::eq($this.getDisplay_0().getCurrent_0(), $gameCanvasRunnableInterface)) -and ($allbinaryGameCanvasRunnableInterface_l.getType_0() -ne [NullGameCanvasRunnable]::NULL_GAME_CANVAS_RUNNABLE.getType_0()))) {
                     $this.setDisplay_1($gameCanvasRunnableInterface)
                 }
                 $this.unPauseAppBackground_1($false)
@@ -405,15 +405,15 @@ class GameMidlet : ProgressMidlet {
                 $this.updateFullScreen_0()
             }
         } catch {
-            $jcaughtN104687 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN104687, [Exception])) {
-                $e = $jcaughtN104687
+            $jcaughtN92286 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN92286, [Exception])) {
+                $e = $jcaughtN92286
             $this.logUtil.put_4([StringMaker]::new().jinit_StringMaker_0().append_1($this.commonStrings.EXCEPTION_LABEL).append_1($command.getLabel_0()).toString_0(), $this, $this.midletStrings.COMMAND_ACTION, $e)
             if ((-not [JR]::eq($command, [GameCommandsFactory]::getInstance_0().EXIT_COMMAND))) {
                 $this.exitProgress_1($false)
             }
             } else {
-                throw $jcaughtN104687
+                throw $jcaughtN92286
             }
         }
     }

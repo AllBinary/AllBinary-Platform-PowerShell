@@ -5,8 +5,8 @@ class SimpleCompositeShaderUpdater : CompositeShaderUpdater {
 
     [void] initFields_SimpleCompositeShaderUpdater() {
     }
-    [object] jinit_SimpleCompositeShaderUpdater_4($uniformBlockArray_l, $uniformArray_l, $attributeArray_l, $attributeHandleArray_l) {
-        $this.jinit_CompositeShaderUpdater_4($uniformBlockArray_l, $uniformArray_l, $attributeArray_l, $attributeHandleArray_l)
+    [object] jinit_SimpleCompositeShaderUpdater_4($uniformBlockArray, $uniformArray, $attributeArray, $attributeHandleArray) {
+        $this.jinit_CompositeShaderUpdater_4($uniformBlockArray, $uniformArray, $attributeArray, $attributeHandleArray)
         $this.initFields_SimpleCompositeShaderUpdater()
         return $this
     }

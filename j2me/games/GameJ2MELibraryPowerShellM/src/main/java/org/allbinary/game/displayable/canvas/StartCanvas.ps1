@@ -105,12 +105,12 @@ class StartCanvas : RunnableCanvas {
             }
             $this.overlayPaintable.init_0()
         } catch {
-            $jcaughtN98590 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN98590, [Exception])) {
-                $e = $jcaughtN98590
+            $jcaughtN87154 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN87154, [Exception])) {
+                $e = $jcaughtN87154
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.canvasStrings.ON_DISPLAY_CHANGE_EVENT, $e)
             } else {
-                throw $jcaughtN98590
+                throw $jcaughtN87154
             }
         }
     }
@@ -140,11 +140,11 @@ class StartCanvas : RunnableCanvas {
                     $commandList.add_1([GameInputMappingCanvas]::DISPLAY)
                 }
             } catch {
-                $jcaughtN99471 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN99471, [Exception])) {
-                    $e = $jcaughtN99471
+                $jcaughtN88035 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN88035, [Exception])) {
+                    $e = $jcaughtN88035
                 } else {
-                    throw $jcaughtN99471
+                    throw $jcaughtN88035
                 }
             }
             $commandList.add_1($gameCommandsFactory.DISPLAY_ABOUT)
@@ -218,12 +218,12 @@ class StartCanvas : RunnableCanvas {
                 $this.logUtil.putF_3([StringMaker]::new().jinit_StringMaker_0().append_1($this.gameInputStrings.NO_KEY).appendint_1($keyCode).toString_0(), $this, $this.gameInputStrings.ADD_KEY_EVENT)
             }
         } catch {
-            $jcaughtN101783 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN101783, [Exception])) {
-                $e = $jcaughtN101783
+            $jcaughtN90347 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN90347, [Exception])) {
+                $e = $jcaughtN90347
             $this.logUtil.put_4('Key Event Error', $this, $this.gameInputStrings.ADD_KEY_EVENT, $e)
             } else {
-                throw $jcaughtN101783
+                throw $jcaughtN90347
             }
         }
     }
@@ -237,12 +237,12 @@ class StartCanvas : RunnableCanvas {
                 $this.logUtil.putF_3([StringMaker]::new().jinit_StringMaker_0().append_1($this.gameInputStrings.NO_KEY).appendint_1($keyCode).toString_0(), $this, $this.gameInputStrings.REMOVE_KEY_EVENT)
             }
         } catch {
-            $jcaughtN102269 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN102269, [Exception])) {
-                $e = $jcaughtN102269
+            $jcaughtN90833 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN90833, [Exception])) {
+                $e = $jcaughtN90833
             $this.logUtil.put_4('Key Event Error', $this, $this.gameInputStrings.REMOVE_KEY_EVENT, $e)
             } else {
-                throw $jcaughtN102269
+                throw $jcaughtN90833
             }
         }
     }
@@ -399,12 +399,12 @@ class StartCanvas : RunnableCanvas {
                 $this.end_0()
             }
         } catch {
-            $jcaughtN106002 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN106002, [Exception])) {
-                $e = $jcaughtN106002
+            $jcaughtN94566 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN94566, [Exception])) {
+                $e = $jcaughtN94566
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.RUN, $e)
             } else {
-                throw $jcaughtN106002
+                throw $jcaughtN94566
             }
         }
         $this.logUtil.putF_3($this.commonStrings.END_RUNNABLE, $this, $this.commonStrings.RUN)
@@ -418,12 +418,12 @@ class StartCanvas : RunnableCanvas {
                 $this.end_0()
             }
         } catch {
-            $jcaughtN106828 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN106828, [Exception])) {
-                $e = $jcaughtN106828
+            $jcaughtN95392 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN95392, [Exception])) {
+                $e = $jcaughtN95392
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.SET_RUNNING, $e)
             } else {
-                throw $jcaughtN106828
+                throw $jcaughtN95392
             }
         }
     }

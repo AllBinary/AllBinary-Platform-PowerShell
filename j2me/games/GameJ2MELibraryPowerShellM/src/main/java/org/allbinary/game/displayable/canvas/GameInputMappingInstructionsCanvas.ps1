@@ -12,8 +12,8 @@ class GameInputMappingInstructionsCanvas : GameCommandCanvas {
     static [object] $NAME = 'GameInputMappingInstructionsCanvas'
 
     static GameInputMappingInstructionsCanvas() {
-        [GameInputMappingInstructionsCanvas]::DISPLAY = [Command]::new().jinit_Command_4('Help', [StringUtil]::getInstance_0().EMPTY_STRING, [Command]::SCREEN, 1)
-        [GameInputMappingInstructionsCanvas]::CLOSE = [Command]::new().jinit_Command_4('Close', [StringUtil]::getInstance_0().EMPTY_STRING, [Command]::SCREEN, 1)
+        [GameInputMappingInstructionsCanvas]::DISPLAY = [JCommand]::new().jinit_JCommand_4('Help', [StringUtil]::getInstance_0().EMPTY_STRING, [JCommand]::SCREEN, 1)
+        [GameInputMappingInstructionsCanvas]::CLOSE = [JCommand]::new().jinit_JCommand_4('Close', [StringUtil]::getInstance_0().EMPTY_STRING, [JCommand]::SCREEN, 1)
     }
 
     [void] initFields_GameInputMappingInstructionsCanvas() {

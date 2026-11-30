@@ -36,13 +36,13 @@ class Sound : JObject {
         try {
             $this.player.start_0()
         } catch {
-            $jcaughtN70483 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN70483, [Exception])) {
-                $e = $jcaughtN70483
+            $jcaughtN67096 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67096, [Exception])) {
+                $e = $jcaughtN67096
             $commonStrings = [CommonStrings]::getInstance_0()
             [PreLogUtil]::put_3($commonStrings.EXCEPTION, $this, $commonStrings.RUN)
             } else {
-                throw $jcaughtN70483
+                throw $jcaughtN67096
             }
         }
     }

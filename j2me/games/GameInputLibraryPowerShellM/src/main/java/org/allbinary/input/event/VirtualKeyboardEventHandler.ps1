@@ -32,12 +32,12 @@ class VirtualKeyboardEventHandler : BasicEventHandler {
             [Thread]::sleep_1(120)
             $this.fireEvent_1($this.SHOW_EVENT)
         } catch {
-            $jcaughtN69196 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69196, [Exception])) {
-                $e = $jcaughtN69196
+            $jcaughtN67075 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67075, [Exception])) {
+                $e = $jcaughtN67075
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'open', $e)
             } else {
-                throw $jcaughtN69196
+                throw $jcaughtN67075
             }
         }
     }
@@ -46,12 +46,12 @@ class VirtualKeyboardEventHandler : BasicEventHandler {
             [Thread]::sleep_1(120)
             $this.fireEvent_1($this.HIDE_EVENT)
         } catch {
-            $jcaughtN69379 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69379, [Exception])) {
-                $e = $jcaughtN69379
+            $jcaughtN67258 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67258, [Exception])) {
+                $e = $jcaughtN67258
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.CLOSE, $e)
             } else {
-                throw $jcaughtN69379
+                throw $jcaughtN67258
             }
         }
     }

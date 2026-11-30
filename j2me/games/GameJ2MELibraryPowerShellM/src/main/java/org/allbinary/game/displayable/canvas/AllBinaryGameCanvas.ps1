@@ -190,12 +190,12 @@ class AllBinaryGameCanvas : RunnableCanvas {
             }
             $this.myFontProcessor = [MyFontProcessor]::getInstance_0()
         } catch {
-            $jcaughtN108099 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN108099, [Exception])) {
-                $e = $jcaughtN108099
+            $jcaughtN93992 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN93992, [Exception])) {
+                $e = $jcaughtN93992
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.canvasStrings.ON_DISPLAY_CHANGE_EVENT, $e)
             } else {
-                throw $jcaughtN108099
+                throw $jcaughtN93992
             }
         }
     }
@@ -219,12 +219,12 @@ class AllBinaryGameCanvas : RunnableCanvas {
             $this.myFontProcessor = $this.updateMyFontProcessor
             $this.menuBehavior.onDisplayChangeEvent_2($this, $displayChangeEvent)
         } catch {
-            $jcaughtN109205 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN109205, [Exception])) {
-                $e = $jcaughtN109205
+            $jcaughtN95098 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN95098, [Exception])) {
+                $e = $jcaughtN95098
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.canvasStrings.ON_DISPLAY_CHANGE_EVENT, $e)
             } else {
-                throw $jcaughtN109205
+                throw $jcaughtN95098
             }
         }
     }
@@ -263,12 +263,12 @@ class AllBinaryGameCanvas : RunnableCanvas {
         try {
             $this.menuBehavior.initMenu_1($this)
         } catch {
-            $jcaughtN110560 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN110560, [Exception])) {
-                $e = $jcaughtN110560
+            $jcaughtN96453 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN96453, [Exception])) {
+                $e = $jcaughtN96453
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'initMenu', $e)
             } else {
-                throw $jcaughtN110560
+                throw $jcaughtN96453
             }
         }
     }
@@ -297,12 +297,12 @@ class AllBinaryGameCanvas : RunnableCanvas {
         try {
             $this.menuBehavior.updateMenu_1($this)
         } catch {
-            $jcaughtN111601 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN111601, [Exception])) {
-                $e = $jcaughtN111601
+            $jcaughtN97494 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN97494, [Exception])) {
+                $e = $jcaughtN97494
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'initMenu', $e)
             } else {
-                throw $jcaughtN111601
+                throw $jcaughtN97494
             }
         }
     }
@@ -539,12 +539,12 @@ class AllBinaryGameCanvas : RunnableCanvas {
             $this.updateScreenButtonPaintable_0()
             $this.sensorGameUpdateProcessor.sendNotifications_1($this.gameLayerManager)
         } catch {
-            $jcaughtN118214 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN118214, [Exception])) {
-                $e = $jcaughtN118214
+            $jcaughtN104107 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN104107, [Exception])) {
+                $e = $jcaughtN104107
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'itemStateChanged', $e)
             } else {
-                throw $jcaughtN118214
+                throw $jcaughtN104107
             }
         }
     }
@@ -880,12 +880,12 @@ class AllBinaryGameCanvas : RunnableCanvas {
             $this.gameBehavior.run_1($this)
             $this.logUtil.putF_3($this.commonStrings.END_RUNNABLE, $this, $this.commonStrings.RUN)
         } catch {
-            $jcaughtN128297 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN128297, [Exception])) {
-                $e = $jcaughtN128297
+            $jcaughtN114190 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN114190, [Exception])) {
+                $e = $jcaughtN114190
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.RUN, $e)
             } else {
-                throw $jcaughtN128297
+                throw $jcaughtN114190
             }
         }
     }
@@ -938,12 +938,12 @@ class AllBinaryGameCanvas : RunnableCanvas {
                 }
             }
         } catch {
-            $jcaughtN130026 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN130026, [Exception])) {
-                $e = $jcaughtN130026
+            $jcaughtN115919 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN115919, [Exception])) {
+                $e = $jcaughtN115919
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.SET_RUNNING, $e)
             } else {
-                throw $jcaughtN130026
+                throw $jcaughtN115919
             }
         }
     }

@@ -54,13 +54,13 @@ class PopupMenuInputProcessor : BasicMenuInputProcessor {
                 return [JR]::i32(-1)
             }
         } catch {
-            $jcaughtN82625 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN82625, [Exception])) {
-                $e = $jcaughtN82625
+            $jcaughtN76042 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN76042, [Exception])) {
+                $e = $jcaughtN76042
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, [GameInputStrings]::getInstance_0().PROCESS_INPUT, $e)
             return [JR]::i32(-1)
             } else {
-                throw $jcaughtN82625
+                throw $jcaughtN76042
             }
         }
         return $null

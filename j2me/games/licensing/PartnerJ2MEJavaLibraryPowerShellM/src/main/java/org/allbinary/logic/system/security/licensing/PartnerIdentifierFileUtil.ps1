@@ -38,14 +38,14 @@ class PartnerIdentifierFileUtil : JObject {
             $inputStreamReader.close_0()
             return $partnerString
         } catch {
-            $jcaughtN69618 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69618, [Exception])) {
-                $e = $jcaughtN69618
+            $jcaughtN66589 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN66589, [Exception])) {
+                $e = $jcaughtN66589
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.GET, $e)
             return [StringUtil]::getInstance_0().NULL_STRING
             } else {
-                throw $jcaughtN69618
+                throw $jcaughtN66589
             }
         }
         return $null

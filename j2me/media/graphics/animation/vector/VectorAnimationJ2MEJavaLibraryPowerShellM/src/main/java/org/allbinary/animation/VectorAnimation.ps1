@@ -105,12 +105,12 @@ class VectorAnimation : IndexedAnimation {
                 }
             }
         } catch {
-            $jcaughtN71067 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN71067, [Exception])) {
-                $e = $jcaughtN71067
+            $jcaughtN69699 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN69699, [Exception])) {
+                $e = $jcaughtN69699
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'paintVectors', $e)
             } else {
-                throw $jcaughtN71067
+                throw $jcaughtN69699
             }
         }
     }

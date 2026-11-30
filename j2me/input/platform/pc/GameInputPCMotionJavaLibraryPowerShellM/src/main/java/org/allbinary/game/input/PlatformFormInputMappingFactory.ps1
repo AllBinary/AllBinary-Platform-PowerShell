@@ -46,13 +46,13 @@ class PlatformFormInputMappingFactory : JObject {
                 $this.inputToGameKeyMapping = $inputToGameKeyMapping_l
             }
         } catch {
-            $jcaughtN70455 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN70455, [Exception])) {
-                $e = $jcaughtN70455
+            $jcaughtN68876 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68876, [Exception])) {
+                $e = $jcaughtN68876
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.GET_INSTANCE, $e)
             } else {
-                throw $jcaughtN70455
+                throw $jcaughtN68876
             }
         }
         return $this.inputToGameKeyMapping

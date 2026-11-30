@@ -58,7 +58,7 @@ class PathUtil : JObject {
         return $null
     }
     [object] isValidStart_1($path) {
-        if ((($path.charAt_1(0) -eq $this.abPathData.SEPARATORCHAR) -or ($path.charAt_1(0) -eq 46))) {
+        if ((([JR]::eq($path.charAt_1(0), $this.abPathData.SEPARATORCHAR)) -or ([JR]::eq($path.charAt_1(0), 46)))) {
             return $true
         } else {
             return $false
@@ -70,7 +70,7 @@ class PathUtil : JObject {
         if ($stringValidationUtil.isEmpty_1($path)) {
             return $false
         }
-        if (($path.charAt_1([JR]::i32($path.length_0() - 1)) -eq $this.abPathData.SEPARATORCHAR)) {
+        if (([JR]::eq($path.charAt_1([JR]::i32($path.length_0() - 1)), $this.abPathData.SEPARATORCHAR))) {
             return $true
         } else {
             return $false

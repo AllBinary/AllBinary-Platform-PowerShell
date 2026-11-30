@@ -25,14 +25,14 @@ class GameOptionsFormFactory : JObject {
         try {
             return [GameOptionsForm]::new().jinit_GameOptionsForm_4($commandListener, $title, $backgrounBasicColor, $foregroundBasicColor)
         } catch {
-            $jcaughtN75231 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN75231, [Exception])) {
-                $e = $jcaughtN75231
+            $jcaughtN68010 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68010, [Exception])) {
+                $e = $jcaughtN68010
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.INIT, $e)
             return [CommandForm]::getNullCommandForm_0()
             } else {
-                throw $jcaughtN75231
+                throw $jcaughtN68010
             }
         }
         return $null

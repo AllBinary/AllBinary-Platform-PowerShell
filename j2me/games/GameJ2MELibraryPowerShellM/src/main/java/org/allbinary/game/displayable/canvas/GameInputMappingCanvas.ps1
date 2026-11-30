@@ -17,8 +17,8 @@ class GameInputMappingCanvas : GameCommandCanvas {
     static [object] $DEFAULT = $null
 
     static GameInputMappingCanvas() {
-        [GameInputMappingCanvas]::DISPLAY = [Command]::new().jinit_Command_4('Controls', [StringUtil]::getInstance_0().EMPTY_STRING, [Command]::SCREEN, 2)
-        [GameInputMappingCanvas]::DEFAULT = [Command]::new().jinit_Command_4('Default', [StringUtil]::getInstance_0().EMPTY_STRING, [Command]::SCREEN, 2)
+        [GameInputMappingCanvas]::DISPLAY = [JCommand]::new().jinit_JCommand_4('Controls', [StringUtil]::getInstance_0().EMPTY_STRING, [JCommand]::SCREEN, 2)
+        [GameInputMappingCanvas]::DEFAULT = [JCommand]::new().jinit_JCommand_4('Default', [StringUtil]::getInstance_0().EMPTY_STRING, [JCommand]::SCREEN, 2)
     }
 
     [void] initFields_GameInputMappingCanvas() {
@@ -75,12 +75,12 @@ class GameInputMappingCanvas : GameCommandCanvas {
             $input_ = $this.inputFactory.getInstanceById_1($keyCode)
             $this.processInputMapping_2($gameKey, $input_)
         } catch {
-            $jcaughtN85290 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN85290, [Exception])) {
-                $e = $jcaughtN85290
+            $jcaughtN77142 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN77142, [Exception])) {
+                $e = $jcaughtN77142
             $this.logUtil.put_4('Key Event Error', $this, $this.gameInputStrings.ADD_KEY_EVENT, $e)
             } else {
-                throw $jcaughtN85290
+                throw $jcaughtN77142
             }
         }
     }

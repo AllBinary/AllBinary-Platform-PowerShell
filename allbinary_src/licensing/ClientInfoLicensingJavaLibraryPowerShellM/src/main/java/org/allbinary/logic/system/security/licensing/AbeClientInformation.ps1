@@ -26,14 +26,14 @@ class AbeClientInformation : ClientInformation {
             $commonStrings = [CommonStrings]::getInstance_0()
             [PreLogUtil]::put_3([StringMaker]::new().jinit_StringMaker_0().append_1('Special Name: ').append_1($this.getSpecialName_0()).toString_0(), $this, $commonStrings.CONSTRUCTOR)
         } catch {
-            $jcaughtN69035 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69035, [Exception])) {
-                $e = $jcaughtN69035
+            $jcaughtN67786 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67786, [Exception])) {
+                $e = $jcaughtN67786
             $logUtil_l = [LogUtil]::getInstance_0()
             $commonStrings = [CommonStrings]::getInstance_0()
             $logUtil_l.put_4($commonStrings.EXCEPTION, $this, $commonStrings.CONSTRUCTOR, $e)
             } else {
-                throw $jcaughtN69035
+                throw $jcaughtN67786
             }
         }
     }

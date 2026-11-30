@@ -45,12 +45,12 @@ class LayerManagerEventHandler : BasicEventHandler {
                 $layerManagerEventListener = $this.list.objectArray[$index]
                 $layerManagerEventListener.onCreateLayerManagerEvent_1($eventObject)
             } catch {
-                $jcaughtN68386 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN68386, [Exception])) {
-                    $e = $jcaughtN68386
+                $jcaughtN67919 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN67919, [Exception])) {
+                    $e = $jcaughtN67919
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN68386
+                    throw $jcaughtN67919
                 }
             }
         }
@@ -63,12 +63,12 @@ class LayerManagerEventHandler : BasicEventHandler {
                 $layerManagerEventListener = $this.list.objectArray[$index]
                 $layerManagerEventListener.onDeleteLayerManagerEvent_1($eventObject)
             } catch {
-                $jcaughtN68878 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN68878, [Exception])) {
-                    $e = $jcaughtN68878
+                $jcaughtN68411 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN68411, [Exception])) {
+                    $e = $jcaughtN68411
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN68878
+                    throw $jcaughtN68411
                 }
             }
         }
@@ -82,12 +82,12 @@ class LayerManagerEventHandler : BasicEventHandler {
                 $layerManagerEventListenerInterface = ($eventListenerInterface)
                 $layerManagerEventListenerInterface.onDeleteLayerManagerEvent_1($eventObject)
             } catch {
-                $jcaughtN69320 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN69320, [Exception])) {
-                    $e = $jcaughtN69320
+                $jcaughtN68853 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN68853, [Exception])) {
+                    $e = $jcaughtN68853
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN69320
+                    throw $jcaughtN68853
                 }
             }
             $listenerIndex++

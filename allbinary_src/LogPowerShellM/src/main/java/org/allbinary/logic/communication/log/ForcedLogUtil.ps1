@@ -15,12 +15,12 @@ class ForcedLogUtil : JObject {
         try {
             throw [JR]::throwable([Exception]::new().jinit_Exception_1($message))
         } catch {
-            $jcaughtN66467 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN66467, [Exception])) {
-                $e = $jcaughtN66467
+            $jcaughtN65996 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN65996, [Exception])) {
+                $e = $jcaughtN65996
             [PreLogUtil]::putOE_4([CommonStrings]::getInstance_0().EXCEPTION, $anyType, 'log', $e)
             } else {
-                throw $jcaughtN66467
+                throw $jcaughtN65996
             }
         }
     }

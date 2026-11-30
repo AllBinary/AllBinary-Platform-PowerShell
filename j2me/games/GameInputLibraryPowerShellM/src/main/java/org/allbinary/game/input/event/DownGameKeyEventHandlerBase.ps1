@@ -38,12 +38,12 @@ class DownGameKeyEventHandlerBase : BasicEventHandler {
                 $playerGameInput = $this.list.objectArray[$index]
                 $playerGameInput.onDownGameKeyEvent_1($eventObject)
             } catch {
-                $jcaughtN68262 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN68262, [Exception])) {
-                    $e = $jcaughtN68262
+                $jcaughtN67815 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN67815, [Exception])) {
+                    $e = $jcaughtN67815
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN68262
+                    throw $jcaughtN67815
                 }
             }
         }
@@ -67,12 +67,12 @@ class DownGameKeyEventHandlerBase : BasicEventHandler {
                 $stringBuffer.append_1([DownGameKeyEventHandlerBase]::LISTENER_LABEL)
                 $stringBuffer.append_1($eventListenerInterface.toString_0())
             } catch {
-                $jcaughtN69201 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN69201, [Exception])) {
-                    $e = $jcaughtN69201
+                $jcaughtN68754 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN68754, [Exception])) {
+                    $e = $jcaughtN68754
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.TOSTRING, $e)
                 } else {
-                    throw $jcaughtN69201
+                    throw $jcaughtN68754
                 }
             }
             $index++

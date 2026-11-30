@@ -26,17 +26,17 @@ class WindowsOperatingSystemFactory : JObject {
             $operatingSystems = [OperatingSystems]::getInstance_0()
             $osName = [SystemProperties]::getInstance_0().getName_0()
             $operatingSystemInterface = $null
-            if (($osName.compareTo_1($operatingSystems.WINDOWS_NT) -eq 0)) {
+            if (([JR]::eq($osName.compareTo_1($operatingSystems.WINDOWS_NT), 0))) {
                 $operatingSystemInterface = [WindowsOS]::new().jinit_WindowsOS_0()
-            } elseif (($osName.compareTo_1($operatingSystems.WINDOWS_10) -eq 0)) {
+            } elseif (([JR]::eq($osName.compareTo_1($operatingSystems.WINDOWS_10), 0))) {
                 $operatingSystemInterface = [WindowsOS]::new().jinit_WindowsOS_0()
-            } elseif (($osName.compareTo_1($operatingSystems.WINDOWS_11) -eq 0)) {
+            } elseif (([JR]::eq($osName.compareTo_1($operatingSystems.WINDOWS_11), 0))) {
                 $operatingSystemInterface = [WindowsOS]::new().jinit_WindowsOS_0()
-            } elseif (($osName.compareTo_1($operatingSystems.WINDOWS2000) -eq 0)) {
+            } elseif (([JR]::eq($osName.compareTo_1($operatingSystems.WINDOWS2000), 0))) {
                 $operatingSystemInterface = [WindowsOS]::new().jinit_WindowsOS_0()
-            } elseif (($osName.compareTo_1($operatingSystems.WINDOWS_XP) -eq 0)) {
+            } elseif (([JR]::eq($osName.compareTo_1($operatingSystems.WINDOWS_XP), 0))) {
                 $operatingSystemInterface = [WindowsOS]::new().jinit_WindowsOS_0()
-            } elseif (($osName.compareTo_1($operatingSystems.WINDOWS_VISTA) -eq 0)) {
+            } elseif (([JR]::eq($osName.compareTo_1($operatingSystems.WINDOWS_VISTA), 0))) {
                 $operatingSystemInterface = [WindowsOS]::new().jinit_WindowsOS_0()
             } else {
                 if ($operatingSystems.isUnknownSpecificOSAllowed_0()) {
@@ -47,16 +47,16 @@ class WindowsOperatingSystemFactory : JObject {
             }
             return $operatingSystemInterface
         } catch {
-            $jcaughtN69063 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN69063, [Exception])) {
-                $e = $jcaughtN69063
+            $jcaughtN67214 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67214, [Exception])) {
+                $e = $jcaughtN67214
             if ([LogConfigTypes]::LOGGING.contains_1([LogConfigTypeFactory]::getInstance_0().FACTORYERROR)) {
                 $commonStrings = [CommonStrings]::getInstance_0()
                 $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.GET_INSTANCE, $e)
             }
             return [NoOperatingSystem]::NO_OPERATING_SYSTEM
             } else {
-                throw $jcaughtN69063
+                throw $jcaughtN67214
             }
         }
         return $null

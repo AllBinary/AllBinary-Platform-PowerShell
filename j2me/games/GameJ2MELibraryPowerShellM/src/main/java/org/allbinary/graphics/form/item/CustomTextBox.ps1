@@ -45,12 +45,12 @@ class CustomTextBox : GameCommandCanvas {
                 $this.textFieldItem.keyPressed_1($keyCode)
             }
         } catch {
-            $jcaughtN84472 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN84472, [Exception])) {
-                $e = $jcaughtN84472
+            $jcaughtN73338 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN73338, [Exception])) {
+                $e = $jcaughtN73338
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.gameInputStrings.KEY_PRESSED, $e)
             } else {
-                throw $jcaughtN84472
+                throw $jcaughtN73338
             }
         }
     }

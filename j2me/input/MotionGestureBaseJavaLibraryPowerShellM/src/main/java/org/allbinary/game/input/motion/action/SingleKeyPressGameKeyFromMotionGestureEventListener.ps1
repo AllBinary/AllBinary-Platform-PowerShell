@@ -22,13 +22,13 @@ class SingleKeyPressGameKeyFromMotionGestureEventListener : CompleteMotionGestur
             $gameKeyEvent = $gameKeyCompleteMotionGestureInputEvent.getGameKeyEvent_0()
             [PressGameKeyEventHandler]::getInstance_0().fireEvent_1($gameKeyEvent)
         } catch {
-            $jcaughtN68847 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68847, [Exception])) {
-                $e = $jcaughtN68847
+            $jcaughtN67673 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67673, [Exception])) {
+                $e = $jcaughtN67673
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, 'onCompleteMotionGestureInputEvent', $e)
             } else {
-                throw $jcaughtN68847
+                throw $jcaughtN67673
             }
         }
     }

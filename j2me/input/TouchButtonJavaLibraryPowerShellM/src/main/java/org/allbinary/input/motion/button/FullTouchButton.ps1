@@ -25,12 +25,12 @@ class FullTouchButton : TouchButton {
             $this.animationY = ($point.getY_0() + $this.yBorder)
             $this.hintAnimationY = ([int]($this.animationY - $this.rectangleP.getHeight_0()) -shr 1)
         } catch {
-            $jcaughtN68780 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68780, [Exception])) {
-                $e = $jcaughtN68780
+            $jcaughtN68280 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68280, [Exception])) {
+                $e = $jcaughtN68280
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, 'updateRectangle', $e)
             } else {
-                throw $jcaughtN68780
+                throw $jcaughtN68280
             }
         }
     }

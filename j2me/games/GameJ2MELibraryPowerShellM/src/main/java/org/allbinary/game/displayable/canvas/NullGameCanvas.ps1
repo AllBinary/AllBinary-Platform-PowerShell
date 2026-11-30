@@ -18,13 +18,13 @@ class NullGameCanvas : AllBinaryGameCanvas {
         try {
             return [NullGameCanvas]::new().jinit_NullGameCanvas_1([AllBinaryGameLayerManager]::getNullInstance_0())
         } catch {
-            $jcaughtN83305 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN83305, [Exception])) {
-                $e = $jcaughtN83305
+            $jcaughtN75851 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN75851, [Exception])) {
+                $e = $jcaughtN75851
             [LogUtil]::getInstance_0().put_4([CommonStrings]::getInstance_0().EXCEPTION, 'NullGameCanvas', [CommonStrings]::getInstance_0().GET_INSTANCE, $e)
             throw [JR]::throwable([RuntimeException]::new().jinit_RuntimeException_0())
             } else {
-                throw $jcaughtN83305
+                throw $jcaughtN75851
             }
         }
         return $null
@@ -79,12 +79,12 @@ class NullGameCanvas : AllBinaryGameCanvas {
             $this.logUtil.putF_3($this.commonStrings.START_RUNNABLE, $this, $this.commonStrings.RUN)
             $this.logUtil.putF_3($this.commonStrings.END_RUNNABLE, $this, $this.commonStrings.RUN)
         } catch {
-            $jcaughtN84715 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN84715, [Exception])) {
-                $e = $jcaughtN84715
+            $jcaughtN77261 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN77261, [Exception])) {
+                $e = $jcaughtN77261
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.RUN, $e)
             } else {
-                throw $jcaughtN84715
+                throw $jcaughtN77261
             }
         }
     }

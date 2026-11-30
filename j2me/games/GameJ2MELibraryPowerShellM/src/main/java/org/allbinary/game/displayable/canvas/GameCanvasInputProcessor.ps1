@@ -43,12 +43,12 @@ class GameCanvasInputProcessor : InputProcessor {
             $this.downKeyEventHandler.fireEventI_1($keyCodeAsInteger)
             $this.downKeyEventHandler.getInstanceForDevice_1($deviceId).fireEventI_1($keyCodeAsInteger)
         } catch {
-            $jcaughtN83861 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN83861, [Exception])) {
-                $e = $jcaughtN83861
+            $jcaughtN76668 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN76668, [Exception])) {
+                $e = $jcaughtN76668
             $this.logUtil.put_4('Key Event Error', $this, $this.gameInputStrings.ADD_KEY_EVENT, $e)
             } else {
-                throw $jcaughtN83861
+                throw $jcaughtN76668
             }
         }
     }
@@ -67,12 +67,12 @@ class GameCanvasInputProcessor : InputProcessor {
                 $this.logUtil.putF_3([StringMaker]::new().jinit_StringMaker_0().append_1($this.gameInputStrings.NO_KEY).appendint_1($keyCode).toString_0(), $this, $this.gameInputStrings.REMOVE_KEY_EVENT)
             }
         } catch {
-            $jcaughtN84750 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN84750, [Exception])) {
-                $e = $jcaughtN84750
+            $jcaughtN77557 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN77557, [Exception])) {
+                $e = $jcaughtN77557
             $this.logUtil.put_4('Key Event Error', $this, $this.gameInputStrings.REMOVE_KEY_EVENT, $e)
             } else {
-                throw $jcaughtN84750
+                throw $jcaughtN77557
             }
         }
     }

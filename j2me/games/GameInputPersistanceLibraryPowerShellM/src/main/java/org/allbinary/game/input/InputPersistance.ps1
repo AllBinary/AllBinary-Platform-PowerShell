@@ -78,12 +78,12 @@ class InputPersistance : BasicPersitance {
                 }
             }
         } catch {
-            $jcaughtN72849 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN72849, [Exception])) {
-                $e = $jcaughtN72849
+            $jcaughtN68758 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68758, [Exception])) {
+                $e = $jcaughtN68758
             throw [JR]::throwable($e)
             } else {
-                throw $jcaughtN72849
+                throw $jcaughtN68758
             }
         } finally {
             if ((-not [JR]::isNull($recordStore))) {
@@ -101,7 +101,7 @@ class InputPersistance : BasicPersitance {
             $byteArrayOutputStream = [ByteArrayOutputStream]::new().jinit_ByteArrayOutputStream_0()
             $outputStream = [DataOutputStream]::new().jinit_DataOutputStream_1($byteArrayOutputStream)
             $gameActionInput = $null
-            $list_l = $null
+            $list = $null
             $input_ = $null
             $savedGameBytes = $null
             $commonSeps = [CommonSeps]::getInstance_0()
@@ -111,13 +111,13 @@ class InputPersistance : BasicPersitance {
             $index = 0
             for (; ($index -lt $size); $index++) {
                 $gameActionInput = $inputObjectArray[$index]
-                $list_l = $hashtable.get_1($inputObjectArray[$index])
+                $list = $hashtable.get_1($inputObjectArray[$index])
                 $index2 = 0
-                for (; ($index2 -lt $list_l.size_0()); $index2++) {
+                for (; ($index2 -lt $list.size_0()); $index2++) {
                     $gameActionInputIdAsString = $smallIntegerSingletonFactory.getAt_1($gameActionInput.getId_0()).toString_0()
                     $outputStream.writeUTF_1($gameActionInputIdAsString)
                     $outputStream.writeUTF_1($commonSeps.EQUALS)
-                    $input_ = $list_l.objectArray[$index2]
+                    $input_ = $list.objectArray[$index2]
                     $inputIdAsString = $smallIntegerSingletonFactory.getAt_1($input_.getId_0()).toString_0()
                     $outputStream.writeUTF_1($inputIdAsString)
                 }
@@ -125,12 +125,12 @@ class InputPersistance : BasicPersitance {
             $savedGameBytes = $byteArrayOutputStream.toByteArray_0()
             $recordStore.addRecord_3($savedGameBytes, 0, $savedGameBytes.Length)
         } catch {
-            $jcaughtN75367 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN75367, [Exception])) {
-                $e = $jcaughtN75367
+            $jcaughtN71276 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN71276, [Exception])) {
+                $e = $jcaughtN71276
             throw [JR]::throwable($e)
             } else {
-                throw $jcaughtN75367
+                throw $jcaughtN71276
             }
         } finally {
             if ((-not [JR]::isNull($recordStore))) {

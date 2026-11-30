@@ -32,12 +32,12 @@ class SystemHardwareFactory : JObject {
             }
             $this.logUtil.putF_3('Found Hardware', $this, $this.commonStrings.CONSTRUCTOR)
         } catch {
-            $jcaughtN68500 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68500, [Exception])) {
-                $e = $jcaughtN68500
+            $jcaughtN67039 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67039, [Exception])) {
+                $e = $jcaughtN67039
             $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, $this.commonStrings.CONSTRUCTOR, $e)
             } else {
-                throw $jcaughtN68500
+                throw $jcaughtN67039
             }
         }
         return $this.hardwareInterface

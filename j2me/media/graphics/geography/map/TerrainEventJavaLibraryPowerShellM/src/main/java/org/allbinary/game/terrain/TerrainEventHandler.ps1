@@ -49,12 +49,12 @@ class TerrainEventHandler : BasicEventHandler {
                 $terrainEventListener = $this.list.get_1($index)
                 $terrainEventListener.onTerrainEvent_1($eventObject)
             } catch {
-                $jcaughtN69428 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN69428, [Exception])) {
-                    $e = $jcaughtN69428
+                $jcaughtN67797 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN67797, [Exception])) {
+                    $e = $jcaughtN67797
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN69428
+                    throw $jcaughtN67797
                 }
             }
         }

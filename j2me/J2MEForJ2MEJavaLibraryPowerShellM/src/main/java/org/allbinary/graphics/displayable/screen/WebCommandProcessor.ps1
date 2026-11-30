@@ -30,13 +30,13 @@ class WebCommandProcessor : JObject {
         try {
             $this.list.removeAt_1(0)
         } catch {
-            $jcaughtN76276 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN76276, [Exception])) {
-                $e = $jcaughtN76276
+            $jcaughtN68238 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN68238, [Exception])) {
+                $e = $jcaughtN68238
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.PROCESS, $e)
             } else {
-                throw $jcaughtN76276
+                throw $jcaughtN68238
             }
         }
     }

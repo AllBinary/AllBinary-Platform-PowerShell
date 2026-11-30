@@ -49,13 +49,13 @@ class GameFeatureItemStateListener : JObject {
                 }
             }
         } catch {
-            $jcaughtN80206 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN80206, [Exception])) {
-                $e = $jcaughtN80206
+            $jcaughtN71156 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN71156, [Exception])) {
+                $e = $jcaughtN71156
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, 'itemStateChanged', $e)
             } else {
-                throw $jcaughtN80206
+                throw $jcaughtN71156
             }
         }
     }

@@ -5,8 +5,8 @@ class AbDataOutputStream : DataOutputStream {
 
     [void] initFields_AbDataOutputStream() {
     }
-    [object] jinit_AbDataOutputStream_1($out_l) {
-        $this.jinit_DataOutputStream_1($out_l)
+    [object] jinit_AbDataOutputStream_1($out) {
+        $this.jinit_DataOutputStream_1($out)
         $this.initFields_AbDataOutputStream()
         return $this
     }

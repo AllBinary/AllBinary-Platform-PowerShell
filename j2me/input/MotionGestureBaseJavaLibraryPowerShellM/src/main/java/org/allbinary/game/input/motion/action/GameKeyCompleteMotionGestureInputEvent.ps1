@@ -32,13 +32,13 @@ class GameKeyCompleteMotionGestureInputEvent : CompleteMotionGestureInputEvent {
             $this.setGameKey_1($this.inputToGameKeyMapping.getInstance_1($this.getMotionGestureInput_0().getId_0()))
             $this.setGameKeyEvent_1($this.gameKeyEventFactory.getInstanceForInput_2($this, $this.getGameKey_0()))
         } catch {
-            $jcaughtN68477 = [JR]::caught($_)
-            if ([JR]::instanceOf($jcaughtN68477, [Exception])) {
-                $e = $jcaughtN68477
+            $jcaughtN67691 = [JR]::caught($_)
+            if ([JR]::instanceOf($jcaughtN67691, [Exception])) {
+                $e = $jcaughtN67691
             $commonStrings = [CommonStrings]::getInstance_0()
             $this.logUtil.put_4($commonStrings.EXCEPTION, $this, $commonStrings.UPDATE, $e)
             } else {
-                throw $jcaughtN68477
+                throw $jcaughtN67691
             }
         }
     }

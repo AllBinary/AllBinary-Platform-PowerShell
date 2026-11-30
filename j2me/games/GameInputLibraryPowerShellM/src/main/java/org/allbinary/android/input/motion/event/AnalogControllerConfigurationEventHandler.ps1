@@ -41,12 +41,12 @@ class AnalogControllerConfigurationEventHandler : BasicEventHandler {
                 $playerGameInput = $this.list.objectArray[$index]
                 $playerGameInput.onAnalogControllerConfigurationEvent_1($eventObject)
             } catch {
-                $jcaughtN67676 = [JR]::caught($_)
-                if ([JR]::instanceOf($jcaughtN67676, [Exception])) {
-                    $e = $jcaughtN67676
+                $jcaughtN67247 = [JR]::caught($_)
+                if ([JR]::instanceOf($jcaughtN67247, [Exception])) {
+                    $e = $jcaughtN67247
                 $this.logUtil.put_4($this.commonStrings.EXCEPTION, $this, [EventStrings]::getInstance_0().FIRE_EVENT, $e)
                 } else {
-                    throw $jcaughtN67676
+                    throw $jcaughtN67247
                 }
             }
         }
