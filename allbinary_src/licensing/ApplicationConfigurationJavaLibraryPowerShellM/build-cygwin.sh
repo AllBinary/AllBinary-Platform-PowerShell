@@ -192,10 +192,16 @@ echo "$output" | grep -v '^PSCHECK DEPENDENCY' | grep -v '^PSCHECK ERROR'
 dependency_problems="$(echo "$output" | grep -c '^PSCHECK DEPENDENCY')"
 if [ "$dependency_problems" != "0" ]; then
     echo "PowerShell dependency classes left out (optional dependencies): $dependency_problems"
-    echo "$output" | grep '^PSCHECK DEPENDENCY' | head -5
+    # PSCHECK_ALL=1 (scratch module checks): every left out class, so one round of the optional dependency adder sees all
+    if [ "${PSCHECK_ALL:-}" = "1" ]; then
+        echo "$output" | grep '^PSCHECK DEPENDENCY'
+    else
+        echo "$output" | grep '^PSCHECK DEPENDENCY' | head -5
+    fi
 fi
+# (grep -q on a here string: echo | grep -q under pipefail fails with SIGPIPE when the output is long)
 problems="$(echo "$output" | grep '^PSCHECK ERROR')"
-if [ -z "$problems" ] && echo "$output" | grep -q '^PowerShell check: '; then
+if [ -z "$problems" ] && grep -q '^PowerShell check: ' <<< "$output"; then
     echo "PowerShell loaded: $artifact"
     exit 0
 fi
